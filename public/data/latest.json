@@ -1,0 +1,4010 @@
+{
+  "updated_at": "2026-12-03T08:30:00+08:00",
+  "stats": {
+    "total_repos_tracked": 160,
+    "ai_repos_count": 80,
+    "news_count": 25
+  },
+  "github": {
+    "all_time": {
+      "all": [
+        {
+          "rank": 1,
+          "full_name": "facebook/react",
+          "url": "https://github.com/facebook/react",
+          "description_en": "The library for web and native user interfaces.",
+          "summary_zh": "声明式、组件化的现代 Web 与原生用户界面构建库，拥有庞大的前端生态。",
+          "language": "TypeScript",
+          "stars": 234000,
+          "delta_text": "+4,200 this month",
+          "is_ai": false,
+          "ai_tags": [],
+          "topics": [
+            "react",
+            "frontend",
+            "ui",
+            "javascript"
+          ],
+          "created_at": "2021-04-12T10:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 2,
+          "full_name": "torvalds/linux",
+          "url": "https://github.com/torvalds/linux",
+          "description_en": "Linux kernel source tree maintained by Linus Torvalds and global contributors.",
+          "summary_zh": "全球最具影响力的开源操作系统内核，驱动服务器、嵌入式设备与云计算基础设施。",
+          "language": "C++",
+          "stars": 192000,
+          "delta_text": "+4,060 this month",
+          "is_ai": false,
+          "ai_tags": [],
+          "topics": [
+            "kernel",
+            "operating-system",
+            "c",
+            "linux"
+          ],
+          "created_at": "2021-04-12T10:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 3,
+          "full_name": "AUTOMATIC1111/stable-diffusion-webui",
+          "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
+          "description_en": "Stable Diffusion web UI with extensive community extensions and model fine-tuning workflows.",
+          "summary_zh": "经典开源图像生成 Web 界面，支持丰富的 LoRA、ControlNet 与插件生态。",
+          "language": "Python",
+          "stars": 151000,
+          "delta_text": "+3,920 this month",
+          "is_ai": true,
+          "ai_tags": [
+            "Multimodal"
+          ],
+          "topics": [
+            "stable-diffusion",
+            "image-generation",
+            "multimodal",
+            "webui"
+          ],
+          "created_at": "2021-04-12T10:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 4,
+          "full_name": "huggingface/transformers",
+          "url": "https://github.com/huggingface/transformers",
+          "description_en": "State-of-the-art Machine Learning for PyTorch, TensorFlow, and JAX across text, vision, and audio.",
+          "summary_zh": "覆盖文本、视觉、音频与多模态模型的标准深度学习推理与微调框架。",
+          "language": "Python",
+          "stars": 146000,
+          "delta_text": "+3,780 this month",
+          "is_ai": true,
+          "ai_tags": [
+            "Multimodal",
+            "LLM"
+          ],
+          "topics": [
+            "transformers",
+            "pytorch",
+            "multimodal",
+            "nlp"
+          ],
+          "created_at": "2021-04-12T10:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 5,
+          "full_name": "ollama/ollama",
+          "url": "https://github.com/ollama/ollama",
+          "description_en": "Get up and running with Llama, DeepSeek, Qwen, and other large language models locally.",
+          "summary_zh": "跨平台本地大模型一键运行工具，内置模型仓库与兼容 OpenAI 的本地 API。",
+          "language": "Go",
+          "stars": 128500,
+          "delta_text": "+3,640 this month",
+          "is_ai": true,
+          "ai_tags": [
+            "LLM",
+            "Infra"
+          ],
+          "topics": [
+            "llm",
+            "local-ai",
+            "golang",
+            "inference"
+          ],
+          "created_at": "2021-04-12T10:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 6,
+          "full_name": "golang/go",
+          "url": "https://github.com/golang/go",
+          "description_en": "The Go programming language standard repository.",
+          "summary_zh": "简洁高效的云原生系统编程语言，以轻量协程与快速编译著称。",
+          "language": "Go",
+          "stars": 127000,
+          "delta_text": "+3,500 this month",
+          "is_ai": false,
+          "ai_tags": [],
+          "topics": [
+            "go",
+            "golang",
+            "compiler",
+            "cloud-native"
+          ],
+          "created_at": "2021-04-12T10:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 7,
+          "full_name": "kubernetes/kubernetes",
+          "url": "https://github.com/kubernetes/kubernetes",
+          "description_en": "Production-Grade Container Scheduling and Management.",
+          "summary_zh": "生产级容器编排平台，自动化管理分布式应用的部署、扩缩容与自愈。",
+          "language": "Go",
+          "stars": 114000,
+          "delta_text": "+3,360 this month",
+          "is_ai": false,
+          "ai_tags": [],
+          "topics": [
+            "kubernetes",
+            "containers",
+            "orchestration",
+            "golang"
+          ],
+          "created_at": "2021-04-12T10:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 8,
+          "full_name": "rust-lang/rust",
+          "url": "https://github.com/rust-lang/rust",
+          "description_en": "Empowering everyone to build reliable and efficient software.",
+          "summary_zh": "兼具内存安全、并发安全与零成本抽象的系统级编程语言与编译器工具链。",
+          "language": "Rust",
+          "stars": 103000,
+          "delta_text": "+3,220 this month",
+          "is_ai": false,
+          "ai_tags": [],
+          "topics": [
+            "rust",
+            "compiler",
+            "systems-programming",
+            "language"
+          ],
+          "created_at": "2021-04-12T10:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 9,
+          "full_name": "langgenius/dify",
+          "url": "https://github.com/langgenius/dify",
+          "description_en": "Dify is an open-source LLM app development platform combining Agentic workflow and RAG pipeline.",
+          "summary_zh": "可视化 LLM 应用与 Agent 编排平台，集成工作流、RAG 知识库与模型可观测性。",
+          "language": "TypeScript",
+          "stars": 92400,
+          "delta_text": "+3,080 this month",
+          "is_ai": true,
+          "ai_tags": [
+            "Agent",
+            "LLM"
+          ],
+          "topics": [
+            "llmops",
+            "rag",
+            "agent-workflow",
+            "typescript"
+          ],
+          "created_at": "2021-04-12T10:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 10,
+          "full_name": "tauri-apps/tauri",
+          "url": "https://github.com/tauri-apps/tauri",
+          "description_en": "Build smaller, faster, and more secure desktop and mobile applications with a web frontend.",
+          "summary_zh": "使用 Web 前端技术与 Rust 后端构建轻量、安全跨平台桌面与移动应用的框架。",
+          "language": "Rust",
+          "stars": 91200,
+          "delta_text": "+2,940 this month",
+          "is_ai": false,
+          "ai_tags": [],
+          "topics": [
+            "rust",
+            "desktop",
+            "cross-platform",
+            "webview"
+          ],
+          "created_at": "2021-04-12T10:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 11,
+          "full_name": "deepseek-ai/DeepSeek-V3",
+          "url": "https://github.com/deepseek-ai/DeepSeek-V3",
+          "description_en": "Open-source Mixture-of-Experts language model with Multi-head Latent Attention and FP8 training.",
+          "summary_zh": "开源 MoE 旗舰基座模型，采用 MLA 注意力与无辅助损失负载均衡实现高性价比推理。",
+          "language": "Python",
+          "stars": 89200,
+          "delta_text": "+2,800 this month",
+          "is_ai": true,
+          "ai_tags": [
+            "LLM",
+            "Infra"
+          ],
+          "topics": [
+            "moe",
+            "deepseek",
+            "llm",
+            "transformer"
+          ],
+          "created_at": "2021-04-12T10:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 12,
+          "full_name": "neovim/neovim",
+          "url": "https://github.com/neovim/neovim",
+          "description_en": "Vim-fork focused on extensibility and usability.",
+          "summary_zh": "面向现代开发者的可扩展 Vim 分支，原生集成 LSP、Tree-sitter 与异步插件架构。",
+          "language": "C++",
+          "stars": 87900,
+          "delta_text": "+2,660 this month",
+          "is_ai": false,
+          "ai_tags": [],
+          "topics": [
+            "neovim",
+            "editor",
+            "lua",
+            "lsp"
+          ],
+          "created_at": "2021-04-12T10:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 13,
+          "full_name": "tailwindlabs/tailwindcss",
+          "url": "https://github.com/tailwindlabs/tailwindcss",
+          "description_en": "A utility-first CSS framework for rapid UI development.",
+          "summary_zh": "实用优先的原子化 CSS 框架，直接在 HTML/JSX 中高效构建现代响应式界面。",
+          "language": "TypeScript",
+          "stars": 87100,
+          "delta_text": "+2,520 this month",
+          "is_ai": false,
+          "ai_tags": [],
+          "topics": [
+            "css",
+            "tailwind",
+            "design-system",
+            "frontend"
+          ],
+          "created_at": "2021-04-12T10:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 14,
+          "full_name": "open-webui/open-webui",
+          "url": "https://github.com/open-webui/open-webui",
+          "description_en": "User-friendly AI Interface supporting Ollama, OpenAI APIs, RAG, and multimodal tools.",
+          "summary_zh": "高颜值离线优先的开源大模型对话界面，无缝对接 Ollama 与 OpenAI 兼容后端。",
+          "language": "TypeScript",
+          "stars": 86500,
+          "delta_text": "+2,380 this month",
+          "is_ai": true,
+          "ai_tags": [
+            "LLM",
+            "Multimodal"
+          ],
+          "topics": [
+            "webui",
+            "ollama",
+            "rag",
+            "typescript"
+          ],
+          "created_at": "2021-04-12T10:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 15,
+          "full_name": "supabase/supabase",
+          "url": "https://github.com/supabase/supabase",
+          "description_en": "The open source Firebase alternative powered by Postgres.",
+          "summary_zh": "开源 Firebase 替代方案，基于 PostgreSQL 提供鉴权、实时订阅、存储与边缘函数。",
+          "language": "TypeScript",
+          "stars": 81400,
+          "delta_text": "+2,240 this month",
+          "is_ai": false,
+          "ai_tags": [],
+          "topics": [
+            "postgres",
+            "baas",
+            "typescript",
+            "realtime"
+          ],
+          "created_at": "2021-04-12T10:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 16,
+          "full_name": "ggml-org/llama.cpp",
+          "url": "https://github.com/ggml-org/llama.cpp",
+          "description_en": "LLM inference in C/C++ with minimal setup and state-of-the-art performance across hardware.",
+          "summary_zh": "纯 C/C++ 实现的大模型端侧量化推理引擎，支持 Apple Silicon 与 CPU/GPU 混合部署。",
+          "language": "C++",
+          "stars": 79400,
+          "delta_text": "+2,100 this month",
+          "is_ai": true,
+          "ai_tags": [
+            "Inference",
+            "Infra"
+          ],
+          "topics": [
+            "cpp",
+            "gguf",
+            "quantization",
+            "inference"
+          ],
+          "created_at": "2021-04-12T10:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 17,
+          "full_name": "oven-sh/bun",
+          "url": "https://github.com/oven-sh/bun",
+          "description_en": "Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one.",
+          "summary_zh": "集运行时、打包器、测试运行器与包管理器于一体的极速 JavaScript/TypeScript 工具链。",
+          "language": "C++",
+          "stars": 78300,
+          "delta_text": "+1,960 this month",
+          "is_ai": false,
+          "ai_tags": [],
+          "topics": [
+            "javascript",
+            "typescript",
+            "runtime",
+            "zig"
+          ],
+          "created_at": "2021-04-12T10:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 18,
+          "full_name": "comfyanonymous/ComfyUI",
+          "url": "https://github.com/comfyanonymous/ComfyUI",
+          "description_en": "The most powerful and modular diffusion model GUI, API and backend with a graph/nodes interface.",
+          "summary_zh": "节点式多模态扩散模型可视化工作流引擎，支持图像与视频生成的精细编排。",
+          "language": "Python",
+          "stars": 76300,
+          "delta_text": "+1,820 this month",
+          "is_ai": true,
+          "ai_tags": [
+            "Multimodal",
+            "Infra"
+          ],
+          "topics": [
+            "diffusion",
+            "image-generation",
+            "video-ai",
+            "workflow"
+          ],
+          "created_at": "2021-04-12T10:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 19,
+          "full_name": "grafana/grafana",
+          "url": "https://github.com/grafana/grafana",
+          "description_en": "The open and composable observability and data visualization platform.",
+          "summary_zh": "开源可观测性与指标可视化平台，支持多数据源统一监控看板与告警编排。",
+          "language": "Go",
+          "stars": 67800,
+          "delta_text": "+1,680 this month",
+          "is_ai": false,
+          "ai_tags": [],
+          "topics": [
+            "observability",
+            "monitoring",
+            "metrics",
+            "golang"
+          ],
+          "created_at": "2021-04-12T10:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 20,
+          "full_name": "zed-industries/zed",
+          "url": "https://github.com/zed-industries/zed",
+          "description_en": "Code at the speed of thought – Zed is a high-performance, multiplayer code editor with AI.",
+          "summary_zh": "Rust 编写的 GPU 加速现代代码编辑器，内置原生 AI 结对编程与协作能力。",
+          "language": "Rust",
+          "stars": 58900,
+          "delta_text": "+1,540 this month",
+          "is_ai": true,
+          "ai_tags": [
+            "Agent",
+            "Infra"
+          ],
+          "topics": [
+            "rust",
+            "editor",
+            "ai-coding",
+            "gpu"
+          ],
+          "created_at": "2021-04-12T10:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        }
+      ],
+      "ai": [
+        {
+          "rank": 1,
+          "full_name": "AUTOMATIC1111/stable-diffusion-webui",
+          "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
+          "description_en": "Stable Diffusion web UI with extensive community extensions and model fine-tuning workflows.",
+          "summary_zh": "经典开源图像生成 Web 界面，支持丰富的 LoRA、ControlNet 与插件生态。",
+          "language": "Python",
+          "stars": 151000,
+          "delta_text": "+5,100 this month",
+          "is_ai": true,
+          "ai_tags": [
+            "Multimodal"
+          ],
+          "topics": [
+            "stable-diffusion",
+            "image-generation",
+            "multimodal",
+            "webui"
+          ],
+          "created_at": "2022-06-18T10:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 2,
+          "full_name": "huggingface/transformers",
+          "url": "https://github.com/huggingface/transformers",
+          "description_en": "State-of-the-art Machine Learning for PyTorch, TensorFlow, and JAX across text, vision, and audio.",
+          "summary_zh": "覆盖文本、视觉、音频与多模态模型的标准深度学习推理与微调框架。",
+          "language": "Python",
+          "stars": 146000,
+          "delta_text": "+4,940 this month",
+          "is_ai": true,
+          "ai_tags": [
+            "Multimodal",
+            "LLM"
+          ],
+          "topics": [
+            "transformers",
+            "pytorch",
+            "multimodal",
+            "nlp"
+          ],
+          "created_at": "2022-06-18T10:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 3,
+          "full_name": "ollama/ollama",
+          "url": "https://github.com/ollama/ollama",
+          "description_en": "Get up and running with Llama, DeepSeek, Qwen, and other large language models locally.",
+          "summary_zh": "跨平台本地大模型一键运行工具，内置模型仓库与兼容 OpenAI 的本地 API。",
+          "language": "Go",
+          "stars": 128500,
+          "delta_text": "+4,780 this month",
+          "is_ai": true,
+          "ai_tags": [
+            "LLM",
+            "Infra"
+          ],
+          "topics": [
+            "llm",
+            "local-ai",
+            "golang",
+            "inference"
+          ],
+          "created_at": "2022-06-18T10:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 4,
+          "full_name": "langgenius/dify",
+          "url": "https://github.com/langgenius/dify",
+          "description_en": "Dify is an open-source LLM app development platform combining Agentic workflow and RAG pipeline.",
+          "summary_zh": "可视化 LLM 应用与 Agent 编排平台，集成工作流、RAG 知识库与模型可观测性。",
+          "language": "TypeScript",
+          "stars": 92400,
+          "delta_text": "+4,620 this month",
+          "is_ai": true,
+          "ai_tags": [
+            "Agent",
+            "LLM"
+          ],
+          "topics": [
+            "llmops",
+            "rag",
+            "agent-workflow",
+            "typescript"
+          ],
+          "created_at": "2022-06-18T10:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 5,
+          "full_name": "deepseek-ai/DeepSeek-V3",
+          "url": "https://github.com/deepseek-ai/DeepSeek-V3",
+          "description_en": "Open-source Mixture-of-Experts language model with Multi-head Latent Attention and FP8 training.",
+          "summary_zh": "开源 MoE 旗舰基座模型，采用 MLA 注意力与无辅助损失负载均衡实现高性价比推理。",
+          "language": "Python",
+          "stars": 89200,
+          "delta_text": "+4,460 this month",
+          "is_ai": true,
+          "ai_tags": [
+            "LLM",
+            "Infra"
+          ],
+          "topics": [
+            "moe",
+            "deepseek",
+            "llm",
+            "transformer"
+          ],
+          "created_at": "2022-06-18T10:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 6,
+          "full_name": "open-webui/open-webui",
+          "url": "https://github.com/open-webui/open-webui",
+          "description_en": "User-friendly AI Interface supporting Ollama, OpenAI APIs, RAG, and multimodal tools.",
+          "summary_zh": "高颜值离线优先的开源大模型对话界面，无缝对接 Ollama 与 OpenAI 兼容后端。",
+          "language": "TypeScript",
+          "stars": 86500,
+          "delta_text": "+4,300 this month",
+          "is_ai": true,
+          "ai_tags": [
+            "LLM",
+            "Multimodal"
+          ],
+          "topics": [
+            "webui",
+            "ollama",
+            "rag",
+            "typescript"
+          ],
+          "created_at": "2022-06-18T10:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 7,
+          "full_name": "ggml-org/llama.cpp",
+          "url": "https://github.com/ggml-org/llama.cpp",
+          "description_en": "LLM inference in C/C++ with minimal setup and state-of-the-art performance across hardware.",
+          "summary_zh": "纯 C/C++ 实现的大模型端侧量化推理引擎，支持 Apple Silicon 与 CPU/GPU 混合部署。",
+          "language": "C++",
+          "stars": 79400,
+          "delta_text": "+4,140 this month",
+          "is_ai": true,
+          "ai_tags": [
+            "Inference",
+            "Infra"
+          ],
+          "topics": [
+            "cpp",
+            "gguf",
+            "quantization",
+            "inference"
+          ],
+          "created_at": "2022-06-18T10:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 8,
+          "full_name": "comfyanonymous/ComfyUI",
+          "url": "https://github.com/comfyanonymous/ComfyUI",
+          "description_en": "The most powerful and modular diffusion model GUI, API and backend with a graph/nodes interface.",
+          "summary_zh": "节点式多模态扩散模型可视化工作流引擎，支持图像与视频生成的精细编排。",
+          "language": "Python",
+          "stars": 76300,
+          "delta_text": "+3,980 this month",
+          "is_ai": true,
+          "ai_tags": [
+            "Multimodal",
+            "Infra"
+          ],
+          "topics": [
+            "diffusion",
+            "image-generation",
+            "video-ai",
+            "workflow"
+          ],
+          "created_at": "2022-06-18T10:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 9,
+          "full_name": "zed-industries/zed",
+          "url": "https://github.com/zed-industries/zed",
+          "description_en": "Code at the speed of thought – Zed is a high-performance, multiplayer code editor with AI.",
+          "summary_zh": "Rust 编写的 GPU 加速现代代码编辑器，内置原生 AI 结对编程与协作能力。",
+          "language": "Rust",
+          "stars": 58900,
+          "delta_text": "+3,820 this month",
+          "is_ai": true,
+          "ai_tags": [
+            "Agent",
+            "Infra"
+          ],
+          "topics": [
+            "rust",
+            "editor",
+            "ai-coding",
+            "gpu"
+          ],
+          "created_at": "2022-06-18T10:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 10,
+          "full_name": "FoundationAgents/MetaGPT",
+          "url": "https://github.com/FoundationAgents/MetaGPT",
+          "description_en": "The Multi-Agent Framework: First AI Software Company, Towards Natural Language Programming.",
+          "summary_zh": "多智能体协作软件公司框架，将标准作业流程编排进产品、架构与开发 Agent 中。",
+          "language": "Python",
+          "stars": 54900,
+          "delta_text": "+3,660 this month",
+          "is_ai": true,
+          "ai_tags": [
+            "Agent",
+            "LLM"
+          ],
+          "topics": [
+            "multi-agent",
+            "metagpt",
+            "autonomous-agents",
+            "llm"
+          ],
+          "created_at": "2022-06-18T10:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 11,
+          "full_name": "All-Hands-AI/OpenHands",
+          "url": "https://github.com/All-Hands-AI/OpenHands",
+          "description_en": "OpenHands: Code Less, Make More — autonomous AI software engineering agents in sandboxed environments.",
+          "summary_zh": "开源 AI 软件开发智能体平台，可在沙箱终端中自主编写代码、修 Bug 与执行测试。",
+          "language": "Python",
+          "stars": 53100,
+          "delta_text": "+3,500 this month",
+          "is_ai": true,
+          "ai_tags": [
+            "Agent",
+            "LLM"
+          ],
+          "topics": [
+            "ai-agent",
+            "coding-agent",
+            "sandbox",
+            "automation"
+          ],
+          "created_at": "2022-06-18T10:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 12,
+          "full_name": "vllm-project/vllm",
+          "url": "https://github.com/vllm-project/vllm",
+          "description_en": "A high-throughput and memory-efficient inference and serving engine for LLMs using PagedAttention.",
+          "summary_zh": "基于 PagedAttention 的高吞吐大模型推理与服务引擎，显著降低显存碎片。",
+          "language": "Python",
+          "stars": 52400,
+          "delta_text": "+3,340 this month",
+          "is_ai": true,
+          "ai_tags": [
+            "LLM",
+            "Inference"
+          ],
+          "topics": [
+            "llm",
+            "inference",
+            "cuda",
+            "pagedattention"
+          ],
+          "created_at": "2022-06-18T10:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 13,
+          "full_name": "browser-use/browser-use",
+          "url": "https://github.com/browser-use/browser-use",
+          "description_en": "Make websites accessible for AI agents with Playwright-powered browser control and structured DOM extraction.",
+          "summary_zh": "让 AI Agent 直接操控浏览器完成网页检索、表单填写与多步自动化任务。",
+          "language": "Python",
+          "stars": 48600,
+          "delta_text": "+3,180 this month",
+          "is_ai": true,
+          "ai_tags": [
+            "Agent",
+            "Browser"
+          ],
+          "topics": [
+            "ai-agents",
+            "browser-automation",
+            "llm",
+            "playwright"
+          ],
+          "created_at": "2022-06-18T10:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 14,
+          "full_name": "infiniflow/ragflow",
+          "url": "https://github.com/infiniflow/ragflow",
+          "description_en": "RAGFlow is an open-source RAG engine based on deep document understanding.",
+          "summary_zh": "基于深度文档理解的开源 RAG 引擎，擅长复杂 PDF 表格、版面解析与可溯源问答。",
+          "language": "Python",
+          "stars": 46700,
+          "delta_text": "+3,020 this month",
+          "is_ai": true,
+          "ai_tags": [
+            "RAG",
+            "LLM"
+          ],
+          "topics": [
+            "rag",
+            "document-parsing",
+            "llm",
+            "retrieval"
+          ],
+          "created_at": "2022-06-18T10:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 15,
+          "full_name": "run-llama/llama_index",
+          "url": "https://github.com/run-llama/llama_index",
+          "description_en": "LlamaIndex is the leading framework for building LLM-powered agents over your data.",
+          "summary_zh": "连接私有知识库与大模型的数据框架，提供丰富的数据连接器与检索 Agent 流水线。",
+          "language": "Python",
+          "stars": 41800,
+          "delta_text": "+2,860 this month",
+          "is_ai": true,
+          "ai_tags": [
+            "RAG",
+            "Agent"
+          ],
+          "topics": [
+            "rag",
+            "llamaindex",
+            "agents",
+            "knowledge-graph"
+          ],
+          "created_at": "2022-06-18T10:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 16,
+          "full_name": "ggerganov/whisper.cpp",
+          "url": "https://github.com/ggerganov/whisper.cpp",
+          "description_en": "Port of OpenAI Whisper automatic speech recognition model in C/C++.",
+          "summary_zh": "OpenAI Whisper 语音识别模型的零依赖 C/C++ 高性能移植版，支持端侧实时转写。",
+          "language": "C++",
+          "stars": 39700,
+          "delta_text": "+2,700 this month",
+          "is_ai": true,
+          "ai_tags": [
+            "Multimodal",
+            "Inference"
+          ],
+          "topics": [
+            "speech-recognition",
+            "whisper",
+            "cpp",
+            "audio"
+          ],
+          "created_at": "2022-06-18T10:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 17,
+          "full_name": "modelcontextprotocol/servers",
+          "url": "https://github.com/modelcontextprotocol/servers",
+          "description_en": "Official reference implementations for the Model Context Protocol (MCP) to connect LLMs with tools.",
+          "summary_zh": "Model Context Protocol 官方参考服务端集合，标准化大模型访问本地工具与数据源。",
+          "language": "TypeScript",
+          "stars": 34200,
+          "delta_text": "+2,540 this month",
+          "is_ai": true,
+          "ai_tags": [
+            "Agent",
+            "Infra"
+          ],
+          "topics": [
+            "mcp",
+            "protocol",
+            "agents",
+            "typescript"
+          ],
+          "created_at": "2022-06-18T10:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 18,
+          "full_name": "milvus-io/milvus",
+          "url": "https://github.com/milvus-io/milvus",
+          "description_en": "A cloud-native vector database built for scalable similarity search and AI applications.",
+          "summary_zh": "云原生分布式向量数据库，支持百亿级向量的毫秒级检索与冷热分层存储。",
+          "language": "Go",
+          "stars": 33600,
+          "delta_text": "+2,380 this month",
+          "is_ai": true,
+          "ai_tags": [
+            "Infra",
+            "RAG"
+          ],
+          "topics": [
+            "vector-search",
+            "milvus",
+            "golang",
+            "rag"
+          ],
+          "created_at": "2022-06-18T10:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 19,
+          "full_name": "qdrant/qdrant",
+          "url": "https://github.com/qdrant/qdrant",
+          "description_en": "High-performance, massive-scale vector database and vector similarity search engine written in Rust.",
+          "summary_zh": "高性能 Rust 向量搜索引擎，支持混合检索、量化压缩与分布式高并发过滤。",
+          "language": "Rust",
+          "stars": 24900,
+          "delta_text": "+2,220 this month",
+          "is_ai": true,
+          "ai_tags": [
+            "Infra",
+            "RAG"
+          ],
+          "topics": [
+            "vector-database",
+            "rust",
+            "embeddings",
+            "rag"
+          ],
+          "created_at": "2022-06-18T10:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 20,
+          "full_name": "langchain-ai/langgraph",
+          "url": "https://github.com/langchain-ai/langgraph",
+          "description_en": "Build resilient language agents as graphs with stateful cycles, checkpoints, and human-in-the-loop.",
+          "summary_zh": "面向有状态多智能体工作流的图编排框架，支持循环、持久化与人工介入。",
+          "language": "Python",
+          "stars": 24300,
+          "delta_text": "+2,060 this month",
+          "is_ai": true,
+          "ai_tags": [
+            "Agent",
+            "LLM"
+          ],
+          "topics": [
+            "agents",
+            "workflow",
+            "llm",
+            "langgraph"
+          ],
+          "created_at": "2022-06-18T10:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        }
+      ]
+    },
+    "daily": {
+      "all": [
+        {
+          "rank": 1,
+          "full_name": "browser-use/browser-use",
+          "url": "https://github.com/browser-use/browser-use",
+          "description_en": "Make websites accessible for AI agents with Playwright-powered browser control and structured DOM extraction.",
+          "summary_zh": "让 AI Agent 直接操控浏览器完成网页检索、表单填写与多步自动化任务。",
+          "language": "Python",
+          "stars": 48600,
+          "delta_text": "+2,640 today",
+          "is_ai": true,
+          "ai_tags": [
+            "Agent",
+            "Browser"
+          ],
+          "topics": [
+            "ai-agents",
+            "browser-automation",
+            "llm",
+            "playwright"
+          ],
+          "created_at": "2024-03-10T08:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 2,
+          "full_name": "astral-sh/uv",
+          "url": "https://github.com/astral-sh/uv",
+          "description_en": "An extremely fast Python package and project manager, written in Rust.",
+          "summary_zh": "Rust 编写的超高速 Python 包与项目管理器，比传统 pip 快 10–100 倍。",
+          "language": "Rust",
+          "stars": 47200,
+          "delta_text": "+2,545 today",
+          "is_ai": false,
+          "ai_tags": [],
+          "topics": [
+            "python",
+            "packaging",
+            "rust",
+            "cli"
+          ],
+          "created_at": "2024-03-10T08:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 3,
+          "full_name": "modelcontextprotocol/servers",
+          "url": "https://github.com/modelcontextprotocol/servers",
+          "description_en": "Official reference implementations for the Model Context Protocol (MCP) to connect LLMs with tools.",
+          "summary_zh": "Model Context Protocol 官方参考服务端集合，标准化大模型访问本地工具与数据源。",
+          "language": "TypeScript",
+          "stars": 34200,
+          "delta_text": "+2,450 today",
+          "is_ai": true,
+          "ai_tags": [
+            "Agent",
+            "Infra"
+          ],
+          "topics": [
+            "mcp",
+            "protocol",
+            "agents",
+            "typescript"
+          ],
+          "created_at": "2024-03-10T08:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 4,
+          "full_name": "vllm-project/vllm",
+          "url": "https://github.com/vllm-project/vllm",
+          "description_en": "A high-throughput and memory-efficient inference and serving engine for LLMs using PagedAttention.",
+          "summary_zh": "基于 PagedAttention 的高吞吐大模型推理与服务引擎，显著降低显存碎片。",
+          "language": "Python",
+          "stars": 52400,
+          "delta_text": "+2,355 today",
+          "is_ai": true,
+          "ai_tags": [
+            "LLM",
+            "Inference"
+          ],
+          "topics": [
+            "llm",
+            "inference",
+            "cuda",
+            "pagedattention"
+          ],
+          "created_at": "2024-03-10T08:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 5,
+          "full_name": "tauri-apps/tauri",
+          "url": "https://github.com/tauri-apps/tauri",
+          "description_en": "Build smaller, faster, and more secure desktop and mobile applications with a web frontend.",
+          "summary_zh": "使用 Web 前端技术与 Rust 后端构建轻量、安全跨平台桌面与移动应用的框架。",
+          "language": "Rust",
+          "stars": 91200,
+          "delta_text": "+2,260 today",
+          "is_ai": false,
+          "ai_tags": [],
+          "topics": [
+            "rust",
+            "desktop",
+            "cross-platform",
+            "webview"
+          ],
+          "created_at": "2024-03-10T08:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 6,
+          "full_name": "sgl-project/sglang",
+          "url": "https://github.com/sgl-project/sglang",
+          "description_en": "SGLang is a fast serving framework for large language models and vision language models.",
+          "summary_zh": "面向复杂结构化生成与多轮前缀复用的高速大模型推理框架，RadixAttention 加持。",
+          "language": "Python",
+          "stars": 16400,
+          "delta_text": "+2,165 today",
+          "is_ai": true,
+          "ai_tags": [
+            "Inference",
+            "Multimodal"
+          ],
+          "topics": [
+            "sglang",
+            "llm-serving",
+            "radix-attention",
+            "cuda"
+          ],
+          "created_at": "2024-03-10T08:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 7,
+          "full_name": "oven-sh/bun",
+          "url": "https://github.com/oven-sh/bun",
+          "description_en": "Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one.",
+          "summary_zh": "集运行时、打包器、测试运行器与包管理器于一体的极速 JavaScript/TypeScript 工具链。",
+          "language": "C++",
+          "stars": 78300,
+          "delta_text": "+2,070 today",
+          "is_ai": false,
+          "ai_tags": [],
+          "topics": [
+            "javascript",
+            "typescript",
+            "runtime",
+            "zig"
+          ],
+          "created_at": "2024-03-10T08:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 8,
+          "full_name": "All-Hands-AI/OpenHands",
+          "url": "https://github.com/All-Hands-AI/OpenHands",
+          "description_en": "OpenHands: Code Less, Make More — autonomous AI software engineering agents in sandboxed environments.",
+          "summary_zh": "开源 AI 软件开发智能体平台，可在沙箱终端中自主编写代码、修 Bug 与执行测试。",
+          "language": "Python",
+          "stars": 53100,
+          "delta_text": "+1,975 today",
+          "is_ai": true,
+          "ai_tags": [
+            "Agent",
+            "LLM"
+          ],
+          "topics": [
+            "ai-agent",
+            "coding-agent",
+            "sandbox",
+            "automation"
+          ],
+          "created_at": "2024-03-10T08:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 9,
+          "full_name": "huggingface/candle",
+          "url": "https://github.com/huggingface/candle",
+          "description_en": "Minimalist ML framework for Rust focused on performance, serverless deployment, and GPU kernels.",
+          "summary_zh": "Rust 原生极简机器学习框架，支持无 Python 依赖的端侧与 Serverless 模型推理。",
+          "language": "Rust",
+          "stars": 18900,
+          "delta_text": "+1,880 today",
+          "is_ai": true,
+          "ai_tags": [
+            "Infra",
+            "Inference"
+          ],
+          "topics": [
+            "rust",
+            "machine-learning",
+            "inference",
+            "wasm"
+          ],
+          "created_at": "2024-03-10T08:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 10,
+          "full_name": "supabase/supabase",
+          "url": "https://github.com/supabase/supabase",
+          "description_en": "The open source Firebase alternative powered by Postgres.",
+          "summary_zh": "开源 Firebase 替代方案，基于 PostgreSQL 提供鉴权、实时订阅、存储与边缘函数。",
+          "language": "TypeScript",
+          "stars": 81400,
+          "delta_text": "+1,785 today",
+          "is_ai": false,
+          "ai_tags": [],
+          "topics": [
+            "postgres",
+            "baas",
+            "typescript",
+            "realtime"
+          ],
+          "created_at": "2024-03-10T08:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 11,
+          "full_name": "infiniflow/ragflow",
+          "url": "https://github.com/infiniflow/ragflow",
+          "description_en": "RAGFlow is an open-source RAG engine based on deep document understanding.",
+          "summary_zh": "基于深度文档理解的开源 RAG 引擎，擅长复杂 PDF 表格、版面解析与可溯源问答。",
+          "language": "Python",
+          "stars": 46700,
+          "delta_text": "+1,690 today",
+          "is_ai": true,
+          "ai_tags": [
+            "RAG",
+            "LLM"
+          ],
+          "topics": [
+            "rag",
+            "document-parsing",
+            "llm",
+            "retrieval"
+          ],
+          "created_at": "2024-03-10T08:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 12,
+          "full_name": "vercel/ai",
+          "url": "https://github.com/vercel/ai",
+          "description_en": "Build AI-powered applications with React, Next.js, Vue, and Svelte using a unified provider interface.",
+          "summary_zh": "全栈 TypeScript AI SDK，统一各大模型流式输出、工具调用与 React UI 钩子。",
+          "language": "TypeScript",
+          "stars": 19800,
+          "delta_text": "+1,595 today",
+          "is_ai": true,
+          "ai_tags": [
+            "LLM",
+            "Agent"
+          ],
+          "topics": [
+            "typescript",
+            "ai-sdk",
+            "streaming",
+            "nextjs"
+          ],
+          "created_at": "2024-03-10T08:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 13,
+          "full_name": "grafana/grafana",
+          "url": "https://github.com/grafana/grafana",
+          "description_en": "The open and composable observability and data visualization platform.",
+          "summary_zh": "开源可观测性与指标可视化平台，支持多数据源统一监控看板与告警编排。",
+          "language": "Go",
+          "stars": 67800,
+          "delta_text": "+1,500 today",
+          "is_ai": false,
+          "ai_tags": [],
+          "topics": [
+            "observability",
+            "monitoring",
+            "metrics",
+            "golang"
+          ],
+          "created_at": "2024-03-10T08:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 14,
+          "full_name": "qdrant/qdrant",
+          "url": "https://github.com/qdrant/qdrant",
+          "description_en": "High-performance, massive-scale vector database and vector similarity search engine written in Rust.",
+          "summary_zh": "高性能 Rust 向量搜索引擎，支持混合检索、量化压缩与分布式高并发过滤。",
+          "language": "Rust",
+          "stars": 24900,
+          "delta_text": "+1,405 today",
+          "is_ai": true,
+          "ai_tags": [
+            "Infra",
+            "RAG"
+          ],
+          "topics": [
+            "vector-database",
+            "rust",
+            "embeddings",
+            "rag"
+          ],
+          "created_at": "2024-03-10T08:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 15,
+          "full_name": "ggml-org/llama.cpp",
+          "url": "https://github.com/ggml-org/llama.cpp",
+          "description_en": "LLM inference in C/C++ with minimal setup and state-of-the-art performance across hardware.",
+          "summary_zh": "纯 C/C++ 实现的大模型端侧量化推理引擎，支持 Apple Silicon 与 CPU/GPU 混合部署。",
+          "language": "C++",
+          "stars": 79400,
+          "delta_text": "+1,310 today",
+          "is_ai": true,
+          "ai_tags": [
+            "Inference",
+            "Infra"
+          ],
+          "topics": [
+            "cpp",
+            "gguf",
+            "quantization",
+            "inference"
+          ],
+          "created_at": "2024-03-10T08:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 16,
+          "full_name": "tailwindlabs/tailwindcss",
+          "url": "https://github.com/tailwindlabs/tailwindcss",
+          "description_en": "A utility-first CSS framework for rapid UI development.",
+          "summary_zh": "实用优先的原子化 CSS 框架，直接在 HTML/JSX 中高效构建现代响应式界面。",
+          "language": "TypeScript",
+          "stars": 87100,
+          "delta_text": "+1,215 today",
+          "is_ai": false,
+          "ai_tags": [],
+          "topics": [
+            "css",
+            "tailwind",
+            "design-system",
+            "frontend"
+          ],
+          "created_at": "2024-03-10T08:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 17,
+          "full_name": "langchain-ai/langgraph",
+          "url": "https://github.com/langchain-ai/langgraph",
+          "description_en": "Build resilient language agents as graphs with stateful cycles, checkpoints, and human-in-the-loop.",
+          "summary_zh": "面向有状态多智能体工作流的图编排框架，支持循环、持久化与人工介入。",
+          "language": "Python",
+          "stars": 24300,
+          "delta_text": "+1,120 today",
+          "is_ai": true,
+          "ai_tags": [
+            "Agent",
+            "LLM"
+          ],
+          "topics": [
+            "agents",
+            "workflow",
+            "llm",
+            "langgraph"
+          ],
+          "created_at": "2024-03-10T08:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 18,
+          "full_name": "milvus-io/milvus",
+          "url": "https://github.com/milvus-io/milvus",
+          "description_en": "A cloud-native vector database built for scalable similarity search and AI applications.",
+          "summary_zh": "云原生分布式向量数据库，支持百亿级向量的毫秒级检索与冷热分层存储。",
+          "language": "Go",
+          "stars": 33600,
+          "delta_text": "+1,025 today",
+          "is_ai": true,
+          "ai_tags": [
+            "Infra",
+            "RAG"
+          ],
+          "topics": [
+            "vector-search",
+            "milvus",
+            "golang",
+            "rag"
+          ],
+          "created_at": "2024-03-10T08:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 19,
+          "full_name": "neovim/neovim",
+          "url": "https://github.com/neovim/neovim",
+          "description_en": "Vim-fork focused on extensibility and usability.",
+          "summary_zh": "面向现代开发者的可扩展 Vim 分支，原生集成 LSP、Tree-sitter 与异步插件架构。",
+          "language": "C++",
+          "stars": 87900,
+          "delta_text": "+930 today",
+          "is_ai": false,
+          "ai_tags": [],
+          "topics": [
+            "neovim",
+            "editor",
+            "lua",
+            "lsp"
+          ],
+          "created_at": "2024-03-10T08:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 20,
+          "full_name": "QwenLM/Qwen2.5",
+          "url": "https://github.com/QwenLM/Qwen2.5",
+          "description_en": "Qwen2.5 is the large language model series developed by Qwen team, Alibaba Cloud.",
+          "summary_zh": "通义千问开源大语言模型系列，涵盖多尺寸稠密模型及代码、数学专项增强版本。",
+          "language": "Python",
+          "stars": 21400,
+          "delta_text": "+835 today",
+          "is_ai": true,
+          "ai_tags": [
+            "LLM",
+            "Multimodal"
+          ],
+          "topics": [
+            "qwen",
+            "llm",
+            "coding-llm",
+            "open-weights"
+          ],
+          "created_at": "2024-03-10T08:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        }
+      ],
+      "ai": [
+        {
+          "rank": 1,
+          "full_name": "browser-use/browser-use",
+          "url": "https://github.com/browser-use/browser-use",
+          "description_en": "Make websites accessible for AI agents with Playwright-powered browser control and structured DOM extraction.",
+          "summary_zh": "让 AI Agent 直接操控浏览器完成网页检索、表单填写与多步自动化任务。",
+          "language": "Python",
+          "stars": 48600,
+          "delta_text": "+2,640 today",
+          "is_ai": true,
+          "ai_tags": [
+            "Agent",
+            "Browser"
+          ],
+          "topics": [
+            "ai-agents",
+            "browser-automation",
+            "llm",
+            "playwright"
+          ],
+          "created_at": "2024-04-15T08:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 2,
+          "full_name": "vllm-project/vllm",
+          "url": "https://github.com/vllm-project/vllm",
+          "description_en": "A high-throughput and memory-efficient inference and serving engine for LLMs using PagedAttention.",
+          "summary_zh": "基于 PagedAttention 的高吞吐大模型推理与服务引擎，显著降低显存碎片。",
+          "language": "Python",
+          "stars": 52400,
+          "delta_text": "+2,550 today",
+          "is_ai": true,
+          "ai_tags": [
+            "LLM",
+            "Inference"
+          ],
+          "topics": [
+            "llm",
+            "inference",
+            "cuda",
+            "pagedattention"
+          ],
+          "created_at": "2024-04-15T08:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 3,
+          "full_name": "ollama/ollama",
+          "url": "https://github.com/ollama/ollama",
+          "description_en": "Get up and running with Llama, DeepSeek, Qwen, and other large language models locally.",
+          "summary_zh": "跨平台本地大模型一键运行工具，内置模型仓库与兼容 OpenAI 的本地 API。",
+          "language": "Go",
+          "stars": 128500,
+          "delta_text": "+2,460 today",
+          "is_ai": true,
+          "ai_tags": [
+            "LLM",
+            "Infra"
+          ],
+          "topics": [
+            "llm",
+            "local-ai",
+            "golang",
+            "inference"
+          ],
+          "created_at": "2024-04-15T08:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 4,
+          "full_name": "langchain-ai/langgraph",
+          "url": "https://github.com/langchain-ai/langgraph",
+          "description_en": "Build resilient language agents as graphs with stateful cycles, checkpoints, and human-in-the-loop.",
+          "summary_zh": "面向有状态多智能体工作流的图编排框架，支持循环、持久化与人工介入。",
+          "language": "Python",
+          "stars": 24300,
+          "delta_text": "+2,370 today",
+          "is_ai": true,
+          "ai_tags": [
+            "Agent",
+            "LLM"
+          ],
+          "topics": [
+            "agents",
+            "workflow",
+            "llm",
+            "langgraph"
+          ],
+          "created_at": "2024-04-15T08:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 5,
+          "full_name": "deepseek-ai/DeepSeek-V3",
+          "url": "https://github.com/deepseek-ai/DeepSeek-V3",
+          "description_en": "Open-source Mixture-of-Experts language model with Multi-head Latent Attention and FP8 training.",
+          "summary_zh": "开源 MoE 旗舰基座模型，采用 MLA 注意力与无辅助损失负载均衡实现高性价比推理。",
+          "language": "Python",
+          "stars": 89200,
+          "delta_text": "+2,280 today",
+          "is_ai": true,
+          "ai_tags": [
+            "LLM",
+            "Infra"
+          ],
+          "topics": [
+            "moe",
+            "deepseek",
+            "llm",
+            "transformer"
+          ],
+          "created_at": "2024-04-15T08:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 6,
+          "full_name": "vercel/ai",
+          "url": "https://github.com/vercel/ai",
+          "description_en": "Build AI-powered applications with React, Next.js, Vue, and Svelte using a unified provider interface.",
+          "summary_zh": "全栈 TypeScript AI SDK，统一各大模型流式输出、工具调用与 React UI 钩子。",
+          "language": "TypeScript",
+          "stars": 19800,
+          "delta_text": "+2,190 today",
+          "is_ai": true,
+          "ai_tags": [
+            "LLM",
+            "Agent"
+          ],
+          "topics": [
+            "typescript",
+            "ai-sdk",
+            "streaming",
+            "nextjs"
+          ],
+          "created_at": "2024-04-15T08:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 7,
+          "full_name": "huggingface/transformers",
+          "url": "https://github.com/huggingface/transformers",
+          "description_en": "State-of-the-art Machine Learning for PyTorch, TensorFlow, and JAX across text, vision, and audio.",
+          "summary_zh": "覆盖文本、视觉、音频与多模态模型的标准深度学习推理与微调框架。",
+          "language": "Python",
+          "stars": 146000,
+          "delta_text": "+2,100 today",
+          "is_ai": true,
+          "ai_tags": [
+            "Multimodal",
+            "LLM"
+          ],
+          "topics": [
+            "transformers",
+            "pytorch",
+            "multimodal",
+            "nlp"
+          ],
+          "created_at": "2024-04-15T08:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 8,
+          "full_name": "ggml-org/llama.cpp",
+          "url": "https://github.com/ggml-org/llama.cpp",
+          "description_en": "LLM inference in C/C++ with minimal setup and state-of-the-art performance across hardware.",
+          "summary_zh": "纯 C/C++ 实现的大模型端侧量化推理引擎，支持 Apple Silicon 与 CPU/GPU 混合部署。",
+          "language": "C++",
+          "stars": 79400,
+          "delta_text": "+2,010 today",
+          "is_ai": true,
+          "ai_tags": [
+            "Inference",
+            "Infra"
+          ],
+          "topics": [
+            "cpp",
+            "gguf",
+            "quantization",
+            "inference"
+          ],
+          "created_at": "2024-04-15T08:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 9,
+          "full_name": "huggingface/candle",
+          "url": "https://github.com/huggingface/candle",
+          "description_en": "Minimalist ML framework for Rust focused on performance, serverless deployment, and GPU kernels.",
+          "summary_zh": "Rust 原生极简机器学习框架，支持无 Python 依赖的端侧与 Serverless 模型推理。",
+          "language": "Rust",
+          "stars": 18900,
+          "delta_text": "+1,920 today",
+          "is_ai": true,
+          "ai_tags": [
+            "Infra",
+            "Inference"
+          ],
+          "topics": [
+            "rust",
+            "machine-learning",
+            "inference",
+            "wasm"
+          ],
+          "created_at": "2024-04-15T08:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 10,
+          "full_name": "infiniflow/ragflow",
+          "url": "https://github.com/infiniflow/ragflow",
+          "description_en": "RAGFlow is an open-source RAG engine based on deep document understanding.",
+          "summary_zh": "基于深度文档理解的开源 RAG 引擎，擅长复杂 PDF 表格、版面解析与可溯源问答。",
+          "language": "Python",
+          "stars": 46700,
+          "delta_text": "+1,830 today",
+          "is_ai": true,
+          "ai_tags": [
+            "RAG",
+            "LLM"
+          ],
+          "topics": [
+            "rag",
+            "document-parsing",
+            "llm",
+            "retrieval"
+          ],
+          "created_at": "2024-04-15T08:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 11,
+          "full_name": "qdrant/qdrant",
+          "url": "https://github.com/qdrant/qdrant",
+          "description_en": "High-performance, massive-scale vector database and vector similarity search engine written in Rust.",
+          "summary_zh": "高性能 Rust 向量搜索引擎，支持混合检索、量化压缩与分布式高并发过滤。",
+          "language": "Rust",
+          "stars": 24900,
+          "delta_text": "+1,740 today",
+          "is_ai": true,
+          "ai_tags": [
+            "Infra",
+            "RAG"
+          ],
+          "topics": [
+            "vector-database",
+            "rust",
+            "embeddings",
+            "rag"
+          ],
+          "created_at": "2024-04-15T08:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 12,
+          "full_name": "sgl-project/sglang",
+          "url": "https://github.com/sgl-project/sglang",
+          "description_en": "SGLang is a fast serving framework for large language models and vision language models.",
+          "summary_zh": "面向复杂结构化生成与多轮前缀复用的高速大模型推理框架，RadixAttention 加持。",
+          "language": "Python",
+          "stars": 16400,
+          "delta_text": "+1,650 today",
+          "is_ai": true,
+          "ai_tags": [
+            "Inference",
+            "Multimodal"
+          ],
+          "topics": [
+            "sglang",
+            "llm-serving",
+            "radix-attention",
+            "cuda"
+          ],
+          "created_at": "2024-04-15T08:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 13,
+          "full_name": "All-Hands-AI/OpenHands",
+          "url": "https://github.com/All-Hands-AI/OpenHands",
+          "description_en": "OpenHands: Code Less, Make More — autonomous AI software engineering agents in sandboxed environments.",
+          "summary_zh": "开源 AI 软件开发智能体平台，可在沙箱终端中自主编写代码、修 Bug 与执行测试。",
+          "language": "Python",
+          "stars": 53100,
+          "delta_text": "+1,560 today",
+          "is_ai": true,
+          "ai_tags": [
+            "Agent",
+            "LLM"
+          ],
+          "topics": [
+            "ai-agent",
+            "coding-agent",
+            "sandbox",
+            "automation"
+          ],
+          "created_at": "2024-04-15T08:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 14,
+          "full_name": "comfyanonymous/ComfyUI",
+          "url": "https://github.com/comfyanonymous/ComfyUI",
+          "description_en": "The most powerful and modular diffusion model GUI, API and backend with a graph/nodes interface.",
+          "summary_zh": "节点式多模态扩散模型可视化工作流引擎，支持图像与视频生成的精细编排。",
+          "language": "Python",
+          "stars": 76300,
+          "delta_text": "+1,470 today",
+          "is_ai": true,
+          "ai_tags": [
+            "Multimodal",
+            "Infra"
+          ],
+          "topics": [
+            "diffusion",
+            "image-generation",
+            "video-ai",
+            "workflow"
+          ],
+          "created_at": "2024-04-15T08:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 15,
+          "full_name": "run-llama/llama_index",
+          "url": "https://github.com/run-llama/llama_index",
+          "description_en": "LlamaIndex is the leading framework for building LLM-powered agents over your data.",
+          "summary_zh": "连接私有知识库与大模型的数据框架，提供丰富的数据连接器与检索 Agent 流水线。",
+          "language": "Python",
+          "stars": 41800,
+          "delta_text": "+1,380 today",
+          "is_ai": true,
+          "ai_tags": [
+            "RAG",
+            "Agent"
+          ],
+          "topics": [
+            "rag",
+            "llamaindex",
+            "agents",
+            "knowledge-graph"
+          ],
+          "created_at": "2024-04-15T08:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 16,
+          "full_name": "modelcontextprotocol/servers",
+          "url": "https://github.com/modelcontextprotocol/servers",
+          "description_en": "Official reference implementations for the Model Context Protocol (MCP) to connect LLMs with tools.",
+          "summary_zh": "Model Context Protocol 官方参考服务端集合，标准化大模型访问本地工具与数据源。",
+          "language": "TypeScript",
+          "stars": 34200,
+          "delta_text": "+1,290 today",
+          "is_ai": true,
+          "ai_tags": [
+            "Agent",
+            "Infra"
+          ],
+          "topics": [
+            "mcp",
+            "protocol",
+            "agents",
+            "typescript"
+          ],
+          "created_at": "2024-04-15T08:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 17,
+          "full_name": "FoundationAgents/MetaGPT",
+          "url": "https://github.com/FoundationAgents/MetaGPT",
+          "description_en": "The Multi-Agent Framework: First AI Software Company, Towards Natural Language Programming.",
+          "summary_zh": "多智能体协作软件公司框架，将标准作业流程编排进产品、架构与开发 Agent 中。",
+          "language": "Python",
+          "stars": 54900,
+          "delta_text": "+1,200 today",
+          "is_ai": true,
+          "ai_tags": [
+            "Agent",
+            "LLM"
+          ],
+          "topics": [
+            "multi-agent",
+            "metagpt",
+            "autonomous-agents",
+            "llm"
+          ],
+          "created_at": "2024-04-15T08:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 18,
+          "full_name": "milvus-io/milvus",
+          "url": "https://github.com/milvus-io/milvus",
+          "description_en": "A cloud-native vector database built for scalable similarity search and AI applications.",
+          "summary_zh": "云原生分布式向量数据库，支持百亿级向量的毫秒级检索与冷热分层存储。",
+          "language": "Go",
+          "stars": 33600,
+          "delta_text": "+1,110 today",
+          "is_ai": true,
+          "ai_tags": [
+            "Infra",
+            "RAG"
+          ],
+          "topics": [
+            "vector-search",
+            "milvus",
+            "golang",
+            "rag"
+          ],
+          "created_at": "2024-04-15T08:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 19,
+          "full_name": "ggerganov/whisper.cpp",
+          "url": "https://github.com/ggerganov/whisper.cpp",
+          "description_en": "Port of OpenAI Whisper automatic speech recognition model in C/C++.",
+          "summary_zh": "OpenAI Whisper 语音识别模型的零依赖 C/C++ 高性能移植版，支持端侧实时转写。",
+          "language": "C++",
+          "stars": 39700,
+          "delta_text": "+1,020 today",
+          "is_ai": true,
+          "ai_tags": [
+            "Multimodal",
+            "Inference"
+          ],
+          "topics": [
+            "speech-recognition",
+            "whisper",
+            "cpp",
+            "audio"
+          ],
+          "created_at": "2024-04-15T08:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 20,
+          "full_name": "langgenius/dify",
+          "url": "https://github.com/langgenius/dify",
+          "description_en": "Dify is an open-source LLM app development platform combining Agentic workflow and RAG pipeline.",
+          "summary_zh": "可视化 LLM 应用与 Agent 编排平台，集成工作流、RAG 知识库与模型可观测性。",
+          "language": "TypeScript",
+          "stars": 92400,
+          "delta_text": "+930 today",
+          "is_ai": true,
+          "ai_tags": [
+            "Agent",
+            "LLM"
+          ],
+          "topics": [
+            "llmops",
+            "rag",
+            "agent-workflow",
+            "typescript"
+          ],
+          "created_at": "2024-04-15T08:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        }
+      ]
+    },
+    "weekly": {
+      "all": [
+        {
+          "rank": 1,
+          "full_name": "modelcontextprotocol/servers",
+          "url": "https://github.com/modelcontextprotocol/servers",
+          "description_en": "Official reference implementations for the Model Context Protocol (MCP) to connect LLMs with tools.",
+          "summary_zh": "Model Context Protocol 官方参考服务端集合，标准化大模型访问本地工具与数据源。",
+          "language": "TypeScript",
+          "stars": 34200,
+          "delta_text": "+9,850 this week",
+          "is_ai": true,
+          "ai_tags": [
+            "Agent",
+            "Infra"
+          ],
+          "topics": [
+            "mcp",
+            "protocol",
+            "agents",
+            "typescript"
+          ],
+          "created_at": "2024-02-20T09:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 2,
+          "full_name": "browser-use/browser-use",
+          "url": "https://github.com/browser-use/browser-use",
+          "description_en": "Make websites accessible for AI agents with Playwright-powered browser control and structured DOM extraction.",
+          "summary_zh": "让 AI Agent 直接操控浏览器完成网页检索、表单填写与多步自动化任务。",
+          "language": "Python",
+          "stars": 48600,
+          "delta_text": "+9,510 this week",
+          "is_ai": true,
+          "ai_tags": [
+            "Agent",
+            "Browser"
+          ],
+          "topics": [
+            "ai-agents",
+            "browser-automation",
+            "llm",
+            "playwright"
+          ],
+          "created_at": "2024-02-20T09:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 3,
+          "full_name": "astral-sh/uv",
+          "url": "https://github.com/astral-sh/uv",
+          "description_en": "An extremely fast Python package and project manager, written in Rust.",
+          "summary_zh": "Rust 编写的超高速 Python 包与项目管理器，比传统 pip 快 10–100 倍。",
+          "language": "Rust",
+          "stars": 47200,
+          "delta_text": "+9,170 this week",
+          "is_ai": false,
+          "ai_tags": [],
+          "topics": [
+            "python",
+            "packaging",
+            "rust",
+            "cli"
+          ],
+          "created_at": "2024-02-20T09:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 4,
+          "full_name": "deepseek-ai/DeepSeek-V3",
+          "url": "https://github.com/deepseek-ai/DeepSeek-V3",
+          "description_en": "Open-source Mixture-of-Experts language model with Multi-head Latent Attention and FP8 training.",
+          "summary_zh": "开源 MoE 旗舰基座模型，采用 MLA 注意力与无辅助损失负载均衡实现高性价比推理。",
+          "language": "Python",
+          "stars": 89200,
+          "delta_text": "+8,830 this week",
+          "is_ai": true,
+          "ai_tags": [
+            "LLM",
+            "Infra"
+          ],
+          "topics": [
+            "moe",
+            "deepseek",
+            "llm",
+            "transformer"
+          ],
+          "created_at": "2024-02-20T09:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 5,
+          "full_name": "langgenius/dify",
+          "url": "https://github.com/langgenius/dify",
+          "description_en": "Dify is an open-source LLM app development platform combining Agentic workflow and RAG pipeline.",
+          "summary_zh": "可视化 LLM 应用与 Agent 编排平台，集成工作流、RAG 知识库与模型可观测性。",
+          "language": "TypeScript",
+          "stars": 92400,
+          "delta_text": "+8,490 this week",
+          "is_ai": true,
+          "ai_tags": [
+            "Agent",
+            "LLM"
+          ],
+          "topics": [
+            "llmops",
+            "rag",
+            "agent-workflow",
+            "typescript"
+          ],
+          "created_at": "2024-02-20T09:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 6,
+          "full_name": "oven-sh/bun",
+          "url": "https://github.com/oven-sh/bun",
+          "description_en": "Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one.",
+          "summary_zh": "集运行时、打包器、测试运行器与包管理器于一体的极速 JavaScript/TypeScript 工具链。",
+          "language": "C++",
+          "stars": 78300,
+          "delta_text": "+8,150 this week",
+          "is_ai": false,
+          "ai_tags": [],
+          "topics": [
+            "javascript",
+            "typescript",
+            "runtime",
+            "zig"
+          ],
+          "created_at": "2024-02-20T09:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 7,
+          "full_name": "open-webui/open-webui",
+          "url": "https://github.com/open-webui/open-webui",
+          "description_en": "User-friendly AI Interface supporting Ollama, OpenAI APIs, RAG, and multimodal tools.",
+          "summary_zh": "高颜值离线优先的开源大模型对话界面，无缝对接 Ollama 与 OpenAI 兼容后端。",
+          "language": "TypeScript",
+          "stars": 86500,
+          "delta_text": "+7,810 this week",
+          "is_ai": true,
+          "ai_tags": [
+            "LLM",
+            "Multimodal"
+          ],
+          "topics": [
+            "webui",
+            "ollama",
+            "rag",
+            "typescript"
+          ],
+          "created_at": "2024-02-20T09:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 8,
+          "full_name": "sgl-project/sglang",
+          "url": "https://github.com/sgl-project/sglang",
+          "description_en": "SGLang is a fast serving framework for large language models and vision language models.",
+          "summary_zh": "面向复杂结构化生成与多轮前缀复用的高速大模型推理框架，RadixAttention 加持。",
+          "language": "Python",
+          "stars": 16400,
+          "delta_text": "+7,470 this week",
+          "is_ai": true,
+          "ai_tags": [
+            "Inference",
+            "Multimodal"
+          ],
+          "topics": [
+            "sglang",
+            "llm-serving",
+            "radix-attention",
+            "cuda"
+          ],
+          "created_at": "2024-02-20T09:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 9,
+          "full_name": "supabase/supabase",
+          "url": "https://github.com/supabase/supabase",
+          "description_en": "The open source Firebase alternative powered by Postgres.",
+          "summary_zh": "开源 Firebase 替代方案，基于 PostgreSQL 提供鉴权、实时订阅、存储与边缘函数。",
+          "language": "TypeScript",
+          "stars": 81400,
+          "delta_text": "+7,130 this week",
+          "is_ai": false,
+          "ai_tags": [],
+          "topics": [
+            "postgres",
+            "baas",
+            "typescript",
+            "realtime"
+          ],
+          "created_at": "2024-02-20T09:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 10,
+          "full_name": "All-Hands-AI/OpenHands",
+          "url": "https://github.com/All-Hands-AI/OpenHands",
+          "description_en": "OpenHands: Code Less, Make More — autonomous AI software engineering agents in sandboxed environments.",
+          "summary_zh": "开源 AI 软件开发智能体平台，可在沙箱终端中自主编写代码、修 Bug 与执行测试。",
+          "language": "Python",
+          "stars": 53100,
+          "delta_text": "+6,790 this week",
+          "is_ai": true,
+          "ai_tags": [
+            "Agent",
+            "LLM"
+          ],
+          "topics": [
+            "ai-agent",
+            "coding-agent",
+            "sandbox",
+            "automation"
+          ],
+          "created_at": "2024-02-20T09:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 11,
+          "full_name": "infiniflow/ragflow",
+          "url": "https://github.com/infiniflow/ragflow",
+          "description_en": "RAGFlow is an open-source RAG engine based on deep document understanding.",
+          "summary_zh": "基于深度文档理解的开源 RAG 引擎，擅长复杂 PDF 表格、版面解析与可溯源问答。",
+          "language": "Python",
+          "stars": 46700,
+          "delta_text": "+6,450 this week",
+          "is_ai": true,
+          "ai_tags": [
+            "RAG",
+            "LLM"
+          ],
+          "topics": [
+            "rag",
+            "document-parsing",
+            "llm",
+            "retrieval"
+          ],
+          "created_at": "2024-02-20T09:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 12,
+          "full_name": "tauri-apps/tauri",
+          "url": "https://github.com/tauri-apps/tauri",
+          "description_en": "Build smaller, faster, and more secure desktop and mobile applications with a web frontend.",
+          "summary_zh": "使用 Web 前端技术与 Rust 后端构建轻量、安全跨平台桌面与移动应用的框架。",
+          "language": "Rust",
+          "stars": 91200,
+          "delta_text": "+6,110 this week",
+          "is_ai": false,
+          "ai_tags": [],
+          "topics": [
+            "rust",
+            "desktop",
+            "cross-platform",
+            "webview"
+          ],
+          "created_at": "2024-02-20T09:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 13,
+          "full_name": "vllm-project/vllm",
+          "url": "https://github.com/vllm-project/vllm",
+          "description_en": "A high-throughput and memory-efficient inference and serving engine for LLMs using PagedAttention.",
+          "summary_zh": "基于 PagedAttention 的高吞吐大模型推理与服务引擎，显著降低显存碎片。",
+          "language": "Python",
+          "stars": 52400,
+          "delta_text": "+5,770 this week",
+          "is_ai": true,
+          "ai_tags": [
+            "LLM",
+            "Inference"
+          ],
+          "topics": [
+            "llm",
+            "inference",
+            "cuda",
+            "pagedattention"
+          ],
+          "created_at": "2024-02-20T09:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 14,
+          "full_name": "huggingface/candle",
+          "url": "https://github.com/huggingface/candle",
+          "description_en": "Minimalist ML framework for Rust focused on performance, serverless deployment, and GPU kernels.",
+          "summary_zh": "Rust 原生极简机器学习框架，支持无 Python 依赖的端侧与 Serverless 模型推理。",
+          "language": "Rust",
+          "stars": 18900,
+          "delta_text": "+5,430 this week",
+          "is_ai": true,
+          "ai_tags": [
+            "Infra",
+            "Inference"
+          ],
+          "topics": [
+            "rust",
+            "machine-learning",
+            "inference",
+            "wasm"
+          ],
+          "created_at": "2024-02-20T09:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 15,
+          "full_name": "golang/go",
+          "url": "https://github.com/golang/go",
+          "description_en": "The Go programming language standard repository.",
+          "summary_zh": "简洁高效的云原生系统编程语言，以轻量协程与快速编译著称。",
+          "language": "Go",
+          "stars": 127000,
+          "delta_text": "+5,090 this week",
+          "is_ai": false,
+          "ai_tags": [],
+          "topics": [
+            "go",
+            "golang",
+            "compiler",
+            "cloud-native"
+          ],
+          "created_at": "2024-02-20T09:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 16,
+          "full_name": "qdrant/qdrant",
+          "url": "https://github.com/qdrant/qdrant",
+          "description_en": "High-performance, massive-scale vector database and vector similarity search engine written in Rust.",
+          "summary_zh": "高性能 Rust 向量搜索引擎，支持混合检索、量化压缩与分布式高并发过滤。",
+          "language": "Rust",
+          "stars": 24900,
+          "delta_text": "+4,750 this week",
+          "is_ai": true,
+          "ai_tags": [
+            "Infra",
+            "RAG"
+          ],
+          "topics": [
+            "vector-database",
+            "rust",
+            "embeddings",
+            "rag"
+          ],
+          "created_at": "2024-02-20T09:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 17,
+          "full_name": "ggerganov/whisper.cpp",
+          "url": "https://github.com/ggerganov/whisper.cpp",
+          "description_en": "Port of OpenAI Whisper automatic speech recognition model in C/C++.",
+          "summary_zh": "OpenAI Whisper 语音识别模型的零依赖 C/C++ 高性能移植版，支持端侧实时转写。",
+          "language": "C++",
+          "stars": 39700,
+          "delta_text": "+4,410 this week",
+          "is_ai": true,
+          "ai_tags": [
+            "Multimodal",
+            "Inference"
+          ],
+          "topics": [
+            "speech-recognition",
+            "whisper",
+            "cpp",
+            "audio"
+          ],
+          "created_at": "2024-02-20T09:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 18,
+          "full_name": "kubernetes/kubernetes",
+          "url": "https://github.com/kubernetes/kubernetes",
+          "description_en": "Production-Grade Container Scheduling and Management.",
+          "summary_zh": "生产级容器编排平台，自动化管理分布式应用的部署、扩缩容与自愈。",
+          "language": "Go",
+          "stars": 114000,
+          "delta_text": "+4,070 this week",
+          "is_ai": false,
+          "ai_tags": [],
+          "topics": [
+            "kubernetes",
+            "containers",
+            "orchestration",
+            "golang"
+          ],
+          "created_at": "2024-02-20T09:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 19,
+          "full_name": "run-llama/llama_index",
+          "url": "https://github.com/run-llama/llama_index",
+          "description_en": "LlamaIndex is the leading framework for building LLM-powered agents over your data.",
+          "summary_zh": "连接私有知识库与大模型的数据框架，提供丰富的数据连接器与检索 Agent 流水线。",
+          "language": "Python",
+          "stars": 41800,
+          "delta_text": "+3,730 this week",
+          "is_ai": true,
+          "ai_tags": [
+            "RAG",
+            "Agent"
+          ],
+          "topics": [
+            "rag",
+            "llamaindex",
+            "agents",
+            "knowledge-graph"
+          ],
+          "created_at": "2024-02-20T09:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 20,
+          "full_name": "vercel/ai",
+          "url": "https://github.com/vercel/ai",
+          "description_en": "Build AI-powered applications with React, Next.js, Vue, and Svelte using a unified provider interface.",
+          "summary_zh": "全栈 TypeScript AI SDK，统一各大模型流式输出、工具调用与 React UI 钩子。",
+          "language": "TypeScript",
+          "stars": 19800,
+          "delta_text": "+3,390 this week",
+          "is_ai": true,
+          "ai_tags": [
+            "LLM",
+            "Agent"
+          ],
+          "topics": [
+            "typescript",
+            "ai-sdk",
+            "streaming",
+            "nextjs"
+          ],
+          "created_at": "2024-02-20T09:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        }
+      ],
+      "ai": [
+        {
+          "rank": 1,
+          "full_name": "ollama/ollama",
+          "url": "https://github.com/ollama/ollama",
+          "description_en": "Get up and running with Llama, DeepSeek, Qwen, and other large language models locally.",
+          "summary_zh": "跨平台本地大模型一键运行工具，内置模型仓库与兼容 OpenAI 的本地 API。",
+          "language": "Go",
+          "stars": 128500,
+          "delta_text": "+9,400 this week",
+          "is_ai": true,
+          "ai_tags": [
+            "LLM",
+            "Infra"
+          ],
+          "topics": [
+            "llm",
+            "local-ai",
+            "golang",
+            "inference"
+          ],
+          "created_at": "2024-05-01T09:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 2,
+          "full_name": "langchain-ai/langgraph",
+          "url": "https://github.com/langchain-ai/langgraph",
+          "description_en": "Build resilient language agents as graphs with stateful cycles, checkpoints, and human-in-the-loop.",
+          "summary_zh": "面向有状态多智能体工作流的图编排框架，支持循环、持久化与人工介入。",
+          "language": "Python",
+          "stars": 24300,
+          "delta_text": "+9,090 this week",
+          "is_ai": true,
+          "ai_tags": [
+            "Agent",
+            "LLM"
+          ],
+          "topics": [
+            "agents",
+            "workflow",
+            "llm",
+            "langgraph"
+          ],
+          "created_at": "2024-05-01T09:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 3,
+          "full_name": "deepseek-ai/DeepSeek-V3",
+          "url": "https://github.com/deepseek-ai/DeepSeek-V3",
+          "description_en": "Open-source Mixture-of-Experts language model with Multi-head Latent Attention and FP8 training.",
+          "summary_zh": "开源 MoE 旗舰基座模型，采用 MLA 注意力与无辅助损失负载均衡实现高性价比推理。",
+          "language": "Python",
+          "stars": 89200,
+          "delta_text": "+8,780 this week",
+          "is_ai": true,
+          "ai_tags": [
+            "LLM",
+            "Infra"
+          ],
+          "topics": [
+            "moe",
+            "deepseek",
+            "llm",
+            "transformer"
+          ],
+          "created_at": "2024-05-01T09:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 4,
+          "full_name": "vercel/ai",
+          "url": "https://github.com/vercel/ai",
+          "description_en": "Build AI-powered applications with React, Next.js, Vue, and Svelte using a unified provider interface.",
+          "summary_zh": "全栈 TypeScript AI SDK，统一各大模型流式输出、工具调用与 React UI 钩子。",
+          "language": "TypeScript",
+          "stars": 19800,
+          "delta_text": "+8,470 this week",
+          "is_ai": true,
+          "ai_tags": [
+            "LLM",
+            "Agent"
+          ],
+          "topics": [
+            "typescript",
+            "ai-sdk",
+            "streaming",
+            "nextjs"
+          ],
+          "created_at": "2024-05-01T09:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 5,
+          "full_name": "huggingface/transformers",
+          "url": "https://github.com/huggingface/transformers",
+          "description_en": "State-of-the-art Machine Learning for PyTorch, TensorFlow, and JAX across text, vision, and audio.",
+          "summary_zh": "覆盖文本、视觉、音频与多模态模型的标准深度学习推理与微调框架。",
+          "language": "Python",
+          "stars": 146000,
+          "delta_text": "+8,160 this week",
+          "is_ai": true,
+          "ai_tags": [
+            "Multimodal",
+            "LLM"
+          ],
+          "topics": [
+            "transformers",
+            "pytorch",
+            "multimodal",
+            "nlp"
+          ],
+          "created_at": "2024-05-01T09:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 6,
+          "full_name": "ggml-org/llama.cpp",
+          "url": "https://github.com/ggml-org/llama.cpp",
+          "description_en": "LLM inference in C/C++ with minimal setup and state-of-the-art performance across hardware.",
+          "summary_zh": "纯 C/C++ 实现的大模型端侧量化推理引擎，支持 Apple Silicon 与 CPU/GPU 混合部署。",
+          "language": "C++",
+          "stars": 79400,
+          "delta_text": "+7,850 this week",
+          "is_ai": true,
+          "ai_tags": [
+            "Inference",
+            "Infra"
+          ],
+          "topics": [
+            "cpp",
+            "gguf",
+            "quantization",
+            "inference"
+          ],
+          "created_at": "2024-05-01T09:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 7,
+          "full_name": "huggingface/candle",
+          "url": "https://github.com/huggingface/candle",
+          "description_en": "Minimalist ML framework for Rust focused on performance, serverless deployment, and GPU kernels.",
+          "summary_zh": "Rust 原生极简机器学习框架，支持无 Python 依赖的端侧与 Serverless 模型推理。",
+          "language": "Rust",
+          "stars": 18900,
+          "delta_text": "+7,540 this week",
+          "is_ai": true,
+          "ai_tags": [
+            "Infra",
+            "Inference"
+          ],
+          "topics": [
+            "rust",
+            "machine-learning",
+            "inference",
+            "wasm"
+          ],
+          "created_at": "2024-05-01T09:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 8,
+          "full_name": "infiniflow/ragflow",
+          "url": "https://github.com/infiniflow/ragflow",
+          "description_en": "RAGFlow is an open-source RAG engine based on deep document understanding.",
+          "summary_zh": "基于深度文档理解的开源 RAG 引擎，擅长复杂 PDF 表格、版面解析与可溯源问答。",
+          "language": "Python",
+          "stars": 46700,
+          "delta_text": "+7,230 this week",
+          "is_ai": true,
+          "ai_tags": [
+            "RAG",
+            "LLM"
+          ],
+          "topics": [
+            "rag",
+            "document-parsing",
+            "llm",
+            "retrieval"
+          ],
+          "created_at": "2024-05-01T09:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 9,
+          "full_name": "qdrant/qdrant",
+          "url": "https://github.com/qdrant/qdrant",
+          "description_en": "High-performance, massive-scale vector database and vector similarity search engine written in Rust.",
+          "summary_zh": "高性能 Rust 向量搜索引擎，支持混合检索、量化压缩与分布式高并发过滤。",
+          "language": "Rust",
+          "stars": 24900,
+          "delta_text": "+6,920 this week",
+          "is_ai": true,
+          "ai_tags": [
+            "Infra",
+            "RAG"
+          ],
+          "topics": [
+            "vector-database",
+            "rust",
+            "embeddings",
+            "rag"
+          ],
+          "created_at": "2024-05-01T09:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 10,
+          "full_name": "sgl-project/sglang",
+          "url": "https://github.com/sgl-project/sglang",
+          "description_en": "SGLang is a fast serving framework for large language models and vision language models.",
+          "summary_zh": "面向复杂结构化生成与多轮前缀复用的高速大模型推理框架，RadixAttention 加持。",
+          "language": "Python",
+          "stars": 16400,
+          "delta_text": "+6,610 this week",
+          "is_ai": true,
+          "ai_tags": [
+            "Inference",
+            "Multimodal"
+          ],
+          "topics": [
+            "sglang",
+            "llm-serving",
+            "radix-attention",
+            "cuda"
+          ],
+          "created_at": "2024-05-01T09:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 11,
+          "full_name": "All-Hands-AI/OpenHands",
+          "url": "https://github.com/All-Hands-AI/OpenHands",
+          "description_en": "OpenHands: Code Less, Make More — autonomous AI software engineering agents in sandboxed environments.",
+          "summary_zh": "开源 AI 软件开发智能体平台，可在沙箱终端中自主编写代码、修 Bug 与执行测试。",
+          "language": "Python",
+          "stars": 53100,
+          "delta_text": "+6,300 this week",
+          "is_ai": true,
+          "ai_tags": [
+            "Agent",
+            "LLM"
+          ],
+          "topics": [
+            "ai-agent",
+            "coding-agent",
+            "sandbox",
+            "automation"
+          ],
+          "created_at": "2024-05-01T09:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 12,
+          "full_name": "comfyanonymous/ComfyUI",
+          "url": "https://github.com/comfyanonymous/ComfyUI",
+          "description_en": "The most powerful and modular diffusion model GUI, API and backend with a graph/nodes interface.",
+          "summary_zh": "节点式多模态扩散模型可视化工作流引擎，支持图像与视频生成的精细编排。",
+          "language": "Python",
+          "stars": 76300,
+          "delta_text": "+5,990 this week",
+          "is_ai": true,
+          "ai_tags": [
+            "Multimodal",
+            "Infra"
+          ],
+          "topics": [
+            "diffusion",
+            "image-generation",
+            "video-ai",
+            "workflow"
+          ],
+          "created_at": "2024-05-01T09:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 13,
+          "full_name": "run-llama/llama_index",
+          "url": "https://github.com/run-llama/llama_index",
+          "description_en": "LlamaIndex is the leading framework for building LLM-powered agents over your data.",
+          "summary_zh": "连接私有知识库与大模型的数据框架，提供丰富的数据连接器与检索 Agent 流水线。",
+          "language": "Python",
+          "stars": 41800,
+          "delta_text": "+5,680 this week",
+          "is_ai": true,
+          "ai_tags": [
+            "RAG",
+            "Agent"
+          ],
+          "topics": [
+            "rag",
+            "llamaindex",
+            "agents",
+            "knowledge-graph"
+          ],
+          "created_at": "2024-05-01T09:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 14,
+          "full_name": "modelcontextprotocol/servers",
+          "url": "https://github.com/modelcontextprotocol/servers",
+          "description_en": "Official reference implementations for the Model Context Protocol (MCP) to connect LLMs with tools.",
+          "summary_zh": "Model Context Protocol 官方参考服务端集合，标准化大模型访问本地工具与数据源。",
+          "language": "TypeScript",
+          "stars": 34200,
+          "delta_text": "+5,370 this week",
+          "is_ai": true,
+          "ai_tags": [
+            "Agent",
+            "Infra"
+          ],
+          "topics": [
+            "mcp",
+            "protocol",
+            "agents",
+            "typescript"
+          ],
+          "created_at": "2024-05-01T09:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 15,
+          "full_name": "FoundationAgents/MetaGPT",
+          "url": "https://github.com/FoundationAgents/MetaGPT",
+          "description_en": "The Multi-Agent Framework: First AI Software Company, Towards Natural Language Programming.",
+          "summary_zh": "多智能体协作软件公司框架，将标准作业流程编排进产品、架构与开发 Agent 中。",
+          "language": "Python",
+          "stars": 54900,
+          "delta_text": "+5,060 this week",
+          "is_ai": true,
+          "ai_tags": [
+            "Agent",
+            "LLM"
+          ],
+          "topics": [
+            "multi-agent",
+            "metagpt",
+            "autonomous-agents",
+            "llm"
+          ],
+          "created_at": "2024-05-01T09:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 16,
+          "full_name": "milvus-io/milvus",
+          "url": "https://github.com/milvus-io/milvus",
+          "description_en": "A cloud-native vector database built for scalable similarity search and AI applications.",
+          "summary_zh": "云原生分布式向量数据库，支持百亿级向量的毫秒级检索与冷热分层存储。",
+          "language": "Go",
+          "stars": 33600,
+          "delta_text": "+4,750 this week",
+          "is_ai": true,
+          "ai_tags": [
+            "Infra",
+            "RAG"
+          ],
+          "topics": [
+            "vector-search",
+            "milvus",
+            "golang",
+            "rag"
+          ],
+          "created_at": "2024-05-01T09:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 17,
+          "full_name": "ggerganov/whisper.cpp",
+          "url": "https://github.com/ggerganov/whisper.cpp",
+          "description_en": "Port of OpenAI Whisper automatic speech recognition model in C/C++.",
+          "summary_zh": "OpenAI Whisper 语音识别模型的零依赖 C/C++ 高性能移植版，支持端侧实时转写。",
+          "language": "C++",
+          "stars": 39700,
+          "delta_text": "+4,440 this week",
+          "is_ai": true,
+          "ai_tags": [
+            "Multimodal",
+            "Inference"
+          ],
+          "topics": [
+            "speech-recognition",
+            "whisper",
+            "cpp",
+            "audio"
+          ],
+          "created_at": "2024-05-01T09:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 18,
+          "full_name": "langgenius/dify",
+          "url": "https://github.com/langgenius/dify",
+          "description_en": "Dify is an open-source LLM app development platform combining Agentic workflow and RAG pipeline.",
+          "summary_zh": "可视化 LLM 应用与 Agent 编排平台，集成工作流、RAG 知识库与模型可观测性。",
+          "language": "TypeScript",
+          "stars": 92400,
+          "delta_text": "+4,130 this week",
+          "is_ai": true,
+          "ai_tags": [
+            "Agent",
+            "LLM"
+          ],
+          "topics": [
+            "llmops",
+            "rag",
+            "agent-workflow",
+            "typescript"
+          ],
+          "created_at": "2024-05-01T09:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 19,
+          "full_name": "zed-industries/zed",
+          "url": "https://github.com/zed-industries/zed",
+          "description_en": "Code at the speed of thought – Zed is a high-performance, multiplayer code editor with AI.",
+          "summary_zh": "Rust 编写的 GPU 加速现代代码编辑器，内置原生 AI 结对编程与协作能力。",
+          "language": "Rust",
+          "stars": 58900,
+          "delta_text": "+3,820 this week",
+          "is_ai": true,
+          "ai_tags": [
+            "Agent",
+            "Infra"
+          ],
+          "topics": [
+            "rust",
+            "editor",
+            "ai-coding",
+            "gpu"
+          ],
+          "created_at": "2024-05-01T09:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 20,
+          "full_name": "AUTOMATIC1111/stable-diffusion-webui",
+          "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
+          "description_en": "Stable Diffusion web UI with extensive community extensions and model fine-tuning workflows.",
+          "summary_zh": "经典开源图像生成 Web 界面，支持丰富的 LoRA、ControlNet 与插件生态。",
+          "language": "Python",
+          "stars": 151000,
+          "delta_text": "+3,510 this week",
+          "is_ai": true,
+          "ai_tags": [
+            "Multimodal"
+          ],
+          "topics": [
+            "stable-diffusion",
+            "image-generation",
+            "multimodal",
+            "webui"
+          ],
+          "created_at": "2024-05-01T09:00:00Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        }
+      ]
+    },
+    "surging": {
+      "all": [
+        {
+          "rank": 1,
+          "full_name": "openai/codex-sandbox-cli",
+          "url": "https://github.com/openai/codex-sandbox-cli",
+          "description_en": "Lightweight local coding agent sandbox CLI with millisecond isolation and network policy controls.",
+          "summary_zh": "轻量级本地代码智能体沙箱 CLI，提供毫秒级隔离执行与网络策略控制。",
+          "language": "Rust",
+          "stars": 8640,
+          "delta_text": "创建 9 天 · 日均 +960 ★",
+          "velocity_score": 960,
+          "is_ai": true,
+          "ai_tags": [
+            "Agent",
+            "Infra"
+          ],
+          "topics": [
+            "sandbox",
+            "rust",
+            "cli",
+            "agent"
+          ],
+          "created_at": "2026-11-24T00:00:00.000Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 2,
+          "full_name": "browser-use/web-ui-pro",
+          "url": "https://github.com/browser-use/web-ui-pro",
+          "description_en": "Visual orchestration and session replay console for autonomous browser agents.",
+          "summary_zh": "面向浏览器 Agent 的可视化任务编排与录屏回放控制台。",
+          "language": "Python",
+          "stars": 7420,
+          "delta_text": "创建 11 天 · 日均 +675 ★",
+          "velocity_score": 674.5,
+          "is_ai": true,
+          "ai_tags": [
+            "Agent",
+            "Browser"
+          ],
+          "topics": [
+            "browser-agent",
+            "automation",
+            "python"
+          ],
+          "created_at": "2026-11-22T00:00:00.000Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 3,
+          "full_name": "astral-sh/ty-preview",
+          "url": "https://github.com/astral-sh/ty-preview",
+          "description_en": "An extremely fast Python type checker and language server written in Rust.",
+          "summary_zh": "Rust 编写的超快 Python 类型检查器预览版，支持增量 LSP 诊断。",
+          "language": "Rust",
+          "stars": 6150,
+          "delta_text": "创建 10 天 · 日均 +615 ★",
+          "velocity_score": 615,
+          "is_ai": false,
+          "ai_tags": [],
+          "topics": [
+            "python",
+            "type-checker",
+            "rust",
+            "lsp"
+          ],
+          "created_at": "2026-11-23T00:00:00.000Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 4,
+          "full_name": "deepseek-ai/FlashMLA-Kernels",
+          "url": "https://github.com/deepseek-ai/FlashMLA-Kernels",
+          "description_en": "Optimized Multi-head Latent Attention CUDA kernels for modern NVIDIA GPUs.",
+          "summary_zh": "针对 Hopper/Blackwell GPU 优化的 MLA 注意力算子库，显著降低解码延迟。",
+          "language": "C++",
+          "stars": 9120,
+          "delta_text": "创建 16 天 · 日均 +570 ★",
+          "velocity_score": 570,
+          "is_ai": true,
+          "ai_tags": [
+            "Inference",
+            "Infra"
+          ],
+          "topics": [
+            "cuda",
+            "attention",
+            "kernels",
+            "llm"
+          ],
+          "created_at": "2026-11-17T00:00:00.000Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 5,
+          "full_name": "vercel-labs/ai-agent-kit",
+          "url": "https://github.com/vercel-labs/ai-agent-kit",
+          "description_en": "Zero-config TypeScript kit for stateful AI agents with streaming tool calls.",
+          "summary_zh": "零配置 TypeScript 多智能体状态机模板，内置流式工具调用与可观测面板。",
+          "language": "TypeScript",
+          "stars": 5280,
+          "delta_text": "创建 10 天 · 日均 +528 ★",
+          "velocity_score": 528,
+          "is_ai": true,
+          "ai_tags": [
+            "Agent",
+            "LLM"
+          ],
+          "topics": [
+            "typescript",
+            "agents",
+            "streaming"
+          ],
+          "created_at": "2026-11-23T00:00:00.000Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 6,
+          "full_name": "bytedance/UI-TARS-Desktop",
+          "url": "https://github.com/bytedance/UI-TARS-Desktop",
+          "description_en": "GUI automation desktop agent powered by vision-language models.",
+          "summary_zh": "基于视觉语言模型的桌面端 GUI 自动操作代理，支持跨应用屏幕理解与点击。",
+          "language": "TypeScript",
+          "stars": 7850,
+          "delta_text": "创建 16 天 · 日均 +491 ★",
+          "velocity_score": 490.6,
+          "is_ai": true,
+          "ai_tags": [
+            "Multimodal",
+            "Agent"
+          ],
+          "topics": [
+            "gui-agent",
+            "vlm",
+            "automation"
+          ],
+          "created_at": "2026-11-17T00:00:00.000Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 7,
+          "full_name": "cloudflare/agents-sdk",
+          "url": "https://github.com/cloudflare/agents-sdk",
+          "description_en": "Build and deploy stateful AI Agents on Cloudflare Workers and Durable Objects.",
+          "summary_zh": "运行在边缘节点的有状态 AI Agent 框架，原生持久化 WebSocket 与定时任务。",
+          "language": "TypeScript",
+          "stars": 4680,
+          "delta_text": "创建 11 天 · 日均 +426 ★",
+          "velocity_score": 425.5,
+          "is_ai": true,
+          "ai_tags": [
+            "Agent",
+            "Infra"
+          ],
+          "topics": [
+            "edge-ai",
+            "workers",
+            "agents"
+          ],
+          "created_at": "2026-11-22T00:00:00.000Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 8,
+          "full_name": "ziglang/zig-wasm-runtime",
+          "url": "https://github.com/ziglang/zig-wasm-runtime",
+          "description_en": "Ultra-compact WebAssembly runtime engineered for sub-millisecond cold starts.",
+          "summary_zh": "面向边缘计算的极小体积 WebAssembly 运行时，冷启动耗时低于 0.5 毫秒。",
+          "language": "C++",
+          "stars": 3960,
+          "delta_text": "创建 10 天 · 日均 +396 ★",
+          "velocity_score": 396,
+          "is_ai": false,
+          "ai_tags": [],
+          "topics": [
+            "wasm",
+            "runtime",
+            "edge",
+            "systems"
+          ],
+          "created_at": "2026-11-23T00:00:00.000Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 9,
+          "full_name": "huggingface/smolagents-hub",
+          "url": "https://github.com/huggingface/smolagents-hub",
+          "description_en": "Barebones library for code-first agents that think and act in Python.",
+          "summary_zh": "极简代码执行型 Agent 工具库，支持直接生成并安全运行 Python 工具链。",
+          "language": "Python",
+          "stars": 5400,
+          "delta_text": "创建 14 天 · 日均 +386 ★",
+          "velocity_score": 385.7,
+          "is_ai": true,
+          "ai_tags": [
+            "Agent",
+            "LLM"
+          ],
+          "topics": [
+            "smolagents",
+            "code-agent",
+            "python"
+          ],
+          "created_at": "2026-11-19T00:00:00.000Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 10,
+          "full_name": "go-kratos/mcp-gateway",
+          "url": "https://github.com/go-kratos/mcp-gateway",
+          "description_en": "Enterprise MCP gateway in Go featuring auth, rate limiting, and tool routing.",
+          "summary_zh": "Go 语言实现的企业级 MCP 统一网关，提供鉴权、限流与多工具路由聚合。",
+          "language": "Go",
+          "stars": 4290,
+          "delta_text": "创建 12 天 · 日均 +358 ★",
+          "velocity_score": 357.5,
+          "is_ai": true,
+          "ai_tags": [
+            "Infra",
+            "Agent"
+          ],
+          "topics": [
+            "mcp",
+            "gateway",
+            "golang"
+          ],
+          "created_at": "2026-11-21T00:00:00.000Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 11,
+          "full_name": "qwen-team/Qwen-Omni-Demo",
+          "url": "https://github.com/qwen-team/Qwen-Omni-Demo",
+          "description_en": "End-to-end multimodal demo supporting real-time text, audio, and video streaming.",
+          "summary_zh": "端到端音视频文本全模态实时交互示例，支持低延迟语音打断与画面理解。",
+          "language": "Python",
+          "stars": 6320,
+          "delta_text": "创建 18 天 · 日均 +351 ★",
+          "velocity_score": 351.1,
+          "is_ai": true,
+          "ai_tags": [
+            "Multimodal",
+            "LLM"
+          ],
+          "topics": [
+            "multimodal",
+            "speech",
+            "vision"
+          ],
+          "created_at": "2026-11-15T00:00:00.000Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 12,
+          "full_name": "tokio-rs/mini-io-uring",
+          "url": "https://github.com/tokio-rs/mini-io-uring",
+          "description_en": "Minimalist Rust abstraction over Linux io_uring for high-throughput networking.",
+          "summary_zh": "面向高吞吐异步网络的极简 io_uring Rust 封装，降低系统调用开销。",
+          "language": "Rust",
+          "stars": 3180,
+          "delta_text": "创建 10 天 · 日均 +318 ★",
+          "velocity_score": 318,
+          "is_ai": false,
+          "ai_tags": [],
+          "topics": [
+            "rust",
+            "io-uring",
+            "async",
+            "networking"
+          ],
+          "created_at": "2026-11-23T00:00:00.000Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 13,
+          "full_name": "vllm-project/vllm-omni",
+          "url": "https://github.com/vllm-project/vllm-omni",
+          "description_en": "Extending vLLM for high-throughput multimodal generation and serving.",
+          "summary_zh": "扩展 vLLM 支持图像、音频与视频多模态生成的分布式推理服务插件。",
+          "language": "Python",
+          "stars": 4860,
+          "delta_text": "创建 16 天 · 日均 +304 ★",
+          "velocity_score": 303.8,
+          "is_ai": true,
+          "ai_tags": [
+            "Inference",
+            "Multimodal"
+          ],
+          "topics": [
+            "vllm",
+            "multimodal",
+            "serving"
+          ],
+          "created_at": "2026-11-17T00:00:00.000Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 14,
+          "full_name": "pocketbase/pocket-sync",
+          "url": "https://github.com/pocketbase/pocket-sync",
+          "description_en": "Single-binary Go sync engine for offline-first local-first SQLite apps.",
+          "summary_zh": "单文件 Go 后端实时增量同步引擎，支持离线优先的本地 SQLite 状态合并。",
+          "language": "Go",
+          "stars": 3540,
+          "delta_text": "创建 12 天 · 日均 +295 ★",
+          "velocity_score": 295,
+          "is_ai": false,
+          "ai_tags": [],
+          "topics": [
+            "golang",
+            "sqlite",
+            "local-first",
+            "sync"
+          ],
+          "created_at": "2026-11-21T00:00:00.000Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 15,
+          "full_name": "infiniflow/rag-eval-bench",
+          "url": "https://github.com/infiniflow/rag-eval-bench",
+          "description_en": "Automated evaluation benchmark suite for RAG retrieval quality and faithfulness.",
+          "summary_zh": "自动化 RAG 检索与幻觉评测基准套件，支持多维度召回率与忠实度打分。",
+          "language": "Python",
+          "stars": 4120,
+          "delta_text": "创建 15 天 · 日均 +275 ★",
+          "velocity_score": 274.7,
+          "is_ai": true,
+          "ai_tags": [
+            "RAG",
+            "LLM"
+          ],
+          "topics": [
+            "rag",
+            "evaluation",
+            "benchmark"
+          ],
+          "created_at": "2026-11-18T00:00:00.000Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 16,
+          "full_name": "tailwindlabs/oxide-css-lint",
+          "url": "https://github.com/tailwindlabs/oxide-css-lint",
+          "description_en": "Blazing-fast Rust linter and class sorter for modern Tailwind CSS projects.",
+          "summary_zh": "基于 Rust 的超高速 CSS 与 Tailwind 类名静态检查与自动排序工具。",
+          "language": "Rust",
+          "stars": 2940,
+          "delta_text": "创建 11 天 · 日均 +267 ★",
+          "velocity_score": 267.3,
+          "is_ai": false,
+          "ai_tags": [],
+          "topics": [
+            "rust",
+            "css",
+            "linter",
+            "tailwind"
+          ],
+          "created_at": "2026-11-22T00:00:00.000Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 17,
+          "full_name": "sgl-project/eagle3-specdecode",
+          "url": "https://github.com/sgl-project/eagle3-specdecode",
+          "description_en": "Next-gen speculative decoding implementation achieving up to 3x lossless LLM speedup.",
+          "summary_zh": "新一代投机采样加速库，在保持无损输出质量的前提下实现 3 倍推理提速。",
+          "language": "Python",
+          "stars": 4510,
+          "delta_text": "创建 17 天 · 日均 +265 ★",
+          "velocity_score": 265.3,
+          "is_ai": true,
+          "ai_tags": [
+            "Inference",
+            "LLM"
+          ],
+          "topics": [
+            "speculative-decoding",
+            "inference",
+            "cuda"
+          ],
+          "created_at": "2026-11-16T00:00:00.000Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 18,
+          "full_name": "denoland/fresh-islands-v2",
+          "url": "https://github.com/denoland/fresh-islands-v2",
+          "description_en": "Zero-build edge web framework with streaming island hydration.",
+          "summary_zh": "零构建开销的边缘端岛屿架构 Web 框架升级版，支持流式 SSR。",
+          "language": "TypeScript",
+          "stars": 2760,
+          "delta_text": "创建 11 天 · 日均 +251 ★",
+          "velocity_score": 250.9,
+          "is_ai": false,
+          "ai_tags": [],
+          "topics": [
+            "typescript",
+            "deno",
+            "ssr",
+            "web"
+          ],
+          "created_at": "2026-11-22T00:00:00.000Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 19,
+          "full_name": "google-gemini/gemini-cli-tools",
+          "url": "https://github.com/google-gemini/gemini-cli-tools",
+          "description_en": "Terminal-native developer tools for Gemini Flash batch workflows and codebase indexing.",
+          "summary_zh": "面向终端开发者的 Gemini Flash 工具集，支持本地代码库索引与批处理工作流。",
+          "language": "TypeScript",
+          "stars": 4920,
+          "delta_text": "创建 20 天 · 日均 +246 ★",
+          "velocity_score": 246,
+          "is_ai": true,
+          "ai_tags": [
+            "Agent",
+            "LLM"
+          ],
+          "topics": [
+            "gemini",
+            "cli",
+            "typescript",
+            "agent"
+          ],
+          "created_at": "2026-11-13T00:00:00.000Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 20,
+          "full_name": "ClickHouse/ch-vector-index",
+          "url": "https://github.com/ClickHouse/ch-vector-index",
+          "description_en": "Hybrid vector index engine in C++ combining analytical SQL with semantic search.",
+          "summary_zh": "面向分析型数据库的混合向量索引引擎，实现 SQL 与语义检索毫秒级融合查询。",
+          "language": "C++",
+          "stars": 3390,
+          "delta_text": "创建 15 天 · 日均 +226 ★",
+          "velocity_score": 226,
+          "is_ai": true,
+          "ai_tags": [
+            "Infra",
+            "RAG"
+          ],
+          "topics": [
+            "cpp",
+            "vector-index",
+            "database"
+          ],
+          "created_at": "2026-11-18T00:00:00.000Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        }
+      ],
+      "ai": [
+        {
+          "rank": 1,
+          "full_name": "openai/codex-sandbox-cli",
+          "url": "https://github.com/openai/codex-sandbox-cli",
+          "description_en": "Lightweight local coding agent sandbox CLI with millisecond isolation and network policy controls.",
+          "summary_zh": "轻量级本地代码智能体沙箱 CLI，提供毫秒级隔离执行与网络策略控制。",
+          "language": "Rust",
+          "stars": 8640,
+          "delta_text": "创建 9 天 · 日均 +960 ★",
+          "velocity_score": 960,
+          "is_ai": true,
+          "ai_tags": [
+            "Agent",
+            "Infra"
+          ],
+          "topics": [
+            "sandbox",
+            "rust",
+            "cli",
+            "agent"
+          ],
+          "created_at": "2026-11-24T00:00:00.000Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 2,
+          "full_name": "browser-use/web-ui-pro",
+          "url": "https://github.com/browser-use/web-ui-pro",
+          "description_en": "Visual orchestration and session replay console for autonomous browser agents.",
+          "summary_zh": "面向浏览器 Agent 的可视化任务编排与录屏回放控制台。",
+          "language": "Python",
+          "stars": 7420,
+          "delta_text": "创建 11 天 · 日均 +675 ★",
+          "velocity_score": 674.5,
+          "is_ai": true,
+          "ai_tags": [
+            "Agent",
+            "Browser"
+          ],
+          "topics": [
+            "browser-agent",
+            "automation",
+            "python"
+          ],
+          "created_at": "2026-11-22T00:00:00.000Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 3,
+          "full_name": "deepseek-ai/FlashMLA-Kernels",
+          "url": "https://github.com/deepseek-ai/FlashMLA-Kernels",
+          "description_en": "Optimized Multi-head Latent Attention CUDA kernels for modern NVIDIA GPUs.",
+          "summary_zh": "针对 Hopper/Blackwell GPU 优化的 MLA 注意力算子库，显著降低解码延迟。",
+          "language": "C++",
+          "stars": 9120,
+          "delta_text": "创建 16 天 · 日均 +570 ★",
+          "velocity_score": 570,
+          "is_ai": true,
+          "ai_tags": [
+            "Inference",
+            "Infra"
+          ],
+          "topics": [
+            "cuda",
+            "attention",
+            "kernels",
+            "llm"
+          ],
+          "created_at": "2026-11-17T00:00:00.000Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 4,
+          "full_name": "vercel-labs/ai-agent-kit",
+          "url": "https://github.com/vercel-labs/ai-agent-kit",
+          "description_en": "Zero-config TypeScript kit for stateful AI agents with streaming tool calls.",
+          "summary_zh": "零配置 TypeScript 多智能体状态机模板，内置流式工具调用与可观测面板。",
+          "language": "TypeScript",
+          "stars": 5280,
+          "delta_text": "创建 10 天 · 日均 +528 ★",
+          "velocity_score": 528,
+          "is_ai": true,
+          "ai_tags": [
+            "Agent",
+            "LLM"
+          ],
+          "topics": [
+            "typescript",
+            "agents",
+            "streaming"
+          ],
+          "created_at": "2026-11-23T00:00:00.000Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 5,
+          "full_name": "bytedance/UI-TARS-Desktop",
+          "url": "https://github.com/bytedance/UI-TARS-Desktop",
+          "description_en": "GUI automation desktop agent powered by vision-language models.",
+          "summary_zh": "基于视觉语言模型的桌面端 GUI 自动操作代理，支持跨应用屏幕理解与点击。",
+          "language": "TypeScript",
+          "stars": 7850,
+          "delta_text": "创建 16 天 · 日均 +491 ★",
+          "velocity_score": 490.6,
+          "is_ai": true,
+          "ai_tags": [
+            "Multimodal",
+            "Agent"
+          ],
+          "topics": [
+            "gui-agent",
+            "vlm",
+            "automation"
+          ],
+          "created_at": "2026-11-17T00:00:00.000Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 6,
+          "full_name": "cloudflare/agents-sdk",
+          "url": "https://github.com/cloudflare/agents-sdk",
+          "description_en": "Build and deploy stateful AI Agents on Cloudflare Workers and Durable Objects.",
+          "summary_zh": "运行在边缘节点的有状态 AI Agent 框架，原生持久化 WebSocket 与定时任务。",
+          "language": "TypeScript",
+          "stars": 4680,
+          "delta_text": "创建 11 天 · 日均 +426 ★",
+          "velocity_score": 425.5,
+          "is_ai": true,
+          "ai_tags": [
+            "Agent",
+            "Infra"
+          ],
+          "topics": [
+            "edge-ai",
+            "workers",
+            "agents"
+          ],
+          "created_at": "2026-11-22T00:00:00.000Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 7,
+          "full_name": "huggingface/smolagents-hub",
+          "url": "https://github.com/huggingface/smolagents-hub",
+          "description_en": "Barebones library for code-first agents that think and act in Python.",
+          "summary_zh": "极简代码执行型 Agent 工具库，支持直接生成并安全运行 Python 工具链。",
+          "language": "Python",
+          "stars": 5400,
+          "delta_text": "创建 14 天 · 日均 +386 ★",
+          "velocity_score": 385.7,
+          "is_ai": true,
+          "ai_tags": [
+            "Agent",
+            "LLM"
+          ],
+          "topics": [
+            "smolagents",
+            "code-agent",
+            "python"
+          ],
+          "created_at": "2026-11-19T00:00:00.000Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 8,
+          "full_name": "go-kratos/mcp-gateway",
+          "url": "https://github.com/go-kratos/mcp-gateway",
+          "description_en": "Enterprise MCP gateway in Go featuring auth, rate limiting, and tool routing.",
+          "summary_zh": "Go 语言实现的企业级 MCP 统一网关，提供鉴权、限流与多工具路由聚合。",
+          "language": "Go",
+          "stars": 4290,
+          "delta_text": "创建 12 天 · 日均 +358 ★",
+          "velocity_score": 357.5,
+          "is_ai": true,
+          "ai_tags": [
+            "Infra",
+            "Agent"
+          ],
+          "topics": [
+            "mcp",
+            "gateway",
+            "golang"
+          ],
+          "created_at": "2026-11-21T00:00:00.000Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 9,
+          "full_name": "qwen-team/Qwen-Omni-Demo",
+          "url": "https://github.com/qwen-team/Qwen-Omni-Demo",
+          "description_en": "End-to-end multimodal demo supporting real-time text, audio, and video streaming.",
+          "summary_zh": "端到端音视频文本全模态实时交互示例，支持低延迟语音打断与画面理解。",
+          "language": "Python",
+          "stars": 6320,
+          "delta_text": "创建 18 天 · 日均 +351 ★",
+          "velocity_score": 351.1,
+          "is_ai": true,
+          "ai_tags": [
+            "Multimodal",
+            "LLM"
+          ],
+          "topics": [
+            "multimodal",
+            "speech",
+            "vision"
+          ],
+          "created_at": "2026-11-15T00:00:00.000Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 10,
+          "full_name": "vllm-project/vllm-omni",
+          "url": "https://github.com/vllm-project/vllm-omni",
+          "description_en": "Extending vLLM for high-throughput multimodal generation and serving.",
+          "summary_zh": "扩展 vLLM 支持图像、音频与视频多模态生成的分布式推理服务插件。",
+          "language": "Python",
+          "stars": 4860,
+          "delta_text": "创建 16 天 · 日均 +304 ★",
+          "velocity_score": 303.8,
+          "is_ai": true,
+          "ai_tags": [
+            "Inference",
+            "Multimodal"
+          ],
+          "topics": [
+            "vllm",
+            "multimodal",
+            "serving"
+          ],
+          "created_at": "2026-11-17T00:00:00.000Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 11,
+          "full_name": "infiniflow/rag-eval-bench",
+          "url": "https://github.com/infiniflow/rag-eval-bench",
+          "description_en": "Automated evaluation benchmark suite for RAG retrieval quality and faithfulness.",
+          "summary_zh": "自动化 RAG 检索与幻觉评测基准套件，支持多维度召回率与忠实度打分。",
+          "language": "Python",
+          "stars": 4120,
+          "delta_text": "创建 15 天 · 日均 +275 ★",
+          "velocity_score": 274.7,
+          "is_ai": true,
+          "ai_tags": [
+            "RAG",
+            "LLM"
+          ],
+          "topics": [
+            "rag",
+            "evaluation",
+            "benchmark"
+          ],
+          "created_at": "2026-11-18T00:00:00.000Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 12,
+          "full_name": "sgl-project/eagle3-specdecode",
+          "url": "https://github.com/sgl-project/eagle3-specdecode",
+          "description_en": "Next-gen speculative decoding implementation achieving up to 3x lossless LLM speedup.",
+          "summary_zh": "新一代投机采样加速库，在保持无损输出质量的前提下实现 3 倍推理提速。",
+          "language": "Python",
+          "stars": 4510,
+          "delta_text": "创建 17 天 · 日均 +265 ★",
+          "velocity_score": 265.3,
+          "is_ai": true,
+          "ai_tags": [
+            "Inference",
+            "LLM"
+          ],
+          "topics": [
+            "speculative-decoding",
+            "inference",
+            "cuda"
+          ],
+          "created_at": "2026-11-16T00:00:00.000Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 13,
+          "full_name": "google-gemini/gemini-cli-tools",
+          "url": "https://github.com/google-gemini/gemini-cli-tools",
+          "description_en": "Terminal-native developer tools for Gemini Flash batch workflows and codebase indexing.",
+          "summary_zh": "面向终端开发者的 Gemini Flash 工具集，支持本地代码库索引与批处理工作流。",
+          "language": "TypeScript",
+          "stars": 4920,
+          "delta_text": "创建 20 天 · 日均 +246 ★",
+          "velocity_score": 246,
+          "is_ai": true,
+          "ai_tags": [
+            "Agent",
+            "LLM"
+          ],
+          "topics": [
+            "gemini",
+            "cli",
+            "typescript",
+            "agent"
+          ],
+          "created_at": "2026-11-13T00:00:00.000Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 14,
+          "full_name": "ClickHouse/ch-vector-index",
+          "url": "https://github.com/ClickHouse/ch-vector-index",
+          "description_en": "Hybrid vector index engine in C++ combining analytical SQL with semantic search.",
+          "summary_zh": "面向分析型数据库的混合向量索引引擎，实现 SQL 与语义检索毫秒级融合查询。",
+          "language": "C++",
+          "stars": 3390,
+          "delta_text": "创建 15 天 · 日均 +226 ★",
+          "velocity_score": 226,
+          "is_ai": true,
+          "ai_tags": [
+            "Infra",
+            "RAG"
+          ],
+          "topics": [
+            "cpp",
+            "vector-index",
+            "database"
+          ],
+          "created_at": "2026-11-18T00:00:00.000Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 15,
+          "full_name": "langchain-ai/deep-research-agent",
+          "url": "https://github.com/langchain-ai/deep-research-agent",
+          "description_en": "Multi-step deep research agent with automated query planning and citation verification.",
+          "summary_zh": "多阶段深度检索与报告撰写智能体，自动规划子问题并交叉验证引用来源。",
+          "language": "Python",
+          "stars": 4410,
+          "delta_text": "创建 20 天 · 日均 +221 ★",
+          "velocity_score": 220.5,
+          "is_ai": true,
+          "ai_tags": [
+            "Agent",
+            "RAG"
+          ],
+          "topics": [
+            "deep-research",
+            "agent",
+            "rag"
+          ],
+          "created_at": "2026-11-13T00:00:00.000Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 16,
+          "full_name": "ggerganov/ggml-metal-flash",
+          "url": "https://github.com/ggerganov/ggml-metal-flash",
+          "description_en": "Metal FlashAttention kernels tuned for Apple Silicon unified memory architecture.",
+          "summary_zh": "针对 Apple M 系列芯片统一内存架构深度调优的 Metal FlashAttention 内核。",
+          "language": "C++",
+          "stars": 3680,
+          "delta_text": "创建 17 天 · 日均 +217 ★",
+          "velocity_score": 216.5,
+          "is_ai": true,
+          "ai_tags": [
+            "Inference",
+            "Infra"
+          ],
+          "topics": [
+            "metal",
+            "apple-silicon",
+            "cpp"
+          ],
+          "created_at": "2026-11-16T00:00:00.000Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 17,
+          "full_name": "run-llama/llama-parse-rust",
+          "url": "https://github.com/run-llama/llama-parse-rust",
+          "description_en": "High-concurrency Rust document parser extracting clean Markdown for RAG pipelines.",
+          "summary_zh": "Rust 实现的高并发文档结构化解析器，专为 RAG 流水线提取 Markdown 表格。",
+          "language": "Rust",
+          "stars": 3120,
+          "delta_text": "创建 15 天 · 日均 +208 ★",
+          "velocity_score": 208,
+          "is_ai": true,
+          "ai_tags": [
+            "RAG",
+            "Infra"
+          ],
+          "topics": [
+            "rust",
+            "parser",
+            "rag"
+          ],
+          "created_at": "2026-11-18T00:00:00.000Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 18,
+          "full_name": "milvus-io/deep-searcher",
+          "url": "https://github.com/milvus-io/deep-searcher",
+          "description_en": "Local deep research assistant combining private vector databases with reasoning LLMs.",
+          "summary_zh": "结合私有向量库与推理大模型的本地深度研究助手，支持多跳推理检索。",
+          "language": "Python",
+          "stars": 3890,
+          "delta_text": "创建 19 天 · 日均 +205 ★",
+          "velocity_score": 204.7,
+          "is_ai": true,
+          "ai_tags": [
+            "RAG",
+            "Agent"
+          ],
+          "topics": [
+            "rag",
+            "vector-db",
+            "reasoning"
+          ],
+          "created_at": "2026-11-14T00:00:00.000Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 19,
+          "full_name": "comfyanonymous/Comfy-Wan2-Nodes",
+          "url": "https://github.com/comfyanonymous/Comfy-Wan2-Nodes",
+          "description_en": "Memory-efficient ComfyUI nodes for open-weights video generation models.",
+          "summary_zh": "面向开源视频生成模型的 ComfyUI 高效推理节点包，支持显存卸载与分块采样。",
+          "language": "Python",
+          "stars": 3520,
+          "delta_text": "创建 18 天 · 日均 +196 ★",
+          "velocity_score": 195.6,
+          "is_ai": true,
+          "ai_tags": [
+            "Multimodal",
+            "Inference"
+          ],
+          "topics": [
+            "video-generation",
+            "comfyui",
+            "multimodal"
+          ],
+          "created_at": "2026-11-15T00:00:00.000Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        },
+        {
+          "rank": 20,
+          "full_name": "ollama/ollama-go-router",
+          "url": "https://github.com/ollama/ollama-go-router",
+          "description_en": "Smart load-balancing router for multi-node Ollama clusters based on VRAM availability.",
+          "summary_zh": "多节点本地 Ollama 集群智能负载均衡路由器，支持按显存余量动态调度。",
+          "language": "Go",
+          "stars": 2650,
+          "delta_text": "创建 14 天 · 日均 +189 ★",
+          "velocity_score": 189.3,
+          "is_ai": true,
+          "ai_tags": [
+            "Infra",
+            "Inference"
+          ],
+          "topics": [
+            "ollama",
+            "golang",
+            "router"
+          ],
+          "created_at": "2026-11-19T00:00:00.000Z",
+          "updated_at": "2026-12-03T08:15:00+08:00"
+        }
+      ]
+    }
+  },
+  "ai_news": [
+    {
+      "id": "b227f98557e72831",
+      "category": "model",
+      "title_en": "Gemini 2.5 Flash Updates Structured Outputs & Low-Latency Batching",
+      "title_zh": "Gemini 2.5 Flash 升级结构化输出与低延迟批处理能力",
+      "summary_zh": "Google 更新 Gemini 2.5 Flash 推理引擎，JSON Schema 严格模式解析准确率提升至 99.9%，批处理延迟降低 32%。",
+      "source": "Google DeepMind Blog",
+      "url": "https://deepmind.google/technologies/gemini/flash-structured-update",
+      "published_at": "2026-12-03T07:20:00+08:00",
+      "tags": [
+        "Gemini",
+        "Structured Outputs",
+        "Inference"
+      ]
+    },
+    {
+      "id": "4f5165a78eff6879",
+      "category": "breakthrough",
+      "title_en": "SparseMLA: Sub-Quadratic Attention for 2M Context Windows on Single Node",
+      "title_zh": "SparseMLA 提出稀疏潜注意力机制，单机实现 200 万上下文窗口推理",
+      "summary_zh": "最新论文提出动态块稀疏 MLA 架构，在保持长文本召回率不下降的前提下将 KV Cache 显存占用压缩 85%。",
+      "source": "Hugging Face Daily Papers",
+      "url": "https://huggingface.co/papers/2612.01042",
+      "published_at": "2026-12-03T06:45:00+08:00",
+      "tags": [
+        "Long Context",
+        "Attention",
+        "KV Cache"
+      ]
+    },
+    {
+      "id": "b9df524c87d27a48",
+      "category": "industry",
+      "title_en": "Model Context Protocol Reaches v1.2 with Native Streaming & OAuth2 Scopes",
+      "title_zh": "MCP 协议发布 v1.2 规范，原生支持流式工具响应与细粒度 OAuth2 权限",
+      "summary_zh": "新版 MCP 规范统一了远程工具网关的流式传输协议与企业级权限隔离标准，主流 Agent 框架已宣布同步跟进。",
+      "source": "Hacker News",
+      "url": "https://modelcontextprotocol.io/specification/v1-2",
+      "published_at": "2026-12-03T05:30:00+08:00",
+      "tags": [
+        "MCP",
+        "Agent",
+        "Protocol"
+      ]
+    },
+    {
+      "id": "ee6f73ffa74eef1d",
+      "category": "model",
+      "title_en": "DeepSeek Releases DeepSeek-Coder-R2 Open-Weights Reasoning Model",
+      "title_zh": "DeepSeek 开源新一代代码推理模型 DeepSeek-Coder-R2",
+      "summary_zh": "新模型强化了仓库级跨文件重构与单元测试自修复能力，在 SWE-bench Verified 上取得开源模型新高。",
+      "source": "DeepSeek Official",
+      "url": "https://api-docs.deepseek.com/news/coder-r2",
+      "published_at": "2026-12-03T03:15:00+08:00",
+      "tags": [
+        "DeepSeek",
+        "Coding",
+        "Open Weights"
+      ]
+    },
+    {
+      "id": "4dd16cfd1c640af3",
+      "category": "breakthrough",
+      "title_en": "Test-Time Training with Verifiable Sandboxes Outperforms Larger Static Models",
+      "title_zh": "基于可验证沙箱的测试时训练让中小模型在复杂推理上反超超大静态模型",
+      "summary_zh": "研究团队证明在推理阶段引入轻量级代码执行验证闭环，可让 14B 模型在算法题上超越未配备工具的旗舰模型。",
+      "source": "Hugging Face Daily Papers",
+      "url": "https://huggingface.co/papers/2612.00891",
+      "published_at": "2026-12-03T01:10:00+08:00",
+      "tags": [
+        "Reasoning",
+        "Test-Time Compute",
+        "Sandbox"
+      ]
+    },
+    {
+      "id": "7729f1ec24cdc709",
+      "category": "industry",
+      "title_en": "Why Local-First AI Agents Are Replacing Cloud Wrappers for Developer Workflows",
+      "title_zh": "开发者工作流转向本地优先 AI Agent：低延迟与代码隐私成核心驱动力",
+      "summary_zh": "Hacker News 热议本地端侧模型与云端轻量 API 混合路由架构，越来越多团队将代码索引与敏感操作留在本地执行。",
+      "source": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=42309112",
+      "published_at": "2026-12-02T22:40:00+08:00",
+      "tags": [
+        "Local AI",
+        "Agent",
+        "DevTools"
+      ]
+    },
+    {
+      "id": "50cb1faa23b5c2e3",
+      "category": "model",
+      "title_en": "Qwen Releases Qwen3-VL-32B-Instruct with Native GUI Grounding",
+      "title_zh": "通义千问发布 Qwen3-VL-32B-Instruct，原生强化桌面与移动端 GUI 定位",
+      "summary_zh": "新开源视觉语言模型在高分辨率屏幕截图理解与像素级坐标定位基准中表现突出，可直接驱动开源桌面代理。",
+      "source": "Qwen Blog",
+      "url": "https://qwenlm.github.io/blog/qwen3-vl-32b",
+      "published_at": "2026-12-02T20:15:00+08:00",
+      "tags": [
+        "Qwen",
+        "Multimodal",
+        "GUI Agent"
+      ]
+    },
+    {
+      "id": "ef1f44b51af54e6d",
+      "category": "breakthrough",
+      "title_en": "FP4 Quantization Without Calibration Drop via Hadamard Rotation",
+      "title_zh": "Hadamard 旋转助力实现无校准精度损失的 FP4 大模型量化推理",
+      "summary_zh": "新量化方案在 70B 级别模型上实现 4-bit 权重与激活联合量化，吞吐提升 2.7 倍且 MMLU 指标几乎零损失。",
+      "source": "Hugging Face Daily Papers",
+      "url": "https://huggingface.co/papers/2612.00734",
+      "published_at": "2026-12-02T18:30:00+08:00",
+      "tags": [
+        "Quantization",
+        "FP4",
+        "Inference"
+      ]
+    },
+    {
+      "id": "ce4b5d4c97aea85b",
+      "category": "model",
+      "title_en": "OpenAI Introduces Realtime Audio-to-Action API for Low-Latency Voice Agents",
+      "title_zh": "OpenAI 推出面向低延迟语音智能体的 Realtime Audio-to-Action 接口",
+      "summary_zh": "新接口支持语音流直接触发后端结构化函数调用，端到端响应延迟压低至 240 毫秒以内。",
+      "source": "OpenAI News",
+      "url": "https://openai.com/index/realtime-audio-to-action",
+      "published_at": "2026-12-02T16:50:00+08:00",
+      "tags": [
+        "OpenAI",
+        "Voice",
+        "Realtime"
+      ]
+    },
+    {
+      "id": "f23458c3273f5497",
+      "category": "industry",
+      "title_en": "vLLM and SGLang Announce Unified KV-Cache Disaggregation Benchmark",
+      "title_zh": "vLLM 与 SGLang 联合公布分离式 KV-Cache 分布式推理基准测试结果",
+      "summary_zh": "两大开源推理框架发布 Prefill 与 Decode 节点解耦的标准评测规范，集群首字延迟下降 45%。",
+      "source": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=42304580",
+      "published_at": "2026-12-02T15:10:00+08:00",
+      "tags": [
+        "vLLM",
+        "SGLang",
+        "Infra"
+      ]
+    },
+    {
+      "id": "26412562f96a8de4",
+      "category": "breakthrough",
+      "title_en": "Self-Play Synthetic Data Pipeline Eliminates Mode Collapse in Math RL",
+      "title_zh": "自博弈合成数据流水线消除数学强化学习中的策略坍塌问题",
+      "summary_zh": "研究者设计出基于难度课程表的自博弈题目生成器，在开源 8B 模型上将奥数级别题库正确率提升 19 个百分点。",
+      "source": "Hugging Face Daily Papers",
+      "url": "https://huggingface.co/papers/2612.00612",
+      "published_at": "2026-12-02T13:20:00+08:00",
+      "tags": [
+        "RL",
+        "Synthetic Data",
+        "Math"
+      ]
+    },
+    {
+      "id": "0b4799e88a0eb29d",
+      "category": "model",
+      "title_en": "Anthropic Updates Claude Haiku with Extended Thinking Budget Controls",
+      "title_zh": "Anthropic 为轻量模型 Claude Haiku 新增可控深度思考预算参数",
+      "summary_zh": "开发者现可按请求动态指定思考 Token 上限，在简单分类与复杂代码审查任务间灵活平衡成本与延迟。",
+      "source": "Anthropic News",
+      "url": "https://www.anthropic.com/news/haiku-thinking-budget",
+      "published_at": "2026-12-02T11:05:00+08:00",
+      "tags": [
+        "Claude",
+        "Reasoning",
+        "API"
+      ]
+    },
+    {
+      "id": "6cf7fe80cc234cbf",
+      "category": "industry",
+      "title_en": "Rust-Based Inference Runtimes Gain Traction in Serverless Edge Deployments",
+      "title_zh": "Rust 机器学习运行时在无服务器边缘节点部署中占比快速攀升",
+      "summary_zh": "得益于极小镜像体积与零 Python GIL 限制，基于 Candle 与 Burn 的边缘推理服务冷启动时间缩短至传统方案的十分之一。",
+      "source": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=42301290",
+      "published_at": "2026-12-02T09:30:00+08:00",
+      "tags": [
+        "Rust",
+        "Serverless",
+        "Inference"
+      ]
+    },
+    {
+      "id": "07877b4c1abca8b8",
+      "category": "model",
+      "title_en": "Hugging Face Releases SmolVLM-2: Sub-2B Multimodal Video Understanding",
+      "title_zh": "Hugging Face 发布 SmolVLM-2，不到 2B 参数实现端侧短视频理解",
+      "summary_zh": "该超轻量多模态模型可在消费级笔记本与移动端 NPU 上流畅解析多帧视频流与文档截图，协议完全开源。",
+      "source": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/smolvlm2",
+      "published_at": "2026-12-01T23:40:00+08:00",
+      "tags": [
+        "SmolVLM",
+        "Edge AI",
+        "Multimodal"
+      ]
+    },
+    {
+      "id": "074b90802ec48327",
+      "category": "breakthrough",
+      "title_en": "Graph-Guided RAG Cuts Multi-Hop Hallucination Rate by Half",
+      "title_zh": "图谱引导 RAG 架构将多跳复杂问答幻觉率降低一半",
+      "summary_zh": "论文将轻量实体关系子图与向量检索融合，显著改善跨十余篇技术文档的因果推理一致性。",
+      "source": "Hugging Face Daily Papers",
+      "url": "https://huggingface.co/papers/2612.00488",
+      "published_at": "2026-12-01T21:15:00+08:00",
+      "tags": [
+        "RAG",
+        "Knowledge Graph",
+        "Hallucination"
+      ]
+    },
+    {
+      "id": "92c6cfd227b7a77d",
+      "category": "industry",
+      "title_en": "GitHub Actions Becomes Top Free Pipeline for Personal AI Data Dashboards",
+      "title_zh": "GitHub Actions 成为个人 AI 情报看板零运维定时流水线主流方案",
+      "summary_zh": "越来越多独立开发者采用定时抓取 + 免费 LLM 摘要 + 静态 JSON 提交架构，彻底告别常驻云主机成本。",
+      "source": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=42298401",
+      "published_at": "2026-12-01T19:00:00+08:00",
+      "tags": [
+        "GitHub Actions",
+        "Static SPA",
+        "Automation"
+      ]
+    },
+    {
+      "id": "dc7482ff66b94b2b",
+      "category": "model",
+      "title_en": "Mistral Open-Sources Codestral-25B for Local IDE Autocomplete",
+      "title_zh": "Mistral 开源 25B 参数代码补全模型 Codestral-25B，适配本地 IDE",
+      "summary_zh": "针对 Fill-in-the-Middle 场景专项优化，量化后可在 24GB 显存单卡上提供毫秒级代码行内补全。",
+      "source": "Mistral AI Blog",
+      "url": "https://mistral.ai/news/codestral-25b",
+      "published_at": "2026-12-01T17:25:00+08:00",
+      "tags": [
+        "Mistral",
+        "Coding",
+        "FIM"
+      ]
+    },
+    {
+      "id": "c8f4628fbb92cee7",
+      "category": "breakthrough",
+      "title_en": "Speculative Decoding with Draft-Free Medusa Heads Reaches 3.2x Speedup",
+      "title_zh": "无需草稿模型的增强型投机解码头实现 3.2 倍生成提速",
+      "summary_zh": "新结构通过并行预测未来 5 个 Token 并结合树状注意力验证，在长代码生成中保持输出分布完全一致。",
+      "source": "Hugging Face Daily Papers",
+      "url": "https://huggingface.co/papers/2612.00319",
+      "published_at": "2026-12-01T15:40:00+08:00",
+      "tags": [
+        "Speculative Decoding",
+        "Inference",
+        "LLM"
+      ]
+    },
+    {
+      "id": "aa5d2ad157b83c5b",
+      "category": "industry",
+      "title_en": "Open-Source Vector Databases Standardize Hybrid BM25 + Dense Scoring",
+      "title_zh": "主流开源向量数据库全面内置原生 BM25 与稠密向量混合打分",
+      "summary_zh": "Qdrant、Milvus 等引擎近期均强化了稀疏+稠密单次查询融合排序，减少外部 ElasticSearch 维护负担。",
+      "source": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=42295120",
+      "published_at": "2026-12-01T14:10:00+08:00",
+      "tags": [
+        "Vector DB",
+        "BM25",
+        "RAG"
+      ]
+    },
+    {
+      "id": "de0fad85e895fcb3",
+      "category": "model",
+      "title_en": "Meta Releases Llama-Guard-4 for Multilingual Agent Tool-Call Safety",
+      "title_zh": "Meta 发布 Llama-Guard-4，专项防护多语言 Agent 工具调用风险",
+      "summary_zh": "新安全守护模型可在 15 毫秒内拦截提示词注入与高危 Shell/SQL 工具调用参数，支持本地轻量部署。",
+      "source": "Meta AI Blog",
+      "url": "https://ai.meta.com/blog/llama-guard-4",
+      "published_at": "2026-12-01T12:30:00+08:00",
+      "tags": [
+        "Safety",
+        "Agent",
+        "Llama"
+      ]
+    },
+    {
+      "id": "0b30079edb03d97d",
+      "category": "breakthrough",
+      "title_en": "Memory-Augmented Agents Learn Reusable Skill Macros Across Sessions",
+      "title_zh": "记忆增强型智能体学会跨会话沉淀可复用的技能宏",
+      "summary_zh": "研究提出自动将高频成功的工具调用序列抽象为参数化技能模块，使重复任务成功率提高 28%。",
+      "source": "Hugging Face Daily Papers",
+      "url": "https://huggingface.co/papers/2612.00205",
+      "published_at": "2026-12-01T10:50:00+08:00",
+      "tags": [
+        "Agent Memory",
+        "Skills",
+        "Automation"
+      ]
+    },
+    {
+      "id": "3a4edb9918bab9c0",
+      "category": "industry",
+      "title_en": "Browser Automation Benchmarks Shift Focus to Real-World Authenticated Flows",
+      "title_zh": "浏览器自动化评测重心转向真实登录态与复杂动态 DOM 场景",
+      "summary_zh": "社区新发布的 WebArena-Live 基准引入动态弹窗与异步表单校验，推动浏览器 Agent 提升容错与回退能力。",
+      "source": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=42291880",
+      "published_at": "2026-12-01T09:15:00+08:00",
+      "tags": [
+        "Browser Agent",
+        "Benchmark",
+        "Web"
+      ]
+    },
+    {
+      "id": "26a6477a9917e65a",
+      "category": "model",
+      "title_en": "Google DeepMind Open-Sources Gemma-3-Audio for On-Device Speech Tasks",
+      "title_zh": "Google DeepMind 开源端侧语音理解与翻译模型 Gemma-3-Audio",
+      "summary_zh": "面向手机与桌面端离线场景优化，支持 30 余种语言的实时语音转写、情感识别与跨语种翻译。",
+      "source": "Google DeepMind Blog",
+      "url": "https://deepmind.google/technologies/gemma/gemma-3-audio",
+      "published_at": "2026-12-01T07:45:00+08:00",
+      "tags": [
+        "Gemma",
+        "Audio",
+        "On-Device"
+      ]
+    },
+    {
+      "id": "4d80a3bd43ce1e34",
+      "category": "breakthrough",
+      "title_en": "Zero-Copy Tensor Sharing Accelerates Multi-Agent Local Orchestration",
+      "title_zh": "零拷贝张量共享技术加速本地多智能体协同推理",
+      "summary_zh": "通过共享内存池在多进程 Agent 之间直接传递中间表征与 KV 状态，降低本地多模型切换开销达 60%。",
+      "source": "Hugging Face Daily Papers",
+      "url": "https://huggingface.co/papers/2612.00112",
+      "published_at": "2026-12-01T06:00:00+08:00",
+      "tags": [
+        "Multi-Agent",
+        "Systems",
+        "Inference"
+      ]
+    },
+    {
+      "id": "8550b949a1d81f24",
+      "category": "industry",
+      "title_en": "uv Replaces Legacy Python Toolchains in Over 40% of New AI Repositories",
+      "title_zh": "新建开源 AI 仓库中超四成已采用 uv 替代传统 Python 包管理方案",
+      "summary_zh": "GitHub 近季度依赖锁文件统计显示，Rust 驱动的 uv 正快速成为 Python AI 工程的默认环境管理工具。",
+      "source": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=42289014",
+      "published_at": "2026-12-01T04:20:00+08:00",
+      "tags": [
+        "Python",
+        "uv",
+        "Tooling"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+name: Update Dev & AI Radar Data
+
+on:
+  schedule:
+    # 每 6 小时自动抓取并更新一次数据（UTC 时间）
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+    inputs:
+      skip_llm:
+        description: '跳过 Gemini 调用，仅使用本地规则生成摘要'
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-radar-data
+  cancel-in-progress: false
+
+jobs:
+  update-data:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 拉取仓库代码
+        uses: actions/checkout@v4
+
+      - name: 配置 Python 3.12 环境
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+
+      - name: 安装 Python 依赖
+        run: python -m pip install --upgrade pip && pip install -r requirements.txt
+
+      - name: 运行数据采集与 Gemini 批处理流水线
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if [ "${{ inputs.skip_llm }}" = "true" ]; then
+            python scripts/build_data.py --skip-llm
+          else
+            python scripts/build_data.py
+          fi
+
+      - name: 提交并推送更新后的数据与缓存
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/data/latest.json cache/llm_cache.json
+          if git diff --staged --quiet; then
+            echo "数据与缓存均无变更，跳过提交。"
+            exit 0
+          fi
+          git commit -m "chore(data): 自动更新雷达看板数据与 LLM 缓存"
+          git push
