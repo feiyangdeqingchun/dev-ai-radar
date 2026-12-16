@@ -2013,5 +2013,475 @@
       ],
       "summary_zh": "适配 Claude Code 等编辑器的 94 个 MCP 驱动 Blender 自动化制作技能"
     }
+  },
+  "repo:shanraisshan/claude-code-best-practice": {
+    "cached_at": "2026-12-16T16:49:22.265723+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "LLM"
+      ],
+      "summary_zh": "指导从 Vibe Coding 进阶到 Agentic 工程的 Claude Code 最佳实践指南。"
+    }
+  },
+  "repo:Zaneris/passenger": {
+    "cached_at": "2026-12-16T16:49:22.265738+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "Infra"
+      ],
+      "summary_zh": "基于 Avalonia 的跨平台 .NET IDE，内置热重载调试器及编码 Agent 的 MCP 服务。"
+    }
+  },
+  "repo:jamwithai/production-agentic-rag-course": {
+    "cached_at": "2026-12-16T16:49:22.265744+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "RAG"
+      ],
+      "summary_zh": "面向生产环境落地的 Agentic RAG 实战架构与应用开发课程。"
+    }
+  },
+  "repo:vllm-project/vllm-ascend": {
+    "cached_at": "2026-12-16T16:49:22.265748+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Inference",
+        "Infra"
+      ],
+      "summary_zh": "专为华为昇腾 Ascend 硬件适配的 vLLM 高性能推理插件与生态支持。"
+    }
+  },
+  "repo:aquasecurity/trivy": {
+    "cached_at": "2026-12-16T16:49:22.265751+00:00",
+    "data": {
+      "is_ai": false,
+      "ai_tags": [],
+      "summary_zh": "用于容器、Kube、代码及 IaC 的一站式安全漏洞与敏感信息扫描工具。"
+    }
+  },
+  "repo:gofiber/fiber": {
+    "cached_at": "2026-12-16T16:49:22.265754+00:00",
+    "data": {
+      "is_ai": false,
+      "ai_tags": [],
+      "summary_zh": "基于 Fasthttp 构建、受 Express 启发的高性能 Go 语言 Web 框架。"
+    }
+  },
+  "repo:wshobson/agents": {
+    "cached_at": "2026-12-16T16:49:22.265756+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "LLM"
+      ],
+      "summary_zh": "用 Markdown 统一定义并可多端编译适配 Claude Code 及 Cursor 等工具的 Agent 技能库。"
+    }
+  },
+  "repo:wagtail/wagtail": {
+    "cached_at": "2026-12-16T16:49:22.265759+00:00",
+    "data": {
+      "is_ai": false,
+      "ai_tags": [],
+      "summary_zh": "基于 Django 构建的高度可定制、注重编辑体验的开源内容管理系统 (CMS)。"
+    }
+  },
+  "repo:anthropics/knowledge-work-plugins": {
+    "cached_at": "2026-12-16T16:49:22.265762+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "LLM"
+      ],
+      "summary_zh": "Anthropic 官方为 Claude Cowork 知识工作场景打造的开源插件集。"
+    }
+  },
+  "repo:google-research/timesfm": {
+    "cached_at": "2026-12-16T16:49:22.265765+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "LLM",
+        "Inference"
+      ],
+      "summary_zh": "Google Research 开源的时间序列基础模型，用于通用的时间序列预测任务。"
+    }
+  },
+  "repo:commaai/openpilot": {
+    "cached_at": "2026-12-16T16:49:22.265768+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Multimodal",
+        "Agent"
+      ],
+      "summary_zh": "开源机器人操作系统与高级辅助驾驶系统 (ADAS)，支持 300+ 车型自动巡航。"
+    }
+  },
+  "repo:Zie619/n8n-workflows": {
+    "cached_at": "2026-12-16T16:49:22.265771+00:00",
+    "data": {
+      "is_ai": false,
+      "ai_tags": [],
+      "summary_zh": "社区收集并整理的丰富 n8n 自动化集成工作流模版集合。"
+    }
+  },
+  "repo:apache/superset": {
+    "cached_at": "2026-12-16T16:49:22.265773+00:00",
+    "data": {
+      "is_ai": false,
+      "ai_tags": [],
+      "summary_zh": "现代化的企业级大数据探索平台与商业智能 (BI) 数据可视化工具。"
+    }
+  },
+  "repo:odoo/odoo": {
+    "cached_at": "2026-12-16T16:49:22.265776+00:00",
+    "data": {
+      "is_ai": false,
+      "ai_tags": [],
+      "summary_zh": "采用 Python 编写的一体化开源企业级业务管理与 ERP 应用程序套件。"
+    }
+  },
+  "repo:motiondivision/motion": {
+    "cached_at": "2026-12-16T16:49:22.265779+00:00",
+    "data": {
+      "is_ai": false,
+      "ai_tags": [],
+      "summary_zh": "针对 React 和现代 JavaScript 应用的高性能弹簧动画库。"
+    }
+  },
+  "repo:jitsi/jitsi-meet": {
+    "cached_at": "2026-12-16T16:49:22.265782+00:00",
+    "data": {
+      "is_ai": false,
+      "ai_tags": [],
+      "summary_zh": "支持端到端加密、高可扩展的开源 WebRTC 视频会议平台。"
+    }
+  },
+  "repo:ionic-team/ionic-framework": {
+    "cached_at": "2026-12-16T16:49:22.265785+00:00",
+    "data": {
+      "is_ai": false,
+      "ai_tags": [],
+      "summary_zh": "基于标准 Web 技术构建高性能原生 iOS、Android 和 PWA 的跨平台 UI 框架。"
+    }
+  },
+  "repo:sqfcyily/deva": {
+    "cached_at": "2026-12-16T16:49:22.265788+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "LLM"
+      ],
+      "summary_zh": "面向桌面端与飞书等 IM 的对话式 AI 助手，开箱即用支持多 Agent 协同交互。"
+    }
+  },
+  "repo:promptfoo/promptfoo": {
+    "cached_at": "2026-12-16T16:49:33.717103+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "LLM",
+        "RAG"
+      ],
+      "summary_zh": "面向 Prompt、Agent 和 RAG 的安全红队与评测自动化 CI/CD 工具。"
+    }
+  },
+  "repo:ardia-browser/ardia": {
+    "cached_at": "2026-12-16T16:49:33.717117+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent"
+      ],
+      "summary_zh": "集成 Arc 侧边栏的开源 Chromium 浏览器，内置面向 Agent 的自动化 CLI。"
+    }
+  },
+  "repo:t8y2/dbx": {
+    "cached_at": "2026-12-16T16:49:33.717122+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Infra",
+        "Agent"
+      ],
+      "summary_zh": "跨平台轻量数据库客户端，支持 100+ 数据库，内置 AI 助手与 MCP 服务。"
+    }
+  },
+  "repo:max-sixty/worktrunk": {
+    "cached_at": "2026-12-16T16:49:33.717126+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent"
+      ],
+      "summary_zh": "专为 AI Agent 并行工作流设计的 Git worktree 命令行管理工具。"
+    }
+  },
+  "repo:HelixDB/helix-foundry": {
+    "cached_at": "2026-12-16T16:49:33.717130+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "RAG"
+      ],
+      "summary_zh": "利用 Agent 自动构建本体模型并导入 HelixDB 的企业级知识图谱工具。"
+    }
+  },
+  "repo:misakano7545/workbuddy2api-panel": {
+    "cached_at": "2026-12-16T16:49:33.717133+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "LLM",
+        "Infra"
+      ],
+      "summary_zh": "将腾讯 WorkBuddy 转为 OpenAI 兼容接口的多账号管理网关面板。"
+    }
+  },
+  "repo:yreidev/workbuddy2api-panel": {
+    "cached_at": "2026-12-16T16:49:33.717136+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "LLM",
+        "Infra"
+      ],
+      "summary_zh": "带 Web 面板的 WorkBuddy 聚合网关，支持双域合池与 OpenAI 兼容格式。"
+    }
+  },
+  "repo:go-gorm/gorm": {
+    "cached_at": "2026-12-16T16:49:33.717139+00:00",
+    "data": {
+      "is_ai": false,
+      "ai_tags": [],
+      "summary_zh": "开发者友好的经典 Go 语言全功能 ORM 框架库。"
+    }
+  },
+  "repo:rclone/rclone": {
+    "cached_at": "2026-12-16T16:49:33.717159+00:00",
+    "data": {
+      "is_ai": false,
+      "ai_tags": [],
+      "summary_zh": "支持 40+ 种云存储服务的云端 rsync 同步与文件管理工具。"
+    }
+  },
+  "repo:yetone/magpie": {
+    "cached_at": "2026-12-16T16:49:33.717163+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "LLM"
+      ],
+      "summary_zh": "聚合各家付费订阅额度的本地网关，支持多账号无缝轮换供给各类 Agent。"
+    }
+  },
+  "repo:grafana/gcx": {
+    "cached_at": "2026-12-16T16:49:33.717167+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "Infra"
+      ],
+      "summary_zh": "面向 AI Agent 调用优化的 Grafana 及云资源统一管理 CLI 工具。"
+    }
+  },
+  "repo:Lordog/dive-into-llms": {
+    "cached_at": "2026-12-16T16:49:33.717170+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "LLM"
+      ],
+      "summary_zh": "系统全面的大语言模型（LLM）动手编程与实战系列开源教程。"
+    }
+  },
+  "repo:microsoft/ML-For-Beginners": {
+    "cached_at": "2026-12-16T16:49:33.717173+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Infra"
+      ],
+      "summary_zh": "微软出品的 12 周 26 课经典机器学习开源入门教程。"
+    }
+  },
+  "repo:facebookresearch/segment-anything": {
+    "cached_at": "2026-12-16T16:49:33.717177+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Multimodal",
+        "Inference"
+      ],
+      "summary_zh": "Meta 开源的通用图像分割大模型 SAM 官方推理与示例代码库。"
+    }
+  },
+  "repo:MiniMax-AI/minimax-code": {
+    "cached_at": "2026-12-16T16:49:33.717180+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "LLM"
+      ],
+      "summary_zh": "MiniMax 研发的兼顾成本与算力约束的智能编程 Agent 工具。"
+    }
+  },
+  "repo:ArnasDon/wacrm": {
+    "cached_at": "2026-12-16T16:49:33.717184+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent"
+      ],
+      "summary_zh": "支持 WhatsApp 的开源自托管 CRM，提供无代码自动化与 MCP Server 支持。"
+    }
+  },
+  "repo:googlecolab/colab-mcp": {
+    "cached_at": "2026-12-16T16:49:33.717186+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "Infra"
+      ],
+      "summary_zh": "官方开源的 Google Colab MCP 服务器，便于 Agent 交互云端计算资源。"
+    }
+  },
+  "repo:netease-youdao/LobsterAI": {
+    "cached_at": "2026-12-16T16:49:33.717190+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent"
+      ],
+      "summary_zh": "网易有道开源的本地优先桌面 Agent，支持 Computer Use、MCP 与即时通讯调度。"
+    }
+  },
+  "repo:bex-co/bex": {
+    "cached_at": "2026-12-16T16:49:38.525342+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Infra",
+        "Agent"
+      ],
+      "summary_zh": "AI 原生开源 PaaS 平台，支持 Git 推送部署至自有基础设施，将 Agent 作为一等公民。"
+    }
+  },
+  "repo:doorlessai/explainer-video": {
+    "cached_at": "2026-12-16T16:49:38.525356+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "Multimodal"
+      ],
+      "summary_zh": "面向 Claude Code 等 Agent 的技能库，用纯 Three.js/Canvas 复刻 YouTube 爆款"
+    }
+  },
+  "news:4cebee8e00bfdb0d": {
+    "cached_at": "2026-12-16T16:49:48.164447+00:00",
+    "data": {
+      "category": "model",
+      "title_zh": "Google DeepMind 发布 Gemini Titanium 推进前沿网络防御",
+      "summary_zh": "Google DeepMind 推出专为前沿网络防御打造的 Gemini Titanium 模型，强化威胁检测与系统防护能力。",
+      "tags": [
+        "Gemini",
+        "网络安全",
+        "Google DeepMind"
+      ]
+    }
+  },
+  "news:b274f631b75044d1": {
+    "cached_at": "2026-12-16T16:49:48.164463+00:00",
+    "data": {
+      "category": "industry",
+      "title_zh": "Hugging Face 推出 Memo 技术备忘录系列",
+      "summary_zh": "Hugging Face 启动 Memo 专栏系列，旨在系统梳理与分享开源机器学习生态的最新实践与技术洞察。",
+      "tags": [
+        "Hugging Face",
+        "开源社区",
+        "开发者生态"
+      ]
+    }
+  },
+  "news:b9e09e746230010f": {
+    "cached_at": "2026-12-16T16:49:48.164469+00:00",
+    "data": {
+      "category": "industry",
+      "title_zh": "德国电信利用 OpenAI 模型实现通话实时 AI 翻译",
+      "summary_zh": "德国电信结合 OpenAI 模型与 Codex 打造电话实时 AI 翻译功能，有效打破跨语言沟通壁垒并提升服务体验。",
+      "tags": [
+        "OpenAI",
+        "德国电信",
+        "实时翻译"
+      ]
+    }
+  },
+  "news:21f8014500f758da": {
+    "cached_at": "2026-12-16T16:49:48.164472+00:00",
+    "data": {
+      "category": "breakthrough",
+      "title_zh": "Hugging Face 发布 tokenizers v1.0.0：速度与正确性全面提升",
+      "summary_zh": "Hugging Face 正式推出 tokenizers v1.0.0，在执行性能、准确性以及跨平台通用性上均实现重要演进。",
+      "tags": [
+        "Tokenizers",
+        "Hugging Face",
+        "NLP"
+      ]
+    }
+  },
+  "news:b1c23a47c1e7bb57": {
+    "cached_at": "2026-12-16T16:49:48.164476+00:00",
+    "data": {
+      "category": "breakthrough",
+      "title_zh": "AI Science Navigator：从海量文献中挖掘前沿科研机会",
+      "summary_zh": "研究团队开发出 AI Science Navigator 工具，跨 24 个领域分析逾 2.4 万个科学问题，辅助发现 AI 驱动研究的新机遇。",
+      "tags": [
+        "AI for Science",
+        "文献挖掘",
+        "科研发现"
+      ]
+    }
+  },
+  "news:f3f51464c058eb12": {
+    "cached_at": "2026-12-16T16:49:48.164479+00:00",
+    "data": {
+      "category": "breakthrough",
+      "title_zh": "TileStream：用于离线与流式视频理解的编解码引导全模态模型",
+      "summary_zh": "提出 TileStream 模型，利用视频编解码特性优化长视频 token 效率，兼顾离线深度理解与低延迟流式交互。",
+      "tags": [
+        "视频理解",
+        "多模态",
+        "TileStream"
+      ]
+    }
+  },
+  "news:cf6773f43f6c1ef9": {
+    "cached_at": "2026-12-16T16:49:48.164481+00:00",
+    "data": {
+      "category": "breakthrough",
+      "title_zh": "Anneal：基于单一世界模型的第一视角手部姿态与动作解析",
+      "summary_zh": "Anneal 通过统一世界模型从第一视角视频中联合重建双手 3D 姿态、相机轨迹及动作语言，赋能灵巧机器人操作学习。",
+      "tags": [
+        "机器人学习",
+        "世界模型",
+        "具身智能"
+      ]
+    }
   }
 }
