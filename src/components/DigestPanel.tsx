@@ -3,14 +3,12 @@ import {
   ChevronDown,
   ChevronUp,
   ExternalLink,
-  Flame,
   GitBranch,
   Newspaper,
   Sparkles,
   TrendingUp,
-  Zap,
 } from 'lucide-react';
-import type { GitHubRepoItem, RadarData } from '../types/radar';
+import type { RadarData } from '../types/radar';
 import { formatRelativeTime } from '../utils/format';
 
 interface DigestPanelProps {
@@ -25,7 +23,19 @@ interface DigestPanelProps {
 }
 
 const COLLAPSE_STORAGE_KEY = 'radar_digest_collapsed';
-const TRACK_KEYS = ['Agent', 'LLM', 'Infra', 'Multimodal', 'RAG'] as const;
+
+/** 赛道中文说明与进度条配色配置 */
+const TRACK_META: Array<{
+  key: string;
+  labelZh: string;
+  barColor: string;
+}> = [
+  { key: 'Agent', labelZh: '智能体', barColor: 'bg-gh-ai' },
+  { key: 'LLM', labelZh: '大模型', barColor: 'bg-gh-accent' },
+  { key: 'Infra', labelZh: '推理与基建', barColor: 'bg-cyan-400' },
+  { key: 'Multimodal', labelZh: '多模态', barColor: 'bg-pink-400' },
+  { key: 'RAG', labelZh: '检索增强', barColor: 'bg-gh-success' },
+];
 
 /**
  * 规范化标签名称以统计赛道分布（将 Inference 归入 Infra）
@@ -53,7 +63,7 @@ function normalizeTrackTag(tag: string): string {
 /**
  * 顶部“今日雷达研判（Radar Digest）”紧凑双区组件
  * 左侧：Gemini 跨源综合洞察 + 今日必看推荐
- * 右侧：异动信号（增速王 / 跨榜共振）+ 可联动 AI 赛道风向标
+ * 右侧：AI 热门赛道分布横向可视化进度条（点击联动下方榜单）
  */
 export function DigestPanel({
   data,
@@ -81,35 +91,8 @@ export function DigestPanel({
     });
   };
 
-  // 计算右区纯前端实时异动信号与赛道分布
-  const signals = useMemo(() => {
-    const surgingTop = data.github.surging.all[0] ?? null;
-    const dailyTop = data.github.daily.all[0] ?? null;
-
-    // 统计出现在 daily / weekly / surging 至少两个榜单中的共振项目
-    const boardPresence = new Map<string, { repo: GitHubRepoItem; count: number }>();
-    for (const boardKey of ['daily', 'weekly', 'surging'] as const) {
-      const seenInBoard = new Set<string>();
-      for (const repo of data.github[boardKey].all) {
-        if (seenInBoard.has(repo.full_name)) {
-          continue;
-        }
-        seenInBoard.add(repo.full_name);
-        const current = boardPresence.get(repo.full_name);
-        if (current) {
-          current.count += 1;
-        } else {
-          boardPresence.set(repo.full_name, { repo, count: 1 });
-        }
-      }
-    }
-
-    const resonantRepos = Array.from(boardPresence.values())
-      .filter((entry) => entry.count >= 2)
-      .sort((a, b) => b.count - a.count || b.repo.stars - a.repo.stars)
-      .slice(0, 3);
-
-    // 统计 daily.ai + surging.ai 的 AI 细分赛道分布
+  // 统计 daily.ai + surging.ai 的 AI 细分赛道分布
+  const tracks = useMemo(() => {
     const trackCounter: Record<string, number> = {
       Agent: 0,
       LLM: 0,
@@ -118,6 +101,7 @@ export function DigestPanel({
       RAG: 0,
     };
     const seenTrackRepo = new Set<string>();
+
     for (const repo of [...data.github.daily.ai, ...data.github.surging.ai]) {
       if (seenTrackRepo.has(repo.full_name)) {
         continue;
@@ -132,36 +116,41 @@ export function DigestPanel({
     }
 
     const totalMentions = Object.values(trackCounter).reduce((sum, n) => sum + n, 0) || 1;
-    const tracks = TRACK_KEYS.map((key) => ({
-      name: key,
-      count: trackCounter[key],
-      percent: Math.round((trackCounter[key] / totalMentions) * 100),
-    })).sort((a, b) => b.count - a.count);
-
-    return { surgingTop, dailyTop, resonantRepos, tracks };
+    return TRACK_META.map((meta) => {
+      const count = trackCounter[meta.key];
+      const percent = Math.round((count / totalMentions) * 100);
+      return {
+        ...meta,
+        count,
+        percent,
+      };
+    }).sort((a, b) => b.count - a.count);
   }, [data.github]);
+
+  const surgingTop = data.github.surging.all[0] ?? null;
+  const dailyTop = data.github.daily.all[0] ?? null;
 
   // 当数据尚未包含后端 digest 字段时，前端提供优雅兜底文案
   const digest = data.digest ?? {
-    headline: signals.surgingTop
-      ? `今日焦点：${signals.surgingTop.full_name}（${signals.surgingTop.delta_text}）领跑飙升榜`
+    headline: surgingTop
+      ? `今日焦点：${surgingTop.full_name}（${surgingTop.delta_text}）领跑飙升榜`
       : '开源生态持续向 Agent 自动化与高性能推理基建聚焦',
     trends: [
-      signals.dailyTop
-        ? `日榜领跑：${signals.dailyTop.full_name}（${signals.dailyTop.summary_zh}）`
+      dailyTop
+        ? `日榜领跑：${dailyTop.full_name}（${dailyTop.summary_zh}）`
         : 'GitHub 热门仓库与 AI 行业动态已同步更新。',
       data.ai_news[0]
         ? `行业焦点：${data.ai_news[0].title_zh}`
-        : '可点击下方赛道标签快速联动筛选相关项目。',
+        : '可点击右侧赛道进度条快速联动筛选相关项目。',
     ],
     highlights: [
-      ...(signals.surgingTop
+      ...(surgingTop
         ? [
             {
-              title: signals.surgingTop.full_name,
+              title: surgingTop.full_name,
               kind: 'repo' as const,
-              reason: signals.surgingTop.delta_text,
-              url: signals.surgingTop.url,
+              reason: surgingTop.delta_text,
+              url: surgingTop.url,
             },
           ]
         : []),
@@ -227,7 +216,7 @@ export function DigestPanel({
           </p>
         </div>
       ) : (
-        /* 展开态：混合紧凑双栏 */
+        /* 展开态：左区文字洞察 + 右区赛道可视化进度条 */
         <div className="grid grid-cols-1 divide-y divide-gh-border/70 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] lg:divide-x lg:divide-y-0">
           {/* 左区：AI 跨源洞察 + 今日必看 */}
           <div className="flex flex-col justify-between gap-3 p-4">
@@ -273,90 +262,59 @@ export function DigestPanel({
             )}
           </div>
 
-          {/* 右区：异动信号 & 可联动赛道风向标 */}
-          <div className="flex flex-col justify-between gap-3 bg-gh-bg/25 p-4">
-            <div className="space-y-2.5">
-              {/* 增速王 */}
-              {signals.surgingTop && (
-                <div className="flex items-center justify-between gap-2 text-xs">
-                  <span className="inline-flex shrink-0 items-center gap-1 font-medium text-gh-muted">
-                    <Zap className="h-3.5 w-3.5 text-gh-success" />
-                    增速王:
-                  </span>
-                  <div className="flex min-w-0 items-center gap-2">
-                    <a
-                      href={signals.surgingTop.url}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="truncate font-mono font-medium text-gh-accent hover:underline"
-                    >
-                      {signals.surgingTop.full_name}
-                    </a>
-                    <span className="shrink-0 rounded border border-gh-success/30 bg-gh-success/10 px-1.5 py-0.5 font-mono text-[11px] text-gh-success">
-                      {signals.surgingTop.delta_text}
-                    </span>
-                  </div>
-                </div>
-              )}
-
-              {/* 跨榜共振 */}
-              <div className="flex items-start justify-between gap-2 text-xs">
-                <span className="mt-0.5 inline-flex shrink-0 items-center gap-1 font-medium text-gh-muted">
-                  <Flame className="h-3.5 w-3.5 text-amber-400" />
-                  跨榜共振:
-                </span>
-                <div className="flex flex-wrap justify-end gap-1.5">
-                  {signals.resonantRepos.length > 0 ? (
-                    signals.resonantRepos.map(({ repo, count }) => (
-                      <a
-                        key={repo.full_name}
-                        href={repo.url}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="inline-flex items-center gap-1 rounded border border-gh-border bg-gh-surface px-1.5 py-0.5 font-mono text-[11px] text-gh-text hover:border-gh-accent hover:text-gh-accent"
-                      >
-                        <span className="max-w-[130px] truncate">{repo.full_name}</span>
-                        <span className="text-[10px] text-amber-300">{count}榜</span>
-                      </a>
-                    ))
-                  ) : (
-                    <span className="text-gh-muted">今日暂无跨榜重合项目</span>
-                  )}
-                </div>
-              </div>
+          {/* 右区：AI 热门赛道分布横向可视化进度条 */}
+          <div className="flex flex-col gap-2.5 bg-gh-bg/25 p-4">
+            <div className="flex items-center justify-between text-xs">
+              <span className="inline-flex items-center gap-1.5 font-semibold text-gh-text">
+                <TrendingUp className="h-3.5 w-3.5 text-gh-ai" />
+                AI 热门赛道分布
+              </span>
+              <span className="text-[11px] text-gh-muted">
+                {aiOnly && selectedAiTag !== '全部 AI'
+                  ? `已筛选: ${selectedAiTag}（再次点击取消）`
+                  : '点击赛道联动筛选'}
+              </span>
             </div>
 
-            {/* AI 赛道风向标（点击可联动下方榜单） */}
-            <div className="border-t border-gh-border/50 pt-2.5">
-              <div className="mb-1.5 flex items-center justify-between text-[11px] text-gh-muted">
-                <span className="inline-flex items-center gap-1 font-medium">
-                  <TrendingUp className="h-3 w-3 text-gh-ai" />
-                  AI 赛道风向（点击联动筛选）
-                </span>
-                <span>样本 {data.github.daily.ai.length + data.github.surging.ai.length} 项</span>
-              </div>
-              <div className="flex flex-wrap gap-1.5">
-                {signals.tracks.map((track) => {
-                  const isActive = aiOnly && selectedAiTag === track.name;
-                  return (
-                    <button
-                      key={track.name}
-                      type="button"
-                      onClick={() => onSelectAiTrack(track.name)}
-                      className={`inline-flex items-center gap-1.5 rounded-md border px-2 py-1 text-[11px] font-medium transition-colors ${
-                        isActive
-                          ? 'border-gh-ai bg-gh-ai text-gh-bg'
-                          : 'border-gh-border bg-gh-surface text-gh-text hover:border-gh-ai/60 hover:text-gh-ai'
-                      }`}
-                    >
-                      <span>{track.name}</span>
-                      <span className={`font-mono ${isActive ? 'text-gh-bg/80' : 'text-gh-muted'}`}>
-                        {track.percent}%
+            <div className="flex flex-col gap-2">
+              {tracks.map((track) => {
+                const isActive = aiOnly && selectedAiTag === track.key;
+                const barWidth = track.count > 0 ? Math.max(track.percent, 4) : 0;
+                return (
+                  <button
+                    key={track.key}
+                    type="button"
+                    onClick={() => onSelectAiTrack(track.key)}
+                    className={`group flex flex-col gap-1 rounded-lg border px-2.5 py-1.5 text-left transition-colors ${
+                      isActive
+                        ? 'border-gh-ai/60 bg-gh-ai/10'
+                        : 'border-transparent bg-gh-surface/60 hover:border-gh-border hover:bg-gh-surface'
+                    }`}
+                  >
+                    <div className="flex items-center justify-between text-xs">
+                      <span className="flex items-center gap-1.5">
+                        <span
+                          className={`font-medium ${
+                            isActive ? 'text-gh-ai' : 'text-gh-text group-hover:text-gh-accent'
+                          }`}
+                        >
+                          {track.key}
+                        </span>
+                        <span className="text-[11px] text-gh-muted">({track.labelZh})</span>
                       </span>
-                    </button>
-                  );
-                })}
-              </div>
+                      <span className="font-mono text-[11px] text-gh-muted">
+                        {track.count} 项 · {track.percent}%
+                      </span>
+                    </div>
+                    <div className="h-1.5 w-full overflow-hidden rounded-full bg-gh-border/60">
+                      <div
+                        className={`h-full rounded-full transition-all duration-300 ${track.barColor}`}
+                        style={{ width: `${barWidth}%` }}
+                      />
+                    </div>
+                  </button>
+                );
+              })}
             </div>
           </div>
         </div>
