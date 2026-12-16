@@ -1511,5 +1511,507 @@
         "Benchmark"
       ]
     }
+  },
+  "repo:huggingface/transformers": {
+    "cached_at": "2026-12-16T07:02:01.090668+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "LLM",
+        "Multimodal"
+      ],
+      "summary_zh": "最主流的前沿深度学习模型库，涵盖文本、视觉与音频等训练与推理。"
+    }
+  },
+  "repo:AUTOMATIC1111/stable-diffusion-webui": {
+    "cached_at": "2026-12-16T07:02:01.090686+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Multimodal",
+        "Inference"
+      ],
+      "summary_zh": "经典的开源 Stable Diffusion 网页端图像生成与推理控制界面。"
+    }
+  },
+  "repo:Comfy-Org/ComfyUI": {
+    "cached_at": "2026-12-16T07:02:01.090691+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Multimodal",
+        "Inference"
+      ],
+      "summary_zh": "模块化、基于节点流的 Diffusion 模型推理 GUI 与后端工作流引擎。"
+    }
+  },
+  "repo:ggml-org/llama.cpp": {
+    "cached_at": "2026-12-16T07:02:01.090694+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "LLM",
+        "Inference"
+      ],
+      "summary_zh": "纯 C/C++ 实现的高效 LLM 推理框架，支持全平台多量化方案。"
+    }
+  },
+  "repo:earendil-works/pi": {
+    "cached_at": "2026-12-16T07:02:01.090697+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "LLM"
+      ],
+      "summary_zh": "提供统一 LLM API、Agent 循环、TUI 与编程命令行的工具包。"
+    }
+  },
+  "repo:browser-use/browser-use": {
+    "cached_at": "2026-12-16T07:02:01.090700+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "Infra"
+      ],
+      "summary_zh": "面向 AI Agent 的反反爬隐身浏览器基础设施与自动化控制框架。"
+    }
+  },
+  "repo:Panniantong/Agent-Reach": {
+    "cached_at": "2026-12-16T07:02:01.090702+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "RAG"
+      ],
+      "summary_zh": "免 API 费用一键检索 Twitter、Reddit、B站等跨平台社交内容。"
+    }
+  },
+  "repo:nexu-io/open-design": {
+    "cached_at": "2026-12-16T07:02:01.090705+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "Multimodal"
+      ],
+      "summary_zh": "本地优先的开源协同 AI 设计 Agent 工作空间，支持多模态生成迭代。"
+    }
+  },
+  "repo:google-gemini/gemini-cli": {
+    "cached_at": "2026-12-16T07:02:01.090708+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "LLM"
+      ],
+      "summary_zh": "将 Gemini 接入终端的开源 AI Agent，支持 MCP 协议。"
+    }
+  },
+  "repo:vllm-project/vllm": {
+    "cached_at": "2026-12-16T07:02:01.090711+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "LLM",
+        "Inference"
+      ],
+      "summary_zh": "基于 PagedAttention 的高吞吐、显存高效 LLM 推理和服务引擎。"
+    }
+  },
+  "repo:PaddlePaddle/PaddleOCR": {
+    "cached_at": "2026-12-16T07:02:01.090713+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Multimodal",
+        "RAG"
+      ],
+      "summary_zh": "多语言轻量级 OCR 工具库，为 LLM 和 RAG 提供结构化文档解析。"
+    }
+  },
+  "repo:rtk-ai/rtk": {
+    "cached_at": "2026-12-16T07:02:01.090716+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "Infra"
+      ],
+      "summary_zh": "Rust 编写的 CLI 代理，可减少 Agent 常见命令 60-90% 的 Token 消耗。"
+    }
+  },
+  "repo:unclecode/crawl4ai": {
+    "cached_at": "2026-12-16T07:02:01.090719+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "RAG"
+      ],
+      "summary_zh": "面向 LLM 与 Agent 的开源网页爬取与 Markdown 结构化提取引擎。"
+    }
+  },
+  "repo:OpenMontageInc/OpenMontage": {
+    "cached_at": "2026-12-16T07:02:01.090722+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "Multimodal"
+      ],
+      "summary_zh": "开源 AI 视频制作系统，通过自然语言驱动脚本、配音与剪辑渲染全流程。"
+    }
+  },
+  "repo:mlabonne/llm-course": {
+    "cached_at": "2026-12-16T07:02:01.090725+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "LLM"
+      ],
+      "summary_zh": "包含学习路线图与 Colab 实战笔记本的开源 LLM 入门指南教程。"
+    }
+  },
+  "repo:opendatalab/MinerU": {
+    "cached_at": "2026-12-16T07:02:01.090727+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Multimodal",
+        "RAG"
+      ],
+      "summary_zh": "将 PDF、Office 文档解析转为 LLM 适配的 Markdown/JSON 的抽取工具。"
+    }
+  },
+  "repo:fighting41love/funNLP": {
+    "cached_at": "2026-12-16T07:02:01.090730+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "LLM"
+      ],
+      "summary_zh": "全面的中文自然语言处理语料库、词库、敏感词及预训练模型资源大合集。"
+    }
+  },
+  "repo:mvanhorn/last30days-skill": {
+    "cached_at": "2026-12-16T07:02:01.090733+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "RAG"
+      ],
+      "summary_zh": "聚合跨平台社媒近30天讨论的 Agentic 社交搜索引擎 Skill。"
+    }
+  },
+  "repo:rohitg00/ai-engineering-from-scratch": {
+    "cached_at": "2026-12-16T07:02:10.254780+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "LLM"
+      ],
+      "summary_zh": "从零开始学习 AI 工程化的实践教程，涵盖 Agent 与深度学习全栈构建。"
+    }
+  },
+  "repo:microsoft/ai-agents-for-beginners": {
+    "cached_at": "2026-12-16T07:02:10.254798+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent"
+      ],
+      "summary_zh": "微软出品的 18 节 AI Agent 入门教程，涵盖 Agentic RAG 与 AutoGen。"
+    }
+  },
+  "repo:headroomlabs-ai/headroom": {
+    "cached_at": "2026-12-16T07:02:10.254801+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "LLM",
+        "Infra"
+      ],
+      "summary_zh": "大幅压缩工具输出与 RAG 片段的上下文压缩库及 MCP 服务，降低 Token 消耗。"
+    }
+  },
+  "repo:dair-ai/Prompt-Engineering-Guide": {
+    "cached_at": "2026-12-16T07:02:10.254805+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "LLM",
+        "RAG"
+      ],
+      "summary_zh": "经典提示词工程指南，汇集论文、Agent 与 RAG 最佳实践资源。"
+    }
+  },
+  "repo:ZhuLinsen/daily_stock_analysis": {
+    "cached_at": "2026-12-16T07:02:10.254807+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "LLM"
+      ],
+      "summary_zh": "LLM 驱动的多市场股票智能量化分析系统，支持决策看板与零成本定时推送。"
+    }
+  },
+  "repo:microsoft/markitdown": {
+    "cached_at": "2026-12-16T07:02:10.254810+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "LLM",
+        "RAG"
+      ],
+      "summary_zh": "微软开源的文件转 Markdown 工具，适用于 LLM 数据提取与 RAG 预处理。"
+    }
+  },
+  "repo:google-research/harness2": {
+    "cached_at": "2026-12-16T07:02:10.254813+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Infra"
+      ],
+      "summary_zh": "Google Research 开源的机器学习研究测试框架与实验工具。"
+    }
+  },
+  "repo:debpalash/VoiceStudio": {
+    "cached_at": "2026-12-16T07:02:10.254816+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Multimodal"
+      ],
+      "summary_zh": "本地运行的 ElevenLabs 开源替代品，支持 646 种语言的声音克隆与配音。"
+    }
+  },
+  "repo:antoniaci/blackbird": {
+    "cached_at": "2026-12-16T07:02:10.254819+00:00",
+    "data": {
+      "is_ai": false,
+      "ai_tags": [],
+      "summary_zh": "基于用户名和邮箱在社交网络中快速检索关联账号的 Python OSINT 工具。"
+    }
+  },
+  "repo:openai/skills": {
+    "cached_at": "2026-12-16T07:02:10.254825+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "LLM"
+      ],
+      "summary_zh": "OpenAI 官方为 Codex 编程智能体提供的技能目录与集成扩展。"
+    }
+  },
+  "repo:AlexsJones/llmfit": {
+    "cached_at": "2026-12-16T07:02:10.254827+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Inference",
+        "LLM"
+      ],
+      "summary_zh": "基于 Rust 开发的命令行工具，一键检测硬件并匹配可运行的本地 LLM。"
+    }
+  },
+  "repo:openai/codex": {
+    "cached_at": "2026-12-16T07:02:10.254830+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent"
+      ],
+      "summary_zh": "OpenAI 推出的终端原生编码 Agent，使用 Rust 构建。"
+    }
+  },
+  "repo:NextAgentX/qoder-trae-workbuddy-switch": {
+    "cached_at": "2026-12-16T07:02:10.254832+00:00",
+    "data": {
+      "is_ai": false,
+      "ai_tags": [],
+      "summary_zh": "基于 Tauri 的 AI 编辑器账号切换工具，支持积分监控与转 API 服务。"
+    }
+  },
+  "repo:BaaRai/ARTEX": {
+    "cached_at": "2026-12-16T07:02:10.254835+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent"
+      ],
+      "summary_zh": "基于 Go 开发的模型无关自主渗透测试系统，支持证据溯源与漏洞挖掘。"
+    }
+  },
+  "repo:jiwoochris/artex-global": {
+    "cached_at": "2026-12-16T07:02:10.254837+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent"
+      ],
+      "summary_zh": "ARTEX 国际化多语言版本，专用于网络防御与检测工程的自主渗透框架。"
+    }
+  },
+  "repo:vshulcz/deja-vu": {
+    "cached_at": "2026-12-16T07:02:10.254840+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "Infra"
+      ],
+      "summary_zh": "面向 53 款编码 Agent 的零云端本地内存，轻量 MCP 支持亚毫秒检索。"
+    }
+  },
+  "repo:google/ax": {
+    "cached_at": "2026-12-16T07:02:10.254843+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "Infra"
+      ],
+      "summary_zh": "Google 开源的 Agent Executor (AX) 智能体编排运行时环境。"
+    }
+  },
+  "repo:Wei-Shaw/sub2api": {
+    "cached_at": "2026-12-16T07:02:10.254845+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Infra"
+      ],
+      "summary_zh": "聚合主流 LLM 订阅并转为标准 API 的中转工具，支持拼车共享分摊成本。"
+    }
+  },
+  "repo:vxcontrol/pentagi": {
+    "cached_at": "2026-12-16T07:02:16.105122+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "LLM"
+      ],
+      "summary_zh": "基于 Go 的全自主多 Agent 系统，专注于执行复杂网络渗透测试任务"
+    }
+  },
+  "repo:rasonyang/ai-native-callcenter": {
+    "cached_at": "2026-12-16T07:02:16.105140+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "LLM"
+      ],
+      "summary_zh": "基于 FreeSWITCH 的开源 API 优先 AI 呼叫中心，支持实时大模型对话与人工接管"
+    }
+  },
+  "repo:agent-substrate/substrate": {
+    "cached_at": "2026-12-16T07:02:16.105144+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "Infra"
+      ],
+      "summary_zh": "云原生 Agent 核心系统底座，提供轻量沙箱隔离与环境编排能力"
+    }
+  },
+  "repo:milvus-io/milvus": {
+    "cached_at": "2026-12-16T07:02:16.105147+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Infra",
+        "RAG"
+      ],
+      "summary_zh": "高性能云原生向量数据库，专为海量 Embedding ANN 相似度检索设计"
+    }
+  },
+  "repo:andrewyng/openworker": {
+    "cached_at": "2026-12-16T07:02:16.105150+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "Infra"
+      ],
+      "summary_zh": "基于 Rust 构建的开源 AI 工作流与任务执行 Worker 运行时"
+    }
+  },
+  "repo:elder-plinius/OBLITERATUS": {
+    "cached_at": "2026-12-16T07:02:16.105153+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "LLM",
+        "Security"
+      ],
+      "summary_zh": "面向 LLM 安全与 Jailbreak/越狱对抗研究的自动化 Python 攻击工具"
+    }
+  },
+  "repo:garrytan/gstack": {
+    "cached_at": "2026-12-16T07:02:16.105156+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "LLM"
+      ],
+      "summary_zh": "为 Claude Code 等代码 Agent 提供的审查、QA 防御与可信 PR 辅助套件"
+    }
+  },
+  "repo:ruvnet/ruflo": {
+    "cached_at": "2026-12-16T07:02:16.105159+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "RAG"
+      ],
+      "summary_zh": "集成自适应记忆与向量 RAG 的多智能体集群协同与工作流编排 Harness"
+    }
+  },
+  "repo:BytePioneer-AI/codex-host": {
+    "cached_at": "2026-12-16T07:02:16.105161+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "LLM"
+      ],
+      "summary_zh": "多 Agent 编程 GUI，支持跨 Harness 委派、群聊交互与跨机器协作"
+    }
+  },
+  "repo:Marker-Inc-Korea/AutoRAG": {
+    "cached_at": "2026-12-16T07:02:16.105164+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "RAG",
+        "Agent"
+      ],
+      "summary_zh": "个人专属 Librarian Agent，支持本地文档混合检索与自组织知识库"
+    }
+  },
+  "repo:arjun988/blender-skills": {
+    "cached_at": "2026-12-16T07:02:16.105167+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "Multimodal"
+      ],
+      "summary_zh": "适配 Claude Code 等编辑器的 94 个 MCP 驱动 Blender 自动化制作技能"
+    }
   }
 }
