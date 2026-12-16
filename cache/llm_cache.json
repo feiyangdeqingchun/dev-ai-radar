@@ -2483,5 +2483,66 @@
         "具身智能"
       ]
     }
+  },
+  "repo:microsoft/AI-For-Beginners": {
+    "cached_at": "2026-12-16T23:50:58.935463+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "LLM",
+        "Multimodal"
+      ],
+      "summary_zh": "微软出品的12周全面AI入门教程，涵盖机器学习与深度学习基础。"
+    }
+  },
+  "repo:saadkamal/opensky": {
+    "cached_at": "2026-12-16T23:50:58.935478+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "Multimodal"
+      ],
+      "summary_zh": "跨平台开源桌面Agent，支持语音/文本通过ChatGPT与本地Ollama操控系统。"
+    }
+  },
+  "news:426d0015ac991523": {
+    "cached_at": "2026-12-16T23:51:04.604646+00:00",
+    "data": {
+      "category": "model",
+      "title_zh": "Google DeepMind 推出 Gemini Live 1 与 Gemini Live Duplex 1",
+      "summary_zh": "Google DeepMind 推出两款对话模型，旨在拓展更自然、低延迟的实时双工语音交互前沿能力。",
+      "tags": [
+        "Gemini Live",
+        "语音交互",
+        "DeepMind"
+      ]
+    }
+  },
+  "news:620dd4cd8a62a45f": {
+    "cached_at": "2026-12-16T23:51:04.604660+00:00",
+    "data": {
+      "category": "industry",
+      "title_zh": "Brex 测试 OpenAI Daybreak 以加速应用安全审查",
+      "summary_zh": "Brex 在应用安全领域测试 OpenAI Daybreak，通过优先处理告警大幅提升代码安全审查效率。",
+      "tags": [
+        "OpenAI",
+        "Brex",
+        "应用安全"
+      ]
+    }
+  },
+  "news:dace1e6e40dcfaa6": {
+    "cached_at": "2026-12-16T23:51:04.604665+00:00",
+    "data": {
+      "category": "breakthrough",
+      "title_zh": "CertMem：基于确定性回答的 LLM Agent 可靠长期记忆框架",
+      "summary_zh": "研究提出 CertMem，解决长期记忆中事实冲突被盲目覆盖的问题，提升智能体在多周跨度交互中的记忆可靠性。",
+      "tags": [
+        "LLM Agent",
+        "长期记忆",
+        "CertMem"
+      ]
+    }
   }
 }
