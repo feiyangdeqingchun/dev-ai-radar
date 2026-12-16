@@ -18,7 +18,7 @@ if str(ROOT_DIR) not in sys.path:
 from scripts.config import BOARD_LIMIT, OUTPUT_DATA_PATH
 from scripts.fetch_github import fetch_all_boards
 from scripts.fetch_news import fetch_all_news
-from scripts.llm_enricher import LLMCache, enrich_news, enrich_repos
+from scripts.llm_enricher import LLMCache, enrich_news, enrich_repos, generate_radar_digest
 
 logging.basicConfig(
     level=logging.INFO,
@@ -62,6 +62,7 @@ def assemble_payload(
     news_items: list[dict[str, Any]],
     news_enrichments: dict[str, dict[str, Any]],
     updated_at: str | None = None,
+    digest: dict[str, Any] | None = None,
 ) -> dict[str, Any]:
     """将抓取结果与 LLM 富化结果组装为符合 SPEC.md 第 4 节的完整 JSON 契约。"""
     github_output: dict[str, dict[str, list[dict[str, Any]]]] = {}
@@ -120,7 +121,7 @@ def assemble_payload(
             }
         )
 
-    return {
+    payload: dict[str, Any] = {
         "updated_at": updated_at or datetime.now(TZ_SHANGHAI).isoformat(timespec="seconds"),
         "stats": {
             "total_repos_tracked": total_repos,
@@ -130,6 +131,9 @@ def assemble_payload(
         "github": github_output,
         "ai_news": news_formatted,
     }
+    if digest is not None:
+        payload["digest"] = digest
+    return payload
 
 
 def run_pipeline(skip_llm: bool = False, dry_run: bool = False) -> dict[str, Any]:
@@ -151,6 +155,7 @@ def run_pipeline(skip_llm: bool = False, dry_run: bool = False) -> dict[str, Any
     news_enrichments = enrich_news(news_items, cache=cache, skip_llm=skip_llm)
 
     payload = assemble_payload(boards, repo_enrichments, news_items, news_enrichments)
+    payload["digest"] = generate_radar_digest(payload["github"], payload["ai_news"], skip_llm=skip_llm)
 
     if dry_run:
         logger.info("dry-run 模式：跳过写入 latest.json 与 llm_cache.json")

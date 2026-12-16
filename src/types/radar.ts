@@ -75,10 +75,27 @@ export interface RadarStats {
   news_count: number;
 }
 
+/** 顶部“今日雷达研判”必看推荐条目 */
+export interface DigestHighlight {
+  title: string;
+  kind: 'repo' | 'news';
+  reason: string;
+  url: string;
+}
+
+/** 顶部“今日雷达研判”跨源综合分析结构 */
+export interface RadarDigest {
+  headline: string;
+  trends: string[];
+  highlights: DigestHighlight[];
+  generated_by: 'gemini' | 'fallback';
+}
+
 /** 前后端数据契约（public/data/latest.json） */
 export interface RadarData {
   updated_at: string;
   stats: RadarStats;
   github: Record<GitHubBoardKey, GitHubBoardData>;
   ai_news: AiNewsItem[];
+  digest?: RadarDigest;
 }

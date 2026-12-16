@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useState } from 'react';
 import { AlertCircle, RefreshCw } from 'lucide-react';
+import { DigestPanel } from './components/DigestPanel';
 import { GitHubPanel } from './components/GitHubPanel';
 import { Header } from './components/Header';
 import { NewsPanel } from './components/NewsPanel';
@@ -16,6 +17,12 @@ export default function App() {
   const [error, setError] = useState<string | null>(null);
   const [searchQuery, setSearchQuery] = useState('');
   const [aiOnly, setAiOnly] = useState(false);
+  const [selectedAiTag, setSelectedAiTag] = useState('全部 AI');
+
+  const handleSelectAiTrack = useCallback((tag: string) => {
+    setAiOnly(true);
+    setSelectedAiTag((prev) => (prev === tag ? '全部 AI' : tag));
+  }, []);
 
   const loadRadarData = useCallback(async (isManualRefresh = false) => {
     if (isManualRefresh) {
@@ -97,13 +104,29 @@ export default function App() {
         )}
 
         {!loading && !error && data && (
-          <div className="grid grid-cols-1 items-start gap-6 lg:grid-cols-[minmax(0,3fr)_minmax(0,2fr)]">
-            {/* 左侧主栏：GitHub 开源趋势榜单（约 60%） */}
-            <GitHubPanel github={data.github} aiOnly={aiOnly} searchQuery={searchQuery} />
+          <>
+            {/* 顶部综合分析区：今日雷达研判 */}
+            <DigestPanel
+              data={data}
+              aiOnly={aiOnly}
+              selectedAiTag={selectedAiTag}
+              onSelectAiTrack={handleSelectAiTrack}
+            />
 
-            {/* 右侧副栏：AI 行业最新动态（约 40%） */}
-            <NewsPanel news={data.ai_news} searchQuery={searchQuery} />
-          </div>
+            <div className="grid grid-cols-1 items-start gap-6 lg:grid-cols-[minmax(0,3fr)_minmax(0,2fr)]">
+              {/* 左侧主栏：GitHub 开源趋势榜单（约 60%） */}
+              <GitHubPanel
+                github={data.github}
+                aiOnly={aiOnly}
+                selectedAiTag={selectedAiTag}
+                onSelectAiTag={setSelectedAiTag}
+                searchQuery={searchQuery}
+              />
+
+              {/* 右侧副栏：AI 行业最新动态（约 40%） */}
+              <NewsPanel news={data.ai_news} searchQuery={searchQuery} />
+            </div>
+          </>
         )}
       </main>
     </div>

@@ -68,6 +68,23 @@ class NewsEnrichBatch(BaseModel):
     items: list[NewsEnrichResult]
 
 
+class DigestHighlightSchema(BaseModel):
+    """今日雷达研判中的单条必看推荐。"""
+
+    title: str = Field(description="仓库 full_name 或精炼资讯标题")
+    kind: Literal["repo", "news"] = Field(description="推荐类型：repo 或 news")
+    reason: str = Field(description="20 字以内的全栈/AI 落地推荐理由")
+    url: str = Field(description="严格来自输入数据的原始链接")
+
+
+class RadarDigestSchema(BaseModel):
+    """顶部今日雷达研判结构化输出。"""
+
+    headline: str = Field(description="35 字以内的今日核心趋势一句话总览")
+    trends: list[str] = Field(description="2 到 3 条跨源趋势洞察，每条 55 字以内")
+    highlights: list[DigestHighlightSchema] = Field(description="2 到 3 个最值得关注或试用的项目/动态")
+
+
 # ============================================================
 # 本地持久化缓存（7 天有效期）
 # ============================================================
@@ -395,3 +412,158 @@ def enrich_news(
                 results[item_id] = fallback_enrich_news(item)
 
     return results
+
+
+# ============================================================
+# 顶部“今日雷达研判（Radar Digest）”跨源综合分析
+# ============================================================
+
+def fallback_radar_digest(
+    github_output: dict[str, dict[str, list[dict[str, Any]]]],
+    news_formatted: list[dict[str, Any]],
+) -> dict[str, Any]:
+    """当跳过 LLM 或调用异常时，基于当日榜单与资讯生成结构化兜底研判。"""
+    daily_top = (github_output.get("daily") or {}).get("all") or []
+    surging_top = (github_output.get("surging") or {}).get("all") or []
+
+    trends: list[str] = []
+    if surging_top:
+        top_surging = surging_top[0]
+        trends.append(
+            f"飙升榜黑马 {top_surging['full_name']} 增速领先（{top_surging['delta_text']}），值得评估接入。"
+        )
+    if daily_top:
+        top_daily = daily_top[0]
+        trends.append(
+            f"日榜领跑项目 {top_daily['full_name']} 聚焦 {top_daily.get('language', '开源')} 生态，社区关注度持续走高。"
+        )
+    if news_formatted:
+        top_news = news_formatted[0]
+        trends.append(f"行业侧重点关注：{top_news['title_zh']}。")
+
+    highlights: list[dict[str, str]] = []
+    if surging_top:
+        r = surging_top[0]
+        highlights.append(
+            {
+                "title": r["full_name"],
+                "kind": "repo",
+                "reason": r.get("delta_text") or "飙升榜热度第一",
+                "url": r["url"],
+            }
+        )
+    if daily_top and (not surging_top or daily_top[0]["full_name"] != surging_top[0]["full_name"]):
+        r = daily_top[0]
+        highlights.append(
+            {
+                "title": r["full_name"],
+                "kind": "repo",
+                "reason": r.get("delta_text") or "今日趋势榜首",
+                "url": r["url"],
+            }
+        )
+    if news_formatted:
+        n = news_formatted[0]
+        highlights.append(
+            {
+                "title": n["title_zh"],
+                "kind": "news",
+                "reason": f"来自 {n.get('source', 'AI 动态')}",
+                "url": n["url"],
+            }
+        )
+
+    return {
+        "headline": "今日开源生态持续向 Agent 自动化与高性能推理基建聚焦。",
+        "trends": trends[:3] or ["今日榜单与行业动态已更新，可按赛道标签快速筛选查看。"],
+        "highlights": highlights[:3],
+        "generated_by": "fallback",
+    }
+
+
+def generate_radar_digest(
+    github_output: dict[str, dict[str, list[dict[str, Any]]]],
+    news_formatted: list[dict[str, Any]],
+    skip_llm: bool = False,
+) -> dict[str, Any]:
+    """调用一次 Gemini 3.8 Flash，从全栈与 AI 落地视角综合研判当日趋势。"""
+    if skip_llm or not GEMINI_API_KEY:
+        return fallback_radar_digest(github_output, news_formatted)
+
+    daily_sample = [
+        {
+            "full_name": r["full_name"],
+            "language": r.get("language", ""),
+            "delta_text": r.get("delta_text", ""),
+            "ai_tags": r.get("ai_tags", []),
+            "summary_zh": r.get("summary_zh", ""),
+            "url": r["url"],
+        }
+        for r in ((github_output.get("daily") or {}).get("all") or [])[:10]
+    ]
+    surging_sample = [
+        {
+            "full_name": r["full_name"],
+            "language": r.get("language", ""),
+            "delta_text": r.get("delta_text", ""),
+            "ai_tags": r.get("ai_tags", []),
+            "summary_zh": r.get("summary_zh", ""),
+            "url": r["url"],
+        }
+        for r in ((github_output.get("surging") or {}).get("all") or [])[:10]
+    ]
+    news_sample = [
+        {
+            "category": n["category"],
+            "source": n["source"],
+            "title_zh": n["title_zh"],
+            "summary_zh": n["summary_zh"],
+            "url": n["url"],
+        }
+        for n in news_formatted[:15]
+    ]
+
+    valid_urls = {
+        item["url"]
+        for item in daily_sample + surging_sample + news_sample
+        if item.get("url")
+    }
+
+    prompt = (
+        "你是一位拥有 10 年以上经验的高级全栈工程师与 AI 架构师。"
+        "请站在「全栈工程与 AI 应用落地」视角，结合以下今日 GitHub 日榜、飙升榜黑马以及 AI 行业最新动态，"
+        "提炼一份高信息密度的中文跨源情报研判：\n"
+        "要求：\n"
+        "1. headline: 35 字以内的一句话总览，点明今日最值得关注的技术风向或工程落地主线。\n"
+        "2. trends: 2 到 3 条跨源洞察（每条 55 字以内），尽量把开源工具趋势与模型/行业动态串联起来。\n"
+        "3. highlights: 精选 2 到 3 个最值得试用或跟进的仓库/资讯，reason 控制在 20 字以内，url 必须原样复制输入中的对应 url。\n\n"
+        f"数据输入 JSON：\n{json.dumps({'daily': daily_sample, 'surging': surging_sample, 'news': news_sample}, ensure_ascii=False)}"
+    )
+
+    try:
+        client = _create_gemini_client()
+        parsed = _call_gemini_structured(client, prompt, RadarDigestSchema)
+        if isinstance(parsed, RadarDigestSchema):
+            highlights = [
+                {
+                    "title": h.title.strip(),
+                    "kind": h.kind,
+                    "reason": h.reason.strip()[:30],
+                    "url": h.url.strip(),
+                }
+                for h in parsed.highlights
+                if h.url.strip() in valid_urls
+            ][:3]
+            if not highlights:
+                highlights = fallback_radar_digest(github_output, news_formatted)["highlights"]
+
+            return {
+                "headline": parsed.headline.strip()[:60],
+                "trends": [t.strip()[:80] for t in parsed.trends if t.strip()][:3],
+                "highlights": highlights,
+                "generated_by": "gemini",
+            }
+    except Exception as exc:
+        logger.warning("生成今日雷达研判失败，已降级为本地汇总: %s", exc)
+
+    return fallback_radar_digest(github_output, news_formatted)

@@ -8,6 +8,10 @@ interface GitHubPanelProps {
   github: Record<GitHubBoardKey, GitHubBoardData>;
   /** 是否开启“仅看 AI 领域” */
   aiOnly: boolean;
+  /** 当前选中的 AI 细分标签 */
+  selectedAiTag: string;
+  /** 变更 AI 细分标签回调 */
+  onSelectAiTag: (tag: string) => void;
   /** 全局搜索关键词 */
   searchQuery: string;
 }
@@ -28,15 +32,20 @@ const BOARD_TABS: Array<{
 const LANGUAGE_OPTIONS = ['全部语言', 'Python', 'TypeScript', 'Rust', 'Go', 'C++'] as const;
 
 /** AI 细分标签快捷过滤选项 */
-const AI_TAG_OPTIONS = ['全部 AI', 'Agent', 'LLM', 'Infra', 'Multimodal'] as const;
+const AI_TAG_OPTIONS = ['全部 AI', 'Agent', 'LLM', 'Infra', 'Multimodal', 'RAG'] as const;
 
 /**
  * 左侧主栏 — GitHub 开源趋势榜单面板
  */
-export function GitHubPanel({ github, aiOnly, searchQuery }: GitHubPanelProps) {
+export function GitHubPanel({
+  github,
+  aiOnly,
+  selectedAiTag,
+  onSelectAiTag,
+  searchQuery,
+}: GitHubPanelProps) {
   const [activeBoard, setActiveBoard] = useState<GitHubBoardKey>('daily');
   const [selectedLanguage, setSelectedLanguage] = useState<string>('全部语言');
-  const [selectedAiTag, setSelectedAiTag] = useState<string>('全部 AI');
 
   const rawRepos = useMemo(() => {
     const board = github[activeBoard];
@@ -87,7 +96,7 @@ export function GitHubPanel({ github, aiOnly, searchQuery }: GitHubPanelProps) {
 
   const handleResetFilters = () => {
     setSelectedLanguage('全部语言');
-    setSelectedAiTag('全部 AI');
+    onSelectAiTag('全部 AI');
   };
 
   return (
@@ -152,7 +161,7 @@ export function GitHubPanel({ github, aiOnly, searchQuery }: GitHubPanelProps) {
                 <button
                   key={tag}
                   type="button"
-                  onClick={() => setSelectedAiTag(tag)}
+                  onClick={() => onSelectAiTag(tag)}
                   className={`rounded-md px-2.5 py-1 text-xs font-medium transition-colors ${
                     active
                       ? 'bg-gh-ai text-gh-bg'
