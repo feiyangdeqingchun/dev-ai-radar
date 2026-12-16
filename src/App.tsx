@@ -12,15 +12,23 @@ import type { RadarData } from './types/radar';
 export default function App() {
   const [data, setData] = useState<RadarData | null>(null);
   const [loading, setLoading] = useState(true);
+  const [refreshing, setRefreshing] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [searchQuery, setSearchQuery] = useState('');
   const [aiOnly, setAiOnly] = useState(false);
 
-  const loadRadarData = useCallback(async () => {
-    setLoading(true);
+  const loadRadarData = useCallback(async (isManualRefresh = false) => {
+    if (isManualRefresh) {
+      setRefreshing(true);
+    } else {
+      setLoading(true);
+    }
     setError(null);
     try {
-      const response = await fetch(`${import.meta.env.BASE_URL}data/latest.json`);
+      // 附加时间戳并禁用缓存，避免 GitHub Pages 静态 JSON 命中旧缓存
+      const response = await fetch(`${import.meta.env.BASE_URL}data/latest.json?t=${Date.now()}`, {
+        cache: 'no-store',
+      });
       if (!response.ok) {
         throw new Error(`HTTP ${response.status} ${response.statusText}`);
       }
@@ -30,6 +38,7 @@ export default function App() {
       setError(err instanceof Error ? err.message : '加载数据失败');
     } finally {
       setLoading(false);
+      setRefreshing(false);
     }
   }, []);
 
@@ -45,6 +54,8 @@ export default function App() {
         onSearchChange={setSearchQuery}
         aiOnly={aiOnly}
         onToggleAiOnly={() => setAiOnly((prev) => !prev)}
+        onRefresh={() => void loadRadarData(true)}
+        refreshing={refreshing}
       />
 
       <main className="mx-auto max-w-[1440px] px-4 py-5 sm:px-6">

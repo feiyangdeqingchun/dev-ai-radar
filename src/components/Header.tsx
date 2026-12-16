@@ -1,5 +1,5 @@
 import { useEffect, useRef } from 'react';
-import { Radar, Search, Sparkles, X, Clock } from 'lucide-react';
+import { Radar, Search, Sparkles, X, Clock, RefreshCw } from 'lucide-react';
 import { formatRelativeTime } from '../utils/format';
 
 interface HeaderProps {
@@ -13,6 +13,10 @@ interface HeaderProps {
   aiOnly: boolean;
   /** 切换“仅看 AI 领域”回调 */
   onToggleAiOnly: () => void;
+  /** 手动刷新最新数据回调 */
+  onRefresh: () => void;
+  /** 是否正在手动刷新中 */
+  refreshing: boolean;
 }
 
 /**
@@ -25,6 +29,8 @@ export function Header({
   onSearchChange,
   aiOnly,
   onToggleAiOnly,
+  onRefresh,
+  refreshing,
 }: HeaderProps) {
   const searchInputRef = useRef<HTMLInputElement>(null);
 
@@ -103,8 +109,19 @@ export function Header({
           </div>
         </div>
 
-        {/* 右侧：“仅看 AI 领域”全局开关 */}
+        {/* 右侧：刷新按钮 + “仅看 AI 领域”全局开关 */}
         <div className="order-2 flex items-center gap-2 sm:order-3">
+          <button
+            type="button"
+            onClick={onRefresh}
+            disabled={refreshing}
+            title="拉取最新数据"
+            aria-label="拉取最新数据"
+            className="inline-flex h-8 w-8 items-center justify-center rounded-lg border border-gh-border bg-gh-surface text-gh-muted transition-colors hover:border-gh-accent/60 hover:text-gh-accent disabled:cursor-not-allowed disabled:opacity-60"
+          >
+            <RefreshCw className={`h-4 w-4 ${refreshing ? 'animate-spin text-gh-accent' : ''}`} />
+          </button>
+
           <button
             type="button"
             onClick={onToggleAiOnly}

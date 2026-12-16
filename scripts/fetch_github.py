@@ -24,8 +24,14 @@ GITHUB_SEARCH_API = "https://api.github.com/search/repositories"
 GITHUB_REPO_API = "https://api.github.com/repos"
 GITHUB_TRENDING_BASE = "https://github.com/trending"
 
-# 补充抓取的 Trending 语言页，确保开启“仅看 AI 领域”后仍有充足候选
-TRENDING_EXTRA_LANGUAGES: tuple[str, ...] = ("python", "typescript", "jupyter-notebook")
+# 补充抓取的 Trending 语言页，确保全量不足 20 条与 AI 专项均能补齐候选池
+TRENDING_EXTRA_LANGUAGES: tuple[str, ...] = (
+    "python",
+    "typescript",
+    "rust",
+    "go",
+    "jupyter-notebook",
+)
 
 
 def _parse_int(text: str) -> int:
@@ -265,20 +271,21 @@ def _fetch_trending_board(
     for lang in TRENDING_EXTRA_LANGUAGES:
         extra_pool.extend(_fetch_trending_page(client, since=since, language=lang))
 
-    all_candidates = _dedupe_repos(global_repos)[:25]
+    # 全量候选优先保留全局 Trending 主页顺序，不足时从各语言热门页去重补齐
+    all_candidates = _dedupe_repos(global_repos + extra_pool)[:25]
     ai_candidates = _dedupe_repos(
         [r for r in global_repos if r.get("is_ai_hint")]
         + [r for r in extra_pool if r.get("is_ai_hint")]
     )
 
-    # 若 Trending 页面 AI 候选仍不足 25 条，用 Search API 近期高星 AI 项目兜底
-    if len(ai_candidates) < 25:
+    # 若 Trending 页面 AI 候选仍不足 30 条，用 Search API 近期高星 AI 项目兜底
+    if len(ai_candidates) < 30:
         days_back = 7 if since == "daily" else 30
         pushed_after = (datetime.now(timezone.utc) - timedelta(days=days_back)).strftime("%Y-%m-%d")
         fallback_items = _search_github_repos(
             client,
             query=f"(topic:ai OR topic:llm OR topic:agent) pushed:>={pushed_after} stars:>200",
-            per_page=30,
+            per_page=35,
         )
         suffix = "today" if since == "daily" else "this week"
         for item in fallback_items:
@@ -289,29 +296,37 @@ def _fetch_trending_board(
 
     return {
         "all": _enrich_repo_metadata(client, all_candidates[:25], metadata_cache),
-        "ai": _enrich_repo_metadata(client, ai_candidates[:28], metadata_cache),
+        "ai": _enrich_repo_metadata(client, ai_candidates[:35], metadata_cache),
     }
 
 
 def _fetch_all_time_board(client: httpx.Client) -> dict[str, list[dict[str, Any]]]:
     """抓取总榜 Top 候选池（全量 + AI 专项）。"""
     all_raw = _search_github_repos(client, query="stars:>20000", per_page=30)
-    ai_raw = _search_github_repos(
+    ai_topic_raw = _search_github_repos(
         client,
         query="(topic:ai OR topic:llm OR topic:machine-learning OR topic:deep-learning OR topic:agent) stars:>5000",
+        per_page=50,
+    )
+    ai_keyword_raw = _search_github_repos(
+        client,
+        query='(llm OR "large language model" OR "ai agent" OR transformers OR diffusion OR vllm) stars:>8000',
         per_page=30,
     )
 
     all_list = [_normalize_search_repo(item, delta_text="All-time Top") for item in all_raw]
     ai_list = []
-    for item in ai_raw:
+    for item in ai_topic_raw + ai_keyword_raw:
         repo = _normalize_search_repo(item, delta_text="AI Top")
         repo["is_ai_hint"] = True
         ai_list.append(repo)
 
+    ai_unique = _dedupe_repos(ai_list)
+    ai_unique.sort(key=lambda r: r["stars"], reverse=True)
+
     return {
         "all": _dedupe_repos(all_list)[:25],
-        "ai": _dedupe_repos(ai_list)[:28],
+        "ai": ai_unique[:45],
     }
 
 
