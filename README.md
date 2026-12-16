@@ -1,12 +1,12 @@
 # Dev & AI Radar
 
-个人高频自用的开源趋势与 AI 行业情报看板，采用 **静态前端（Vite + React + TypeScript + Tailwind CSS）+ 离线定时数据流水线（Python + Gemini 2.5 Flash）** 架构，零服务器运维。
+个人高频自用的开源趋势与 AI 行业情报看板，采用 **静态前端（Vite + React + TypeScript + Tailwind CSS）+ 离线定时数据流水线（Python + Gemini 3.8 Flash）** 架构，零服务器运维。
 
 ## 架构概览
 
 1. **GitHub 四大榜单**：总榜 Top 20、日榜 Top 20、周榜 Top 20、飙升榜 Top 20（每个榜单均独立维护全领域 `all` 与 AI 专项 `ai` 各 20 条）。
 2. **AI 行业动态**：聚合官方博客 RSS、Hugging Face Daily Papers 与 Hacker News 高分讨论，去重后保留近 72 小时最多 45 条动态。
-3. **Gemini 批处理与缓存**：通过 `google-genai` SDK 调用 `gemini-2.5-flash`（Structured Outputs），并利用 `cache/llm_cache.json`（7 天有效期）大幅减少配额消耗。
+3. **Gemini 批处理与缓存**：通过 `google-genai` SDK 调用 `gemini-3.8-flash`（Structured Outputs，支持通过 `GEMINI_MODEL` 环境变量切换如 `gemini-3.5-flash-lite`），并利用 `cache/llm_cache.json`（7 天有效期）大幅减少配额消耗。
 
 ## 本地开发
 

@@ -18,7 +18,7 @@ load_dotenv(ROOT_DIR / ".env")
 # 环境变量读取
 GEMINI_API_KEY: str = os.getenv("GEMINI_API_KEY", "").strip()
 GITHUB_TOKEN: str = os.getenv("GITHUB_TOKEN", "").strip()
-GEMINI_MODEL: str = os.getenv("GEMINI_MODEL", "gemini-2.5-flash").strip() or "gemini-2.5-flash"
+GEMINI_MODEL: str = os.getenv("GEMINI_MODEL", "gemini-3.8-flash").strip() or "gemini-3.8-flash"
 
 # 榜单与流水线核心参数
 BOARD_LIMIT: int = 20
