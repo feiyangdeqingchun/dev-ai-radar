@@ -2923,5 +2923,96 @@
         "具身智能"
       ]
     }
+  },
+  "news:26040c66e29ca444": {
+    "cached_at": "2026-12-17T21:52:50.371889+00:00",
+    "data": {
+      "category": "breakthrough",
+      "title_zh": "vLLM 为 Molmo 3 支持图像分割与无文本定位功能",
+      "summary_zh": "vLLM 引入对 Molmo 3 的分割与无文本指针支持，大幅提升多模态模型的高效推理与细粒度视觉定位能力。",
+      "tags": [
+        "vLLM",
+        "Molmo 3",
+        "多模态"
+      ]
+    }
+  },
+  "news:ee706ac258555a12": {
+    "cached_at": "2026-12-17T21:52:50.371903+00:00",
+    "data": {
+      "category": "model",
+      "title_zh": "Granite Switch 4.1.2 发布：增强前沿大模型路由协作能力",
+      "summary_zh": "IBM 发布 Granite Switch 4.1.2，通过智能路由机制协同前沿模型，降低计算成本并优化任务表现。",
+      "tags": [
+        "Granite",
+        "模型路由",
+        "LLM"
+      ]
+    }
+  },
+  "news:87588e29dd0215bb": {
+    "cached_at": "2026-12-17T21:52:50.371907+00:00",
+    "data": {
+      "category": "industry",
+      "title_zh": "OpenAI 发布全球选举后总结报告：防范滥用与选举防护进展",
+      "summary_zh": "OpenAI 总结了 ChatGPT 提供可靠选举信息与遏制 AI 滥用的措施，全面回顾其防护选举系统安全的工作。",
+      "tags": [
+        "OpenAI",
+        "AI安全",
+        "合规监管"
+      ]
+    }
+  },
+  "news:995fb32450b59999": {
+    "cached_at": "2026-12-17T21:52:50.371909+00:00",
+    "data": {
+      "category": "industry",
+      "title_zh": "Hugging Face 梳理 AI 评估生态：专业性、访问权限与开放度",
+      "summary_zh": "文章系统梳理了 AI 评估生态系统，围绕专业门槛、数据访问与开源开放性探讨模型评测的标准与未来挑战。",
+      "tags": [
+        "AI评估",
+        "基准测试",
+        "开源生态"
+      ]
+    }
+  },
+  "news:41ca1e71c1d1023b": {
+    "cached_at": "2026-12-17T21:52:50.371911+00:00",
+    "data": {
+      "category": "breakthrough",
+      "title_zh": "SmolSwarm：基于自蒸馏机制的多智能体协同学习框架",
+      "summary_zh": "提出了 SmolSwarm，通过自蒸馏方法训练轻量级智能体群体，实现了高效的多智能体自主协作与推理优化。",
+      "tags": [
+        "多智能体",
+        "自蒸馏",
+        "协作学习"
+      ]
+    }
+  },
+  "news:d5576e4f8c15009c": {
+    "cached_at": "2026-12-17T21:52:50.371913+00:00",
+    "data": {
+      "category": "breakthrough",
+      "title_zh": "基于因果并行解码蒸馏的少步自回归视频生成方法",
+      "summary_zh": "研究提出因果并行解码蒸馏技术，解决了自回归视频扩散模型在少步流式生成中的视觉漂移与长上下文开销问题。",
+      "tags": [
+        "视频生成",
+        "自回归模型",
+        "并行解码"
+      ]
+    }
+  },
+  "news:22763e8c5dc48905": {
+    "cached_at": "2026-12-17T21:52:50.371915+00:00",
+    "data": {
+      "category": "breakthrough",
+      "title_zh": "DeFormer：突破四音轨限制的潜在空间音乐音源分离模型",
+      "summary_zh": "提出 DeFormer 模型，在潜空间内进行音乐音源分离，突破传统四轨道限制，可更细致地分离多种独立乐器音轨。",
+      "tags": [
+        "音频分离",
+        "DeFormer",
+        "音频生成"
+      ]
+    }
   }
 }
