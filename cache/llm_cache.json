@@ -2578,5 +2578,350 @@
         "基准测试"
       ]
     }
+  },
+  "repo:google-gemini/gemini-skills": {
+    "cached_at": "2026-12-17T12:34:13.185818+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "LLM",
+        "Agent"
+      ],
+      "summary_zh": "面向 Gemini API 和 SDK 的 Agent 扩展技能库，增强模型工具交互能力。"
+    }
+  },
+  "repo:MemPalace/mempalace": {
+    "cached_at": "2026-12-17T12:34:13.185834+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "RAG",
+        "Agent"
+      ],
+      "summary_zh": "高性能开源 AI 长期记忆系统，支持 MCP 协议与 ChromaDB 存储。"
+    }
+  },
+  "repo:Wan-Video/Wan2.1": {
+    "cached_at": "2026-12-17T12:34:13.185838+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Multimodal"
+      ],
+      "summary_zh": "万生开源先进的大规模视频生成模型，提供前沿 AIGC 视频合成能力。"
+    }
+  },
+  "repo:clash-verge-rev/clash-verge-rev": {
+    "cached_at": "2026-12-17T12:34:13.185840+00:00",
+    "data": {
+      "is_ai": false,
+      "ai_tags": [],
+      "summary_zh": "基于 Tauri 构建的跨平台 Clash/Mihomo 现代化桌面代理客户端。"
+    }
+  },
+  "repo:mermaid-js/mermaid": {
+    "cached_at": "2026-12-17T12:34:13.185843+00:00",
+    "data": {
+      "is_ai": false,
+      "ai_tags": [],
+      "summary_zh": "以类似 Markdown 的文本语法动态渲染流程图和甘特图的图表库。"
+    }
+  },
+  "repo:yikart/AiToEarn": {
+    "cached_at": "2026-12-17T12:34:13.185845+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent"
+      ],
+      "summary_zh": "基于 Electron 的自媒体自动化发布应用，利用 Agent Skills 变现创作。"
+    }
+  },
+  "repo:Leonxlnx/cinetic": {
+    "cached_at": "2026-12-17T12:34:13.185847+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "Multimodal"
+      ],
+      "summary_zh": "借助 coding agent 驱动 Remotion 代码生成电影级发布视频与动效设计。"
+    }
+  },
+  "repo:Expensify/App": {
+    "cached_at": "2026-12-17T12:34:13.185849+00:00",
+    "data": {
+      "is_ai": false,
+      "ai_tags": [],
+      "summary_zh": "以聊天协作为核心的新一代 Expensify 跨平台财务管理与报销应用。"
+    }
+  },
+  "repo:CodeWithCJ/SparkyFitness": {
+    "cached_at": "2026-12-17T12:34:13.185851+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "LLM"
+      ],
+      "summary_zh": "专为家庭设计的 AI 健身与健康追踪应用，支持饮食和健康状况多维管理。"
+    }
+  },
+  "repo:sun168567/cc-desk-tunnel": {
+    "cached_at": "2026-12-17T12:34:13.185854+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "Infra"
+      ],
+      "summary_zh": "集中部署 Claude Code 的穿透工具，支持多端与无公网机器跨设备协同。"
+    }
+  },
+  "repo:mastra-ai/mastra": {
+    "cached_at": "2026-12-17T12:34:13.185855+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "LLM"
+      ],
+      "summary_zh": "现代化 TypeScript 原生 AI 框架，提供 Agent、MCP、工作流与评测支持。"
+    }
+  },
+  "repo:elder-plinius/T3MP3ST": {
+    "cached_at": "2026-12-17T12:34:13.185858+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent"
+      ],
+      "summary_zh": "自主多智能体红队对抗平台，用于进攻性安全评估与 Harness 测试框架。"
+    }
+  },
+  "repo:cloudflare/cloudflare-os": {
+    "cached_at": "2026-12-17T12:34:13.185860+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "Infra"
+      ],
+      "summary_zh": "基于 Workers 构建的智能体工作区，集成企业上下文运行 Agent 与文档生成。"
+    }
+  },
+  "repo:truefoundry/trueforge": {
+    "cached_at": "2026-12-17T12:34:13.185862+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "LLM"
+      ],
+      "summary_zh": "开源 Agent Harness 运行时，提供将大模型转化为工程化可用智能体的执行层。"
+    }
+  },
+  "repo:skyhook-io/radar": {
+    "cached_at": "2026-12-17T12:34:13.185865+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Infra",
+        "Agent"
+      ],
+      "summary_zh": "内置 MCP Server 的单二进制 K8s UI，专为 AI Agent 和运维可视化设计。"
+    }
+  },
+  "repo:seaweedfs/seaweedfs": {
+    "cached_at": "2026-12-17T12:34:13.185866+00:00",
+    "data": {
+      "is_ai": false,
+      "ai_tags": [],
+      "summary_zh": "高扩展分布式对象与文件存储系统，支持 S3、Iceberg 及 Lance 向量分桶。"
+    }
+  },
+  "repo:dsx-ai-factory/run-ai": {
+    "cached_at": "2026-12-17T12:34:13.185868+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Infra"
+      ],
+      "summary_zh": "面向 Kubernetes 的 AI 工作负载调度平台，提供 GPU 算力优化与调度控制面。"
+    }
+  },
+  "repo:ageron/handson-mlp": {
+    "cached_at": "2026-12-17T12:34:13.185871+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "LLM"
+      ],
+      "summary_zh": "涵盖 Scikit-Learn、PyTorch 和 Hugging Face 的经典机器学习与深度学习实战 Notebo"
+    }
+  },
+  "repo:ed-donner/agents": {
+    "cached_at": "2026-12-17T12:34:16.493359+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "LLM"
+      ],
+      "summary_zh": "Agentic AI 工程实战课程配套仓库，系统讲解智能体系统构建。"
+    }
+  },
+  "repo:NirDiamant/RAG_Techniques": {
+    "cached_at": "2026-12-17T12:34:16.493371+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "RAG",
+        "LLM"
+      ],
+      "summary_zh": "涵盖多种进阶 RAG 技术的 Notebook 实战教程合集。"
+    }
+  },
+  "repo:facebookresearch/dinov2": {
+    "cached_at": "2026-12-17T12:34:16.493373+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Multimodal"
+      ],
+      "summary_zh": "Meta 开源的 DINOv2 自监督视觉特征表示学习模型与代码。"
+    }
+  },
+  "repo:mrdbourke/pytorch-deep-learning": {
+    "cached_at": "2026-12-17T12:34:16.493376+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Infra"
+      ],
+      "summary_zh": "面向零基础到进阶的 PyTorch 深度学习实战课程开源教材。"
+    }
+  },
+  "repo:facebookexperimental/Robyn": {
+    "cached_at": "2026-12-17T12:34:16.493378+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Infra"
+      ],
+      "summary_zh": "Meta 开源的基于 AI/ML 的营销组合建模（MMM）自动化分析包。"
+    }
+  },
+  "repo:Wan-Video/Wan2.2": {
+    "cached_at": "2026-12-17T12:34:16.493380+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Multimodal",
+        "LLM"
+      ],
+      "summary_zh": "万相开源的大规模先进视频生成基础模型 Wan2.2。"
+    }
+  },
+  "repo:monid-ai/monid": {
+    "cached_at": "2026-12-17T12:34:16.493383+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "Infra"
+      ],
+      "summary_zh": "面向智能体工具调用的聚合路由平台，类似 OpenRouter 生态。"
+    }
+  },
+  "news:a9e79e8ade0e8634": {
+    "cached_at": "2026-12-17T12:34:26.852312+00:00",
+    "data": {
+      "category": "industry",
+      "title_zh": "抹茶品牌 PerfectTed 借助 OpenAI API 与 Codex 实现业务规模化",
+      "summary_zh": "OpenAI 分享案例，英国抹茶品牌 PerfectTed 利用 ChatGPT、Codex 和 API 自动化工作流与激发创意，加速团队全球扩张。",
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "商业案例"
+      ]
+    }
+  },
+  "news:4b5687c22306b805": {
+    "cached_at": "2026-12-17T12:34:26.852326+00:00",
+    "data": {
+      "category": "model",
+      "title_zh": "PixVerse-Omni 发布：首个原生支持 2K 分辨率 90 秒全模态视频生成的模型",
+      "summary_zh": "PixVerse-Omni 亮相，采用统一样干网络，无需分流至专门模型即可原生生成 90 秒 2K 视频，并支持多模态输入与编辑。",
+      "tags": [
+        "PixVerse-Omni",
+        "视频生成",
+        "多模态"
+      ]
+    }
+  },
+  "news:56bcc277ef1bb542": {
+    "cached_at": "2026-12-17T12:34:26.852328+00:00",
+    "data": {
+      "category": "breakthrough",
+      "title_zh": "流式视频理解新突破：利用互补在策略自蒸馏平衡历史与当下信息",
+      "summary_zh": "研究提出新框架，通过互补在策略自蒸馏解决流式视频理解中的固定显存预算限制，兼顾近期与历史多帧信息的长效推理。",
+      "tags": [
+        "流式视频理解",
+        "MLLM",
+        "自蒸馏"
+      ]
+    }
+  },
+  "news:a9f27baf4a31b600": {
+    "cached_at": "2026-12-17T12:34:26.852331+00:00",
+    "data": {
+      "category": "breakthrough",
+      "title_zh": "AuraWorld：支持代码自我演化驱动世界模型构建的 Agent 框架",
+      "summary_zh": "AuraWorld 框架让编码 Agent 通过观察、修改可执行程序粗略视频代理，并引导视频扩散模型生成愈发逼真一致的世界环境。",
+      "tags": [
+        "AuraWorld",
+        "世界模型",
+        "AI Agent"
+      ]
+    }
+  },
+  "news:0ae1d141ec96188b": {
+    "cached_at": "2026-12-17T12:34:26.852333+00:00",
+    "data": {
+      "category": "breakthrough",
+      "title_zh": "Lorikeet：面向全景摄影、感知与编辑的统一样态多模态模型",
+      "summary_zh": "Lorikeet 提出全景图像统一处理框架，免去传统预拼接步骤，在单模型内一并解决几何畸变与水平连续性感知及编辑任务。",
+      "tags": [
+        "全景视觉",
+        "多模态",
+        "图像编辑"
+      ]
+    }
+  },
+  "news:1642abf9c17032a9": {
+    "cached_at": "2026-12-17T12:34:26.852335+00:00",
+    "data": {
+      "category": "breakthrough",
+      "title_zh": "推拉向量量化（PPVQ）：无需辅助损失即可学满所有码本表征",
+      "summary_zh": "针对自回归图像生成中 VQ 编码器码本学习难题，研究提出推拉机制（Pull-Push VQ），无需额外辅助损失即可充分利用码本。",
+      "tags": [
+        "向量量化",
+        "自回归模型",
+        "图像生成"
+      ]
+    }
+  },
+  "news:b86edc23fd312246": {
+    "cached_at": "2026-12-17T12:34:26.852337+00:00",
+    "data": {
+      "category": "breakthrough",
+      "title_zh": "Cosmos-Latent-Policy：直接在视频世界模型潜空间学习机器人动作策略",
+      "summary_zh": "该研究利用视频基础模型的潜状态直接提取运动先验并学习控制策略，避免了传统视频生成模型迭代合成的高计算与推理开销。",
+      "tags": [
+        "机器人学习",
+        "世界模型",
+        "具身智能"
+      ]
+    }
   }
 }
