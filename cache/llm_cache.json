@@ -2544,5 +2544,39 @@
         "CertMem"
       ]
     }
+  },
+  "repo:anomalyco/blood": {
+    "cached_at": "2026-12-17T04:57:50.715105+00:00",
+    "data": {
+      "is_ai": false,
+      "ai_tags": [],
+      "summary_zh": "零unsafe的安全系统编程语言，支持类型化副作用与值语义及自举编译器。"
+    }
+  },
+  "news:f49125abbb8dded9": {
+    "cached_at": "2026-12-17T04:57:58.737562+00:00",
+    "data": {
+      "category": "breakthrough",
+      "title_zh": "VideoFoundry：面向可扩展视频采集与标注的自演化智能体数据引擎",
+      "summary_zh": "针对视频大语言模型适配成本高的问题，团队提出自演化智能体数据引擎 VideoFoundry，实现自动化可扩展的视频采集与高质量标注。",
+      "tags": [
+        "VideoLLM",
+        "智能体",
+        "数据标注"
+      ]
+    }
+  },
+  "news:14d811f12200816f": {
+    "cached_at": "2026-12-17T04:57:58.737575+00:00",
+    "data": {
+      "category": "breakthrough",
+      "title_zh": "Toy Challenge：评估视觉智能体基础物理动作能力的基准测试",
+      "summary_zh": "针对视觉智能体在基础物理交互上的缺陷，研究团队推出 Toy Challenge 基准，专门评测智能体执行简单物理操作动作的核心能力。",
+      "tags": [
+        "视觉智能体",
+        "具身智能",
+        "基准测试"
+      ]
+    }
   }
 }
