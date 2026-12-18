@@ -3484,5 +3484,117 @@
         "评测基准"
       ]
     }
+  },
+  "repo:anthropics/rattle": {
+    "cached_at": "2026-12-18T21:41:24.292006+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Infra"
+      ],
+      "summary_zh": "Anthropic 开源的 Rust 语言底层基础设施与开发工具库。"
+    }
+  },
+  "repo:PopostAI/popost": {
+    "cached_at": "2026-12-18T21:41:24.292022+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "Multimodal"
+      ],
+      "summary_zh": "利用 AI Agent 重塑多平台爆款音视频与图文，支持 20+ 种 Agent 本地运行。"
+    }
+  },
+  "news:88f5bfc0a828ea1a": {
+    "cached_at": "2026-12-18T21:41:32.374559+00:00",
+    "data": {
+      "category": "breakthrough",
+      "title_zh": "OpenAI 评估 Agent 辅助 AI 研究中的人类监督机制",
+      "summary_zh": "OpenAI 针对智能体辅助科研提出评估体系，追踪实验设计决策及人类研究员的识别把控能力。",
+      "tags": [
+        "AI安全",
+        "AI Agent",
+        "人类监督"
+      ]
+    }
+  },
+  "news:88243b2551bd3a7b": {
+    "cached_at": "2026-12-18T21:41:32.374573+00:00",
+    "data": {
+      "category": "industry",
+      "title_zh": "OpenAI 解密 ChatGPT 智能 UI 构建架构与技术实现",
+      "summary_zh": "详解通过新型响应格式、服务端编译器、客户端运行时及原生渲染器实现 ChatGPT 智能交互界面。",
+      "tags": [
+        "ChatGPT",
+        "UI架构",
+        "产品工程"
+      ]
+    }
+  },
+  "news:59a3bc9939b05d6b": {
+    "cached_at": "2026-12-18T21:41:32.374576+00:00",
+    "data": {
+      "category": "model",
+      "title_zh": "OpenAI 推出支持全双工视频交互的模型 GPT-Live-1.2",
+      "summary_zh": "OpenAI 发布 GPT-Live-1.2，上线 API 与 ChatGPT，支持边看边听并实现实时双向视频对话。",
+      "tags": [
+        "GPT-Live",
+        "多模态",
+        "实时交互"
+      ]
+    }
+  },
+  "news:d83a856607b58afd": {
+    "cached_at": "2026-12-18T21:41:32.374579+00:00",
+    "data": {
+      "category": "industry",
+      "title_zh": "OpenAI 推出 ChatGPT 营销插件，助力自动化内容创作",
+      "summary_zh": "推出面向营销的全新功能与插件，帮助将客户调研直接转化为广告策划案、邮件与视频内容。",
+      "tags": [
+        "ChatGPT",
+        "营销自动化",
+        "应用场景"
+      ]
+    }
+  },
+  "news:69748ed582278ac1": {
+    "cached_at": "2026-12-18T21:41:32.374582+00:00",
+    "data": {
+      "category": "breakthrough",
+      "title_zh": "适用于 Qwen4 的高效 Agent 代码生成单 LoRA 适配器方案",
+      "summary_zh": "Hugging Face 介绍全新 LoRA 适配器，以单模型在不同推理深度下高效支持智能体编码任务。",
+      "tags": [
+        "Qwen",
+        "LoRA",
+        "代码智能体"
+      ]
+    }
+  },
+  "news:42cee57dd32600b0": {
+    "cached_at": "2026-12-18T21:41:32.374583+00:00",
+    "data": {
+      "category": "breakthrough",
+      "title_zh": "StereoGraft：基于立体分支的免训练文本到立体视频生成",
+      "summary_zh": "提出免训练方法 StereoGraft，将冻结的文生视频模型转化为视角一致的可控 3D 立体视频生成器。",
+      "tags": [
+        "视频生成",
+        "3D立体视频",
+        "免训练"
+      ]
+    }
+  },
+  "news:8466f936cf34892e": {
+    "cached_at": "2026-12-18T21:41:32.374585+00:00",
+    "data": {
+      "category": "breakthrough",
+      "title_zh": "ARC-AGI-3D：模拟 3D 环境中抽象目标任务执行基准",
+      "summary_zh": "发布基于物理引擎的 3D 智能体基准，评测具身智能在不同指令抽象度和控制级别下的执行能力。",
+      "tags": [
+        "基准测试",
+        "具身智能",
+        "ARC-AGI"
+      ]
+    }
   }
 }
