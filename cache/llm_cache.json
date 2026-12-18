@@ -3072,5 +3072,417 @@
         "数据流"
       ]
     }
+  },
+  "repo:php/php-src": {
+    "cached_at": "2026-12-18T12:09:23.413334+00:00",
+    "data": {
+      "is_ai": false,
+      "ai_tags": [],
+      "summary_zh": "PHP 官方核心解释器及运行时源代码实现。"
+    }
+  },
+  "repo:unitycatalog/unitycatalog": {
+    "cached_at": "2026-12-18T12:09:23.413351+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Infra"
+      ],
+      "summary_zh": "面向数据与 AI 的开源通用多模态统一数据目录标准。"
+    }
+  },
+  "repo:fastrepl/anarlog": {
+    "cached_at": "2026-12-18T12:09:23.413356+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent"
+      ],
+      "summary_zh": "基于 Rust 与 GPUI 开发的本地优先、支持 BYOK 的隐私会议 AI 笔记。"
+    }
+  },
+  "repo:NVIDIA/physicsnemo": {
+    "cached_at": "2026-12-18T12:09:23.413373+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Infra"
+      ],
+      "summary_zh": "NVIDIA 推出的物理 AI 模型研究、训练及部署开源框架。"
+    }
+  },
+  "repo:BerriAI/litellm": {
+    "cached_at": "2026-12-18T12:09:23.413377+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "LLM",
+        "Infra"
+      ],
+      "summary_zh": "以 OpenAI 格式统一调用 100+ 大模型 API 的高性能开源 AI 网关。"
+    }
+  },
+  "repo:HKUDS/Vibe-Trading": {
+    "cached_at": "2026-12-18T12:09:23.413379+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "LLM"
+      ],
+      "summary_zh": "结合 MCP 与多智能体架构的开源个人量化金融交易 Agent。"
+    }
+  },
+  "repo:0x4m4/hexstrike-ai": {
+    "cached_at": "2026-12-18T12:09:23.413382+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent"
+      ],
+      "summary_zh": "集成 150+ 渗透测试工具的高级网络安全 MCP Agent 服务端。"
+    }
+  },
+  "repo:timschneeb/awesome-shizuku": {
+    "cached_at": "2026-12-18T12:09:23.413385+00:00",
+    "data": {
+      "is_ai": false,
+      "ai_tags": [],
+      "summary_zh": "精选的使用 Shizuku 实现免 Root 高权限制的 Android 应用列表。"
+    }
+  },
+  "repo:mbillow/localthings": {
+    "cached_at": "2026-12-18T12:09:23.413387+00:00",
+    "data": {
+      "is_ai": false,
+      "ai_tags": [],
+      "summary_zh": "无需云端的 Home Assistant 三星家电局域网 CoAP 控制集成。"
+    }
+  },
+  "repo:digitalsamba/agent-video-toolkit": {
+    "cached_at": "2026-12-18T12:09:23.413390+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "Multimodal"
+      ],
+      "summary_zh": "辅助编码 Agent 低成本自动化生成脚本、配音和渲染视频的工具集。"
+    }
+  },
+  "repo:langgenius/dify": {
+    "cached_at": "2026-12-18T12:09:23.413392+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "RAG"
+      ],
+      "summary_zh": "集可视化编排、Agent 协作与 RAG 管道于一体的 LLM 应用开发平台。"
+    }
+  },
+  "repo:YishenTu/claudian": {
+    "cached_at": "2026-12-18T12:09:23.413396+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent"
+      ],
+      "summary_zh": "将 Claude Code 与 Codex 作为协作 Agent 嵌入笔记的 Obsidian 插件。"
+    }
+  },
+  "repo:davidondrej/cloudroom": {
+    "cached_at": "2026-12-18T12:09:23.413398+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "Infra"
+      ],
+      "summary_zh": "支持在隔离云端沙盒中运行与迁移 Claude Code 等编码 Agent 的平台。"
+    }
+  },
+  "repo:awslabs/aidlc-workflows": {
+    "cached_at": "2026-12-18T12:09:23.413401+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent"
+      ],
+      "summary_zh": "AWS 推出的 AI-DLC 自适应工作流指导规则，专为编码 Agent 设计。"
+    }
+  },
+  "repo:Kilo-Org/kilocode": {
+    "cached_at": "2026-12-18T12:09:23.413404+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent"
+      ],
+      "summary_zh": "一站式开源 Agentic 工程化开发平台，加速 AI 辅助编程落地。"
+    }
+  },
+  "repo:pbakaus/impeccable": {
+    "cached_at": "2026-12-18T12:09:23.413407+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent"
+      ],
+      "summary_zh": "面向编码 Agent 的设计规则库，避免生成粗制滥造的 AI 代码与界面。"
+    }
+  },
+  "repo:akitaonrails/ai-memory": {
+    "cached_at": "2026-12-18T12:09:23.413409+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "RAG"
+      ],
+      "summary_zh": "基于 Rust 构建的编码 Agent 跨供应商 CLI 长期记忆共享方案。"
+    }
+  },
+  "repo:lexmount/moli": {
+    "cached_at": "2026-12-18T12:09:23.413412+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "Infra"
+      ],
+      "summary_zh": "专为 AI Agent 打造的 Rust 极速、轻量高兼容无头浏览器。"
+    }
+  },
+  "repo:lencx/ChatGPT": {
+    "cached_at": "2026-12-18T12:09:31.286676+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "LLM"
+      ],
+      "summary_zh": "基于 Rust 开发的 ChatGPT 跨平台桌面客户端应用。"
+    }
+  },
+  "repo:agentscope-ai/AgentTeams": {
+    "cached_at": "2026-12-18T12:09:31.286688+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent"
+      ],
+      "summary_zh": "基于 Matrix 协议的开源多 Agent 协同协作与人机协作操作系统。"
+    }
+  },
+  "repo:Tencent/LoopForge": {
+    "cached_at": "2026-12-18T12:09:31.286693+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "Infra"
+      ],
+      "summary_zh": "腾讯开源的代码 Agent 编排交付工作流，支持人工审批门禁。"
+    }
+  },
+  "repo:Ray-lea/Argus": {
+    "cached_at": "2026-12-18T12:09:31.286696+00:00",
+    "data": {
+      "is_ai": false,
+      "ai_tags": [],
+      "summary_zh": "基于 Rust 与 GPUI 构建的现代化 Windows 任务管理器。"
+    }
+  },
+  "repo:zed-industries/gpui": {
+    "cached_at": "2026-12-18T12:09:31.286699+00:00",
+    "data": {
+      "is_ai": false,
+      "ai_tags": [],
+      "summary_zh": "Zed 团队开源的高性能 GPU 加速 Rust 跨平台 UI 框架。"
+    }
+  },
+  "repo:PathOfBuildingCommunity/PathOfBuilding-PoE2": {
+    "cached_at": "2026-12-18T12:09:31.286701+00:00",
+    "data": {
+      "is_ai": false,
+      "ai_tags": [],
+      "summary_zh": "专为《流放之路2》设计的开源离线角色构建与配装计算工具。"
+    }
+  },
+  "repo:NousResearch/hermes-agent-self-evolution": {
+    "cached_at": "2026-12-18T12:09:31.286704+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "LLM"
+      ],
+      "summary_zh": "基于 DSPy 与 GEPA 实现 Hermes Agent 技能与提示词的自我进化。"
+    }
+  },
+  "repo:GTAI-1/flow-mcp": {
+    "cached_at": "2026-12-18T12:09:31.286707+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Multimodal",
+        "Agent"
+      ],
+      "summary_zh": "通过 MCP 协议让 Claude 等调用 Google Flow 生成视频。"
+    }
+  },
+  "repo:cube-js/cube": {
+    "cached_at": "2026-12-18T12:09:31.286710+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Infra",
+        "Agent"
+      ],
+      "summary_zh": "专为 AI、BI 和嵌入式分析打造的开源通用语义层平台。"
+    }
+  },
+  "news:bfb1dfb3f52ab1a9": {
+    "cached_at": "2026-12-18T12:09:46.475219+00:00",
+    "data": {
+      "category": "model",
+      "title_zh": "NVIDIA Nemotron 3.5 Transcribe 阿拉伯语音识别应用：提示词语言的作用机制",
+      "summary_zh": "探讨利用 NVIDIA Nemotron 3.5 Transcribe 进行阿拉伯语 ASR 识别时，系统提示词语言对转写准确度的关键影响。",
+      "tags": [
+        "ASR",
+        "NVIDIA",
+        "语音识别"
+      ]
+    }
+  },
+  "news:614f51a2a085a113": {
+    "cached_at": "2026-12-18T12:09:46.475233+00:00",
+    "data": {
+      "category": "breakthrough",
+      "title_zh": "AutoCV-Bench：评测前沿模型自主解决计算机视觉工程任务的基准",
+      "summary_zh": "提出 AutoCV-Bench，评估前沿模型作为自主视觉工程师构建和部署可落地视觉系统的能力，解决直接端到端推理不可靠和高成本问题。",
+      "tags": [
+        "AutoCV-Bench",
+        "计算机视觉",
+        "Agent"
+      ]
+    }
+  },
+  "news:28e9eb3ce9ae2c73": {
+    "cached_at": "2026-12-18T12:09:46.475239+00:00",
+    "data": {
+      "category": "breakthrough",
+      "title_zh": "WorldAtlas：面向世界智能的统一大规模世界生成基准",
+      "summary_zh": "推出 WorldAtlas 基准，统一评估视频合成、3D/4D 生成与可交互世界模型在跨视角、多时间尺度和物理真实动态下的生成能力。",
+      "tags": [
+        "世界模型",
+        "视频生成",
+        "评测基准"
+      ]
+    }
+  },
+  "news:3c669079cef92ed0": {
+    "cached_at": "2026-12-18T12:09:46.475243+00:00",
+    "data": {
+      "category": "breakthrough",
+      "title_zh": "ESPA：在消费级设备上运行万亿参数模型的端侧高效安全助手",
+      "summary_zh": "提出 ESPA 框架，通过分块输入 Token 与模型切片分发，实现消费级设备对万亿参数前沿模型的端侧高效安全推理，保护用户隐私。",
+      "tags": [
+        "端侧推理",
+        "隐私计算",
+        "大模型优化"
+      ]
+    }
+  },
+  "news:8cb38341a6679a81": {
+    "cached_at": "2026-12-18T12:09:46.475246+00:00",
+    "data": {
+      "category": "breakthrough",
+      "title_zh": "Recurva：基于嵌套循环的显式递归自我改进框架",
+      "summary_zh": "针对递归自我改进中任务增益难以区分改进机制效能的问题，提出 Recurva 框架，通过嵌套循环实现显式、可量化的自我迭代与增强。",
+      "tags": [
+        "自我改进",
+        "强化学习",
+        "模型进化"
+      ]
+    }
+  },
+  "news:db47c8f72a6ba7cc": {
+    "cached_at": "2026-12-18T12:09:46.475249+00:00",
+    "data": {
+      "category": "breakthrough",
+      "title_zh": "PEAR-Go：通过精细化奖励反馈提升具身机器人学习效率",
+      "summary_zh": "针对机器人二元成功奖励导致的样本效率低下问题，提出 PEAR-Go，细化失败场景与进度反馈，大幅降低大模型控制机器人的训练成本。",
+      "tags": [
+        "具身智能",
+        "强化学习",
+        "机器人控制"
+      ]
+    }
+  },
+  "news:c26fb4260d31d86a": {
+    "cached_at": "2026-12-18T12:09:46.475252+00:00",
+    "data": {
+      "category": "breakthrough",
+      "title_zh": "DirectAct：无需迭代去噪直接预测动作块的动作专家模型",
+      "summary_zh": "提出 DirectAct 确定性预测方法，替代流匹配动作模型中耗时的多步去噪过程，在保持机器人控制精度的同时大幅降低计算开销。",
+      "tags": [
+        "VLA",
+        "动作预测",
+        "具身智能"
+      ]
+    }
+  },
+  "news:d1b419e8d61b8436": {
+    "cached_at": "2026-12-18T12:09:46.475254+00:00",
+    "data": {
+      "category": "breakthrough",
+      "title_zh": "SubtleLens：面向双人交互中微小非语言行为变化的智能感知框架",
+      "summary_zh": "引入 SubtleLens 智能感知框架，捕捉面对面双人交互中转瞬即逝的非语言基线漂移，突破了传统单片段分类与通用视频问答的局限。",
+      "tags": [
+        "行为感知",
+        "多模态",
+        "Agent"
+      ]
+    }
+  },
+  "news:42a2a7088754c3b0": {
+    "cached_at": "2026-12-18T12:09:46.475257+00:00",
+    "data": {
+      "category": "breakthrough",
+      "title_zh": "RoboForcing：跨本体流式动作条件世界模型",
+      "summary_zh": "提出跨本体动作条件视频世界模型 RoboForcing，支持高保真动作跟随与流式物理交互模拟，服务于具身策略学习与高效规划。",
+      "tags": [
+        "世界模型",
+        "具身智能",
+        "物理仿真"
+      ]
+    }
+  },
+  "news:44f4ae87dc84ac2c": {
+    "cached_at": "2026-12-18T12:09:46.475260+00:00",
+    "data": {
+      "category": "breakthrough",
+      "title_zh": "SceneCompiler：面向视频空间推理的 Token 高效轻量场景重构方法",
+      "summary_zh": "提出 SceneCompiler，通过动态提取关键视点与构建统一空间参考系，避免处理全量视频 Token，实现高效精准的单目视频 3D 空间推理。",
+      "tags": [
+        "空间推理",
+        "视频理解",
+        "高效推理"
+      ]
+    }
+  },
+  "news:0f04de837cf5f498": {
+    "cached_at": "2026-12-18T12:09:46.475263+00:00",
+    "data": {
+      "category": "breakthrough",
+      "title_zh": "Codar-Bio-Bench：基于证据的多模态开放式生物信息学 Agent 评测基准",
+      "summary_zh": "发布 Codar-Bio-Bench 基准，包含 20 项开放式生物信息学研究任务，采用基于事实证据的多模态打分机制客观评估自主 Agent 推理能力。",
+      "tags": [
+        "生物信息学",
+        "AI Agent",
+        "评测基准"
+      ]
+    }
   }
 }
