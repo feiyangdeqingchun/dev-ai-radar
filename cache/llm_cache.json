@@ -3651,5 +3651,269 @@
         "Etched"
       ]
     }
+  },
+  "repo:google/GNM": {
+    "cached_at": "2026-12-19T11:38:21.147671+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Multimodal",
+        "Infra"
+      ],
+      "summary_zh": "Google开源的参数化人体模型与感知技术栈，首发GNM Head头部模型。"
+    }
+  },
+  "repo:sickn33/agentic-awesome-skills": {
+    "cached_at": "2026-12-19T11:38:21.147685+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent"
+      ],
+      "summary_zh": "汇集3800+可复用AI Agent技能库，支持MCP协议、本地发现与计划预览。"
+    }
+  },
+  "repo:HiveForensics-AI/knolo-core": {
+    "cached_at": "2026-12-19T11:38:21.147694+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "RAG"
+      ],
+      "summary_zh": "面向AI Agent的确定性知识共享框架，无需向量库，支持MCP本地挂载。"
+    }
+  },
+  "repo:antirez/ds4": {
+    "cached_at": "2026-12-19T11:38:21.147697+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Inference",
+        "LLM"
+      ],
+      "summary_zh": "Redis作者用C编写的DeepSeek 4本地推理引擎，支持Metal、CUDA与ROCm。"
+    }
+  },
+  "repo:seemoo-lab/openhaystack": {
+    "cached_at": "2026-12-19T11:38:21.147700+00:00",
+    "data": {
+      "is_ai": false,
+      "ai_tags": [],
+      "summary_zh": "基于苹果Find My网络的开源蓝牙设备追踪框架，支持自制AirTag。"
+    }
+  },
+  "repo:immich-app/immich": {
+    "cached_at": "2026-12-19T11:38:21.147702+00:00",
+    "data": {
+      "is_ai": false,
+      "ai_tags": [],
+      "summary_zh": "高性能自托管照片与视频管理系统，Google Photos的优秀私有化替代品。"
+    }
+  },
+  "repo:FlashML-org/FreeToken": {
+    "cached_at": "2026-12-19T11:38:21.147705+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Inference",
+        "LLM"
+      ],
+      "summary_zh": "将数据中心级服务带到桌面端，支持在本地高效运行超大规模MoE模型。"
+    }
+  },
+  "repo:openbq-org/OpenBB": {
+    "cached_at": "2026-12-19T11:38:21.147708+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "Infra"
+      ],
+      "summary_zh": "专为分析师、量化人员与AI Agent打造的开源金融全资产数据平台。"
+    }
+  },
+  "repo:CloakHQ/CloakBrowser": {
+    "cached_at": "2026-12-19T11:38:21.147710+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "Infra"
+      ],
+      "summary_zh": "专为AI Agent防检测优化的隐身Chromium，源码级反指纹且兼容Playwright。"
+    }
+  },
+  "repo:p-e-w/heretic": {
+    "cached_at": "2026-12-19T11:38:21.147713+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "LLM"
+      ],
+      "summary_zh": "无需微调的语言模型修改工具，支持去除安全审查、减少阿谀奉承与废话。"
+    }
+  },
+  "repo:ahujasid/mcp-for-blender": {
+    "cached_at": "2026-12-19T11:38:21.147715+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "LLM"
+      ],
+      "summary_zh": "通过MCP协议允许任意LLM控制Blender进行3D建模与自动化操作。"
+    }
+  },
+  "repo:pascalorg/editor": {
+    "cached_at": "2026-12-19T11:38:21.147718+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent"
+      ],
+      "summary_zh": "面向建筑工程的开源3D设计软件，支持点云转BIM并深度集成MCP与Agent。"
+    }
+  },
+  "repo:CodebuffAI/freebuff": {
+    "cached_at": "2026-12-19T11:38:21.147720+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "LLM"
+      ],
+      "summary_zh": "免费无限量的AI编码Agent，覆盖终端、桌面与浏览器全栈开发部署。"
+    }
+  },
+  "repo:ag-ui-protocol/ag-ui": {
+    "cached_at": "2026-12-19T11:38:21.147722+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "Infra"
+      ],
+      "summary_zh": "Agent与用户交互协议（AG-UI），旨在将AI智能体无缝接入前端UI应用。"
+    }
+  },
+  "repo:AienTech/dossier": {
+    "cached_at": "2026-12-19T11:38:21.147725+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "LLM"
+      ],
+      "summary_zh": "基于本地LLM的自托管求职助手，能根据个人档案定制简历与求职信。"
+    }
+  },
+  "repo:CherryHQ/cherry-studio": {
+    "cached_at": "2026-12-19T11:38:21.147727+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "LLM"
+      ],
+      "summary_zh": "多模型聚合的桌面级AI工作台，集成多智能体协作、知识库与生产力工具。"
+    }
+  },
+  "repo:cynicalight/NeoRead": {
+    "cached_at": "2026-12-19T11:38:21.147730+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "LLM",
+        "Multimodal"
+      ],
+      "summary_zh": "本地优先的文档阅读器，支持排版感知翻译、本地OCR与来源溯源AI伴读。"
+    }
+  },
+  "repo:mudler/LocalAI": {
+    "cached_at": "2026-12-19T11:38:21.147732+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Inference",
+        "LLM"
+      ],
+      "summary_zh": "开源本地AI推理引擎，无需GPU即可在通用硬件上运行LLM及多模态模型。"
+    }
+  },
+  "repo:Armur-Ai/Pentest-Swarm-AI": {
+    "cached_at": "2026-12-19T11:38:26.871019+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "LLM"
+      ],
+      "summary_zh": "基于 Go 的开源渗透测试多 Agent 蜂群，结合非 LLM 预言机验证漏洞。"
+    }
+  },
+  "repo:JuliusBrussee/caveman": {
+    "cached_at": "2026-12-19T11:38:26.871030+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "LLM",
+        "Agent"
+      ],
+      "summary_zh": "针对编码 Agent 的本地代理，大幅压缩 Token 消耗并保留原始数据。"
+    }
+  },
+  "repo:chu0119/Pojun": {
+    "cached_at": "2026-12-19T11:38:26.871034+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "LLM"
+      ],
+      "summary_zh": "自主渗透与红队平台，支持多 Agent 推进、C2 联动与 LLM 三通道轮询。"
+    }
+  },
+  "repo:QuantumNous/new-api": {
+    "cached_at": "2026-12-19T11:38:26.871037+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Infra",
+        "LLM"
+      ],
+      "summary_zh": "自托管开源 AI 网关，兼容主流模型接口，支持智能路由与用量成本核算。"
+    }
+  },
+  "repo:AI4Finance-Foundation/FinRL": {
+    "cached_at": "2026-12-19T11:38:26.871040+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent"
+      ],
+      "summary_zh": "面向量化金融与算法交易的深度强化学习（DRL）多 Agent 框架。"
+    }
+  },
+  "repo:NirDiamant/GenAI_Agents": {
+    "cached_at": "2026-12-19T11:38:26.871042+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "LLM"
+      ],
+      "summary_zh": "包含 50+ 个从对话机器人到复杂多 Agent 系统的生成式 AI 实战教程。"
+    }
+  },
+  "repo:anomalyco/models.dev": {
+    "cached_at": "2026-12-19T11:38:26.871045+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Infra",
+        "LLM"
+      ],
+      "summary_zh": "收录并追踪各类主流 AI 模型参数与性能指标的开源数据库。"
+    }
   }
 }
