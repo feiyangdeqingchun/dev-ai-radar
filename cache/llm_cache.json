@@ -3915,5 +3915,32 @@
       ],
       "summary_zh": "收录并追踪各类主流 AI 模型参数与性能指标的开源数据库。"
     }
+  },
+  "repo:Anil-matcha/open-skydive": {
+    "cached_at": "2026-12-20T03:58:54.689373+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "Multimodal"
+      ],
+      "summary_zh": "开源语音与屏幕多模态 Agent，支持通过语音指令自动控制与操作 Mac 桌面。"
+    }
+  },
+  "repo:the-shop/mitnc": {
+    "cached_at": "2026-12-20T03:58:54.689389+00:00",
+    "data": {
+      "is_ai": false,
+      "ai_tags": [],
+      "summary_zh": "基于 MIT 协议修改的开源许可证，禁止 Anthropic 及其产品使用该代码。"
+    }
+  },
+  "repo:petergpt/cpp-3d-styles": {
+    "cached_at": "2026-12-20T03:58:54.689393+00:00",
+    "data": {
+      "is_ai": false,
+      "ai_tags": [],
+      "summary_zh": "提供 630 种动画风格与范例短片的 C++ 3D 渲染与场景适配样式库。"
+    }
   }
 }
