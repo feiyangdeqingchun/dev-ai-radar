@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-20T11:58:56+08:00",
+  "updated_at": "2026-12-20T19:45:27+08:00",
   "stats": {
     "total_repos_tracked": 160,
     "ai_repos_count": 80,
-    "news_count": 22
+    "news_count": 17
   },
   "github": {
     "all_time": {
@@ -15,7 +15,7 @@
           "description_en": "Master programming by recreating your favorite technologies from scratch.",
           "summary_zh": "从零手写实现数据库、操作系统等核心技术的硬核教程合集",
           "language": "Markdown",
-          "stars": 570066,
+          "stars": 570105,
           "delta_text": "All-time Top",
           "is_ai": false,
           "ai_tags": [],
@@ -28,7 +28,7 @@
             "tutorials"
           ],
           "created_at": "2018-05-09T12:03:18Z",
-          "updated_at": "2026-12-20T03:33:01Z"
+          "updated_at": "2026-12-20T11:44:30Z"
         },
         {
           "rank": 2,
@@ -37,7 +37,7 @@
           "description_en": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones]",
           "summary_zh": "GitHub 最知名的技术与各类有趣主题 Awesome 列表汇总清单",
           "language": "Unknown",
-          "stars": 555361,
+          "stars": 555518,
           "delta_text": "All-time Top",
           "is_ai": false,
           "ai_tags": [],
@@ -49,7 +49,7 @@
             "unicorns"
           ],
           "created_at": "2014-07-11T13:42:37Z",
-          "updated_at": "2026-12-20T03:57:40Z"
+          "updated_at": "2026-12-20T11:44:33Z"
         },
         {
           "rank": 3,
@@ -58,7 +58,7 @@
           "description_en": "A collective list of free APIs",
           "summary_zh": "开发者可免费调用的各类公开 API 接口索引清单与大全",
           "language": "Python",
-          "stars": 505539,
+          "stars": 505582,
           "delta_text": "All-time Top",
           "is_ai": false,
           "ai_tags": [],
@@ -78,7 +78,7 @@
             "software"
           ],
           "created_at": "2016-03-20T23:49:42Z",
-          "updated_at": "2026-12-20T02:49:02Z"
+          "updated_at": "2026-12-20T11:42:20Z"
         },
         {
           "rank": 4,
@@ -87,7 +87,7 @@
           "description_en": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
           "summary_zh": "结合 AI Agent Skills 的跨平台应用行为与原生二进制逆向工程工具",
           "language": "TypeScript",
-          "stars": 504903,
+          "stars": 505182,
           "delta_text": "All-time Top",
           "is_ai": true,
           "ai_tags": [
@@ -116,7 +116,7 @@
             "typescript"
           ],
           "created_at": "2026-04-14T00:51:32Z",
-          "updated_at": "2026-12-20T03:57:41Z"
+          "updated_at": "2026-12-20T11:43:17Z"
         },
         {
           "rank": 5,
@@ -125,7 +125,7 @@
           "description_en": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
           "summary_zh": "知名的开源全栈编程与计算机科学互动学习平台和课程体系",
           "language": "TypeScript",
-          "stars": 460399,
+          "stars": 460412,
           "delta_text": "All-time Top",
           "is_ai": false,
           "ai_tags": [],
@@ -147,7 +147,7 @@
             "teachers"
           ],
           "created_at": "2014-12-24T17:49:19Z",
-          "updated_at": "2026-12-20T02:18:59Z"
+          "updated_at": "2026-12-20T11:44:12Z"
         },
         {
           "rank": 6,
@@ -156,7 +156,7 @@
           "description_en": ":books: Freely available programming books",
           "summary_zh": "收录多语言与计算机各领域的免费开源编程电子书清单",
           "language": "Python",
-          "stars": 404004,
+          "stars": 404014,
           "delta_text": "All-time Top",
           "is_ai": false,
           "ai_tags": [],
@@ -168,7 +168,7 @@
             "resource"
           ],
           "created_at": "2013-10-11T06:50:37Z",
-          "updated_at": "2026-12-20T03:52:27Z"
+          "updated_at": "2026-12-20T11:11:39Z"
         },
         {
           "rank": 7,
@@ -177,7 +177,7 @@
           "description_en": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
           "summary_zh": "跨平台自主可控的个人通用 AI Agent 自动化执行助手",
           "language": "TypeScript",
-          "stars": 396471,
+          "stars": 396498,
           "delta_text": "All-time Top",
           "is_ai": true,
           "ai_tags": [
@@ -193,7 +193,7 @@
             "personal"
           ],
           "created_at": "2025-11-24T10:16:47Z",
-          "updated_at": "2026-12-20T03:42:04Z"
+          "updated_at": "2026-12-20T11:44:03Z"
         },
         {
           "rank": 8,
@@ -202,7 +202,7 @@
           "description_en": "Learn how to design large-scale systems. Prep for the system design interview.  Includes Anki flashcards.",
           "summary_zh": "系统设计面试经典指南，涵盖大规模高可用系统设计原则与模式",
           "language": "Python",
-          "stars": 380830,
+          "stars": 380857,
           "delta_text": "All-time Top",
           "is_ai": false,
           "ai_tags": [],
@@ -222,7 +222,7 @@
             "webapp"
           ],
           "created_at": "2017-02-26T16:15:28Z",
-          "updated_at": "2026-12-20T03:49:44Z"
+          "updated_at": "2026-12-20T11:30:45Z"
         },
         {
           "rank": 9,
@@ -231,7 +231,7 @@
           "description_en": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
           "summary_zh": "涵盖前后端与多维技术领域的交互式开发者进阶学习路径图",
           "language": "TypeScript",
-          "stars": 374151,
+          "stars": 374174,
           "delta_text": "All-time Top",
           "is_ai": false,
           "ai_tags": [],
@@ -256,7 +256,7 @@
             "vue-roadmap"
           ],
           "created_at": "2017-03-15T13:45:52Z",
-          "updated_at": "2026-12-20T03:23:04Z"
+          "updated_at": "2026-12-20T11:31:42Z"
         },
         {
           "rank": 10,
@@ -265,7 +265,7 @@
           "description_en": "A complete computer science study plan to become a software engineer.",
           "summary_zh": "面向软件工程师面试的计算机科学基础系统化自学成长计划",
           "language": "Unknown",
-          "stars": 365885,
+          "stars": 365893,
           "delta_text": "All-time Top",
           "is_ai": false,
           "ai_tags": [],
@@ -284,7 +284,7 @@
             "study-plan"
           ],
           "created_at": "2016-06-06T02:34:12Z",
-          "updated_at": "2026-12-20T02:57:53Z"
+          "updated_at": "2026-12-20T11:28:22Z"
         },
         {
           "rank": 11,
@@ -293,7 +293,7 @@
           "description_en": "Skills for Real Engineers. Straight from my .agents directory.",
           "summary_zh": "面向 AI Agent 的工程师实用技能集与自动化提示词扩展工具库",
           "language": "Shell",
-          "stars": 353162,
+          "stars": 353438,
           "delta_text": "All-time Top",
           "is_ai": true,
           "ai_tags": [
@@ -301,7 +301,7 @@
           ],
           "topics": [],
           "created_at": "2026-02-03T11:15:53Z",
-          "updated_at": "2026-12-20T03:54:43Z"
+          "updated_at": "2026-12-20T11:43:40Z"
         },
         {
           "rank": 12,
@@ -310,7 +310,7 @@
           "description_en": "A list of Free Software network services and web applications which can be hosted on your own servers",
           "summary_zh": "精选可自部署的开源网络服务和 Web 应用程序列表",
           "language": "Unknown",
-          "stars": 347867,
+          "stars": 347990,
           "delta_text": "All-time Top",
           "is_ai": false,
           "ai_tags": [],
@@ -325,7 +325,7 @@
             "selfhosted"
           ],
           "created_at": "2015-06-01T02:33:17Z",
-          "updated_at": "2026-12-20T03:54:06Z"
+          "updated_at": "2026-12-20T11:43:22Z"
         },
         {
           "rank": 13,
@@ -334,7 +334,7 @@
           "description_en": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
           "summary_zh": "最权威的 Python 常用框架、第三方库和开发工具索引指南",
           "language": "Python",
-          "stars": 341131,
+          "stars": 341212,
           "delta_text": "All-time Top",
           "is_ai": false,
           "ai_tags": [],
@@ -347,7 +347,7 @@
             "python-tools"
           ],
           "created_at": "2014-06-27T21:00:06Z",
-          "updated_at": "2026-12-20T03:56:59Z"
+          "updated_at": "2026-12-20T11:44:28Z"
         },
         {
           "rank": 14,
@@ -356,7 +356,7 @@
           "description_en": "An agentic skills framework & software development methodology that works.",
           "summary_zh": "基于 Subagent 驱动开发方法论的 AI 智能体技能框架",
           "language": "Shell",
-          "stars": 340948,
+          "stars": 341088,
           "delta_text": "All-time Top",
           "is_ai": true,
           "ai_tags": [
@@ -373,7 +373,7 @@
             "superpowers"
           ],
           "created_at": "2025-10-09T19:45:18Z",
-          "updated_at": "2026-12-20T03:56:12Z"
+          "updated_at": "2026-12-20T11:43:52Z"
         },
         {
           "rank": 15,
@@ -382,7 +382,7 @@
           "description_en": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
           "summary_zh": "为 Claude Code 等工具提供技能、记忆和安全的 Agent 性能优化系统",
           "language": "JavaScript",
-          "stars": 325208,
+          "stars": 325415,
           "delta_text": "All-time Top",
           "is_ai": true,
           "ai_tags": [
@@ -400,7 +400,7 @@
             "productivity"
           ],
           "created_at": "2026-01-18T00:51:51Z",
-          "updated_at": "2026-12-20T03:53:58Z"
+          "updated_at": "2026-12-20T11:36:34Z"
         },
         {
           "rank": 16,
@@ -409,7 +409,7 @@
           "description_en": "DeepSeek Harness: Everything is a Plugin.",
           "summary_zh": "深度求索推出的高度插件化 AI Agent 测试评估与运行框架",
           "language": "TypeScript",
-          "stars": 297653,
+          "stars": 297789,
           "delta_text": "All-time Top",
           "is_ai": true,
           "ai_tags": [
@@ -423,7 +423,7 @@
             "dsh-plugin"
           ],
           "created_at": "2026-08-13T11:56:32Z",
-          "updated_at": "2026-12-20T03:55:26Z"
+          "updated_at": "2026-12-20T11:41:49Z"
         },
         {
           "rank": 17,
@@ -432,7 +432,7 @@
           "description_en": "Curated list of project-based tutorials",
           "summary_zh": "以实战项目驱动编程学习的多语言教程与示例精选集",
           "language": "Python",
-          "stars": 291885,
+          "stars": 291900,
           "delta_text": "All-time Top",
           "is_ai": false,
           "ai_tags": [],
@@ -447,7 +447,7 @@
             "webdevelopment"
           ],
           "created_at": "2017-04-12T05:07:46Z",
-          "updated_at": "2026-12-20T03:02:36Z"
+          "updated_at": "2026-12-20T11:43:47Z"
         },
         {
           "rank": 18,
@@ -462,7 +462,7 @@
           "ai_tags": [],
           "topics": [],
           "created_at": "2019-03-26T07:31:14Z",
-          "updated_at": "2026-12-20T03:51:41Z"
+          "updated_at": "2026-12-20T11:28:26Z"
         },
         {
           "rank": 19,
@@ -471,7 +471,7 @@
           "description_en": "The agent that grows with you",
           "summary_zh": "Nous推出的伴随式自适应AI Agent，增强编码与交互能力。",
           "language": "Python",
-          "stars": 274632,
+          "stars": 274704,
           "delta_text": "All-time Top",
           "is_ai": true,
           "ai_tags": [
@@ -494,7 +494,7 @@
             "openai"
           ],
           "created_at": "2025-07-22T22:22:28Z",
-          "updated_at": "2026-12-20T03:55:11Z"
+          "updated_at": "2026-12-20T11:39:52Z"
         },
         {
           "rank": 20,
@@ -503,7 +503,7 @@
           "description_en": "A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and more.",
           "summary_zh": "包含网络安全、DevOps及CLI工具的实用备忘录与资源清单。",
           "language": "Unknown",
-          "stars": 267315,
+          "stars": 267403,
           "delta_text": "All-time Top",
           "is_ai": false,
           "ai_tags": [],
@@ -529,7 +529,7 @@
             "sysops"
           ],
           "created_at": "2018-06-23T10:43:14Z",
-          "updated_at": "2026-12-20T03:56:57Z"
+          "updated_at": "2026-12-20T11:36:15Z"
         }
       ],
       "ai": [
@@ -540,7 +540,7 @@
           "description_en": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
           "summary_zh": "基于Karpathy经验总结优化的Claude Code规范指南。",
           "language": "Unknown",
-          "stars": 242085,
+          "stars": 242133,
           "delta_text": "AI Top",
           "is_ai": true,
           "ai_tags": [
@@ -549,7 +549,7 @@
           ],
           "topics": [],
           "created_at": "2026-01-27T03:53:13Z",
-          "updated_at": "2026-12-20T03:47:59Z"
+          "updated_at": "2026-12-20T11:38:37Z"
         },
         {
           "rank": 2,
@@ -558,7 +558,7 @@
           "description_en": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
           "summary_zh": "用于 Claude Code 等工具的高效极简代码生成与重构 Agent 技能",
           "language": "JavaScript",
-          "stars": 216725,
+          "stars": 216916,
           "delta_text": "AI Top",
           "is_ai": true,
           "ai_tags": [
@@ -578,7 +578,7 @@
             "yagni"
           ],
           "created_at": "2026-06-12T00:52:37Z",
-          "updated_at": "2026-12-20T03:57:21Z"
+          "updated_at": "2026-12-20T11:37:51Z"
         },
         {
           "rank": 3,
@@ -587,7 +587,7 @@
           "description_en": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training.",
           "summary_zh": "最主流的前沿深度学习模型库，涵盖文本、视觉与音频等训练与推理。",
           "language": "Python",
-          "stars": 170035,
+          "stars": 170043,
           "delta_text": "AI Top",
           "is_ai": true,
           "ai_tags": [
@@ -616,7 +616,7 @@
             "vlm"
           ],
           "created_at": "2018-10-29T13:56:00Z",
-          "updated_at": "2026-12-20T03:20:02Z"
+          "updated_at": "2026-12-20T10:13:53Z"
         },
         {
           "rank": 4,
@@ -625,7 +625,7 @@
           "description_en": "Stable Diffusion web UI",
           "summary_zh": "经典的开源 Stable Diffusion 网页端图像生成与推理控制界面。",
           "language": "Python",
-          "stars": 165430,
+          "stars": 165431,
           "delta_text": "AI Top",
           "is_ai": true,
           "ai_tags": [
@@ -651,7 +651,7 @@
             "web"
           ],
           "created_at": "2022-08-22T14:05:26Z",
-          "updated_at": "2026-12-20T03:00:36Z"
+          "updated_at": "2026-12-20T10:36:05Z"
         },
         {
           "rank": 5,
@@ -660,7 +660,7 @@
           "description_en": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
           "summary_zh": "模块化、基于节点流的 Diffusion 模型推理 GUI 与后端工作流引擎。",
           "language": "Python",
-          "stars": 152092,
+          "stars": 152148,
           "delta_text": "AI Top",
           "is_ai": true,
           "ai_tags": [
@@ -676,7 +676,7 @@
             "stable-diffusion"
           ],
           "created_at": "2023-01-17T03:15:56Z",
-          "updated_at": "2026-12-20T03:54:13Z"
+          "updated_at": "2026-12-20T11:32:03Z"
         },
         {
           "rank": 6,
@@ -685,7 +685,7 @@
           "description_en": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
           "summary_zh": "包含 100 多个开源 AI Agent、技能及 RAG 应用的开发合集",
           "language": "Python",
-          "stars": 148596,
+          "stars": 148631,
           "delta_text": "AI Top",
           "is_ai": true,
           "ai_tags": [
@@ -699,7 +699,7 @@
             "rag"
           ],
           "created_at": "2024-04-29T05:30:25Z",
-          "updated_at": "2026-12-20T03:31:39Z"
+          "updated_at": "2026-12-20T11:25:50Z"
         },
         {
           "rank": 7,
@@ -708,7 +708,7 @@
           "description_en": "LLM inference in C/C++",
           "summary_zh": "纯 C/C++ 实现的高效 LLM 推理框架，支持全平台多量化方案。",
           "language": "C++",
-          "stars": 139908,
+          "stars": 139935,
           "delta_text": "AI Top",
           "is_ai": true,
           "ai_tags": [
@@ -719,7 +719,7 @@
             "ggml"
           ],
           "created_at": "2023-03-10T18:58:00Z",
-          "updated_at": "2026-12-20T03:54:44Z"
+          "updated_at": "2026-12-20T11:20:10Z"
         },
         {
           "rank": 8,
@@ -728,7 +728,7 @@
           "description_en": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
           "summary_zh": "提供统一 LLM API、Agent 循环、TUI 与编程命令行的工具包。",
           "language": "TypeScript",
-          "stars": 127802,
+          "stars": 127835,
           "delta_text": "AI Top",
           "is_ai": true,
           "ai_tags": [
@@ -737,7 +737,7 @@
           ],
           "topics": [],
           "created_at": "2025-08-09T14:03:50Z",
-          "updated_at": "2026-12-20T03:14:30Z"
+          "updated_at": "2026-12-20T11:37:26Z"
         },
         {
           "rank": 9,
@@ -746,7 +746,7 @@
           "description_en": "21 Lessons, Get Started Building with Generative AI",
           "summary_zh": "微软官方出品的 21 课生成式 AI 与 LLM 应用开发入门教程。",
           "language": "Jupyter Notebook",
-          "stars": 125681,
+          "stars": 125695,
           "delta_text": "AI Top",
           "is_ai": true,
           "ai_tags": [
@@ -769,7 +769,7 @@
             "transformers"
           ],
           "created_at": "2023-06-19T16:28:59Z",
-          "updated_at": "2026-12-20T03:21:38Z"
+          "updated_at": "2026-12-20T11:21:55Z"
         },
         {
           "rank": 10,
@@ -778,7 +778,7 @@
           "description_en": "Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7.",
           "summary_zh": "面向 AI Agent 的反反爬隐身浏览器基础设施与自动化控制框架。",
           "language": "Python",
-          "stars": 123938,
+          "stars": 123944,
           "delta_text": "AI Top",
           "is_ai": true,
           "ai_tags": [
@@ -806,7 +806,7 @@
             "web-scraping"
           ],
           "created_at": "2024-10-31T16:00:56Z",
-          "updated_at": "2026-12-20T03:09:14Z"
+          "updated_at": "2026-12-20T10:53:48Z"
         },
         {
           "rank": 11,
@@ -815,7 +815,7 @@
           "description_en": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
           "summary_zh": "免 API 费用一键检索 Twitter、Reddit、B站等跨平台社交内容。",
           "language": "Python",
-          "stars": 122266,
+          "stars": 122352,
           "delta_text": "AI Top",
           "is_ai": true,
           "ai_tags": [
@@ -842,7 +842,7 @@
             "youtube-transcript"
           ],
           "created_at": "2026-02-24T02:10:24Z",
-          "updated_at": "2026-12-20T03:57:29Z"
+          "updated_at": "2026-12-20T11:42:05Z"
         },
         {
           "rank": 12,
@@ -851,7 +851,7 @@
           "description_en": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.",
           "summary_zh": "本地优先的开源协同 AI 设计 Agent 工作空间，支持多模态生成迭代。",
           "language": "TypeScript",
-          "stars": 112832,
+          "stars": 112866,
           "delta_text": "AI Top",
           "is_ai": true,
           "ai_tags": [
@@ -881,7 +881,7 @@
             "vibe-coding"
           ],
           "created_at": "2026-04-28T04:25:20Z",
-          "updated_at": "2026-12-20T03:47:16Z"
+          "updated_at": "2026-12-20T11:37:49Z"
         },
         {
           "rank": 13,
@@ -890,7 +890,7 @@
           "description_en": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
           "summary_zh": "使用 PyTorch 从零逐步实现类 ChatGPT 大语言模型的经典教程。",
           "language": "Jupyter Notebook",
-          "stars": 110217,
+          "stars": 110239,
           "delta_text": "AI Top",
           "is_ai": true,
           "ai_tags": [
@@ -918,7 +918,7 @@
             "transformers"
           ],
           "created_at": "2023-07-23T18:15:57Z",
-          "updated_at": "2026-12-20T03:57:26Z"
+          "updated_at": "2026-12-20T11:15:32Z"
         },
         {
           "rank": 14,
@@ -927,7 +927,7 @@
           "description_en": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
           "summary_zh": "将 Gemini 接入终端的开源 AI Agent，支持 MCP 协议。",
           "language": "TypeScript",
-          "stars": 110108,
+          "stars": 110123,
           "delta_text": "AI Top",
           "is_ai": true,
           "ai_tags": [
@@ -944,7 +944,7 @@
             "mcp-server"
           ],
           "created_at": "2025-04-17T17:04:31Z",
-          "updated_at": "2026-12-20T03:36:58Z"
+          "updated_at": "2026-12-20T11:26:41Z"
         },
         {
           "rank": 15,
@@ -953,7 +953,7 @@
           "description_en": "AI agents running research on single-GPU nanochat training automatically",
           "summary_zh": "Karpathy 开源的在单卡自动运行 nanochat 训练实验的研究型 Agent",
           "language": "Python",
-          "stars": 102619,
+          "stars": 102631,
           "delta_text": "AI Top",
           "is_ai": true,
           "ai_tags": [
@@ -962,7 +962,7 @@
           ],
           "topics": [],
           "created_at": "2026-03-06T22:00:43Z",
-          "updated_at": "2026-12-20T03:29:31Z"
+          "updated_at": "2026-12-20T11:17:47Z"
         },
         {
           "rank": 16,
@@ -971,7 +971,7 @@
           "description_en": "A high-throughput and memory-efficient inference and serving engine for LLMs",
           "summary_zh": "基于 PagedAttention 的高吞吐、显存高效 LLM 推理和服务引擎。",
           "language": "Python",
-          "stars": 99164,
+          "stars": 99180,
           "delta_text": "AI Top",
           "is_ai": true,
           "ai_tags": [
@@ -1001,7 +1001,7 @@
             "transformer"
           ],
           "created_at": "2023-02-09T11:23:20Z",
-          "updated_at": "2026-12-20T03:09:07Z"
+          "updated_at": "2026-12-20T11:43:54Z"
         },
         {
           "rank": 17,
@@ -1010,7 +1010,7 @@
           "description_en": "Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDFs and LLMs. Supports 100+ languages.",
           "summary_zh": "多语言轻量级 OCR 工具库，为 LLM 和 RAG 提供结构化文档解析。",
           "language": "Python",
-          "stars": 94702,
+          "stars": 94717,
           "delta_text": "AI Top",
           "is_ai": true,
           "ai_tags": [
@@ -1033,7 +1033,7 @@
             "rag"
           ],
           "created_at": "2020-05-08T10:38:16Z",
-          "updated_at": "2026-12-20T02:47:15Z"
+          "updated_at": "2026-12-20T11:34:28Z"
         },
         {
           "rank": 18,
@@ -1042,7 +1042,7 @@
           "description_en": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
           "summary_zh": "Rust 编写的 CLI 代理，可减少 Agent 常见命令 60-90% 的 Token 消耗。",
           "language": "Rust",
-          "stars": 90422,
+          "stars": 90448,
           "delta_text": "AI Top",
           "is_ai": true,
           "ai_tags": [
@@ -1065,7 +1065,7 @@
             "token-optimization"
           ],
           "created_at": "2026-01-22T16:54:16Z",
-          "updated_at": "2026-12-20T03:55:22Z"
+          "updated_at": "2026-12-20T11:43:54Z"
         },
         {
           "rank": 19,
@@ -1074,7 +1074,7 @@
           "description_en": "Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns plain-language prompts into complete videos, from scripting and animation to voiceovers, editing and final rendering.",
           "summary_zh": "开源 AI 视频制作系统，通过自然语言驱动脚本、配音与剪辑渲染全流程。",
           "language": "Python",
-          "stars": 89780,
+          "stars": 89872,
           "delta_text": "AI Top",
           "is_ai": true,
           "ai_tags": [
@@ -1103,7 +1103,7 @@
             "video-production"
           ],
           "created_at": "2026-03-29T15:23:22Z",
-          "updated_at": "2026-12-20T03:53:45Z"
+          "updated_at": "2026-12-20T11:40:05Z"
         },
         {
           "rank": 20,
@@ -1112,7 +1112,7 @@
           "description_en": "Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a month, no card. Fully open source: this repo is the Apache-2.0 crawler that powers it, and you can self-host it.",
           "summary_zh": "面向 LLM 与 Agent 的开源网页爬取与 Markdown 结构化提取引擎。",
           "language": "Python",
-          "stars": 89198,
+          "stars": 89208,
           "delta_text": "AI Top",
           "is_ai": true,
           "ai_tags": [
@@ -1138,7 +1138,7 @@
             "web-scraping"
           ],
           "created_at": "2024-05-09T09:48:50Z",
-          "updated_at": "2026-12-20T03:21:01Z"
+          "updated_at": "2026-12-20T11:37:44Z"
         }
       ]
     },
@@ -1151,8 +1151,8 @@
           "description_en": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
           "summary_zh": "Google开源的参数化人体模型与感知技术栈，首发GNM Head头部模型。",
           "language": "Python",
-          "stars": 3084,
-          "delta_text": "+351 today",
+          "stars": 3530,
+          "delta_text": "+1,241 today",
           "is_ai": true,
           "ai_tags": [
             "Multimodal",
@@ -1165,7 +1165,7 @@
             "parametric-model"
           ],
           "created_at": "2026-03-23T14:54:38Z",
-          "updated_at": "2026-12-20T03:57:17Z"
+          "updated_at": "2026-12-20T11:42:57Z"
         },
         {
           "rank": 2,
@@ -1174,8 +1174,8 @@
           "description_en": "Cinematic launch films and motion design from code, directed by your coding agent.",
           "summary_zh": "借助 coding agent 驱动 Remotion 代码生成电影级发布视频与动效设计。",
           "language": "TypeScript",
-          "stars": 5492,
-          "delta_text": "+1,319 today",
+          "stars": 5971,
+          "delta_text": "+1,368 today",
           "is_ai": true,
           "ai_tags": [
             "Agent",
@@ -1190,7 +1190,7 @@
             "remotion"
           ],
           "created_at": "2026-09-28T22:57:22Z",
-          "updated_at": "2026-12-20T03:51:34Z"
+          "updated_at": "2026-12-20T11:44:21Z"
         },
         {
           "rank": 3,
@@ -1199,8 +1199,8 @@
           "description_en": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
           "summary_zh": "汇集3800+可复用AI Agent技能库，支持MCP协议、本地发现与计划预览。",
           "language": "Python",
-          "stars": 52226,
-          "delta_text": "+91 today",
+          "stars": 52414,
+          "delta_text": "+613 today",
           "is_ai": true,
           "ai_tags": [
             "Agent"
@@ -1228,7 +1228,7 @@
             "skill-library"
           ],
           "created_at": "2026-01-14T17:48:09Z",
-          "updated_at": "2026-12-20T03:56:07Z"
+          "updated_at": "2026-12-20T11:42:40Z"
         },
         {
           "rank": 4,
@@ -1237,8 +1237,8 @@
           "description_en": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
           "summary_zh": "面向AI Agent的确定性知识共享框架，无需向量库，支持MCP本地挂载。",
           "language": "JavaScript",
-          "stars": 500,
-          "delta_text": "+21 today",
+          "stars": 596,
+          "delta_text": "+326 today",
           "is_ai": true,
           "ai_tags": [
             "Agent",
@@ -1264,7 +1264,7 @@
             "verifiable-ai"
           ],
           "created_at": "2025-08-24T20:27:08Z",
-          "updated_at": "2026-12-20T03:57:03Z"
+          "updated_at": "2026-12-20T11:41:47Z"
         },
         {
           "rank": 5,
@@ -1273,15 +1273,15 @@
           "description_en": "Skills for Real Engineers. Straight from my .agents directory.",
           "summary_zh": "面向 AI Agent 的工程师实用技能集与自动化提示词扩展工具库",
           "language": "Shell",
-          "stars": 353163,
-          "delta_text": "+1,170 today",
+          "stars": 353438,
+          "delta_text": "+937 today",
           "is_ai": true,
           "ai_tags": [
             "Agent"
           ],
           "topics": [],
           "created_at": "2026-02-03T11:15:53Z",
-          "updated_at": "2026-12-20T03:58:06Z"
+          "updated_at": "2026-12-20T11:43:40Z"
         },
         {
           "rank": 6,
@@ -1290,8 +1290,8 @@
           "description_en": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
           "summary_zh": "开源机器人操作系统与高级辅助驾驶系统 (ADAS)，支持 300+ 车型自动巡航。",
           "language": "Python",
-          "stars": 66242,
-          "delta_text": "+382 today",
+          "stars": 66330,
+          "delta_text": "+340 today",
           "is_ai": true,
           "ai_tags": [
             "Multimodal",
@@ -1303,7 +1303,7 @@
             "robotics"
           ],
           "created_at": "2016-11-24T01:33:30Z",
-          "updated_at": "2026-12-20T03:54:21Z"
+          "updated_at": "2026-12-20T11:41:54Z"
         },
         {
           "rank": 7,
@@ -1312,8 +1312,8 @@
           "description_en": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
           "summary_zh": "基于 Rust 与 GPUI 开发的本地优先、支持 BYOK 的隐私会议 AI 笔记。",
           "language": "Rust",
-          "stars": 11158,
-          "delta_text": "+595 today",
+          "stars": 11336,
+          "delta_text": "+532 today",
           "is_ai": true,
           "ai_tags": [
             "Agent"
@@ -1334,7 +1334,7 @@
             "whisper"
           ],
           "created_at": "2024-12-09T02:51:21Z",
-          "updated_at": "2026-12-20T03:56:57Z"
+          "updated_at": "2026-12-20T11:42:30Z"
         },
         {
           "rank": 8,
@@ -1343,8 +1343,8 @@
           "description_en": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
           "summary_zh": "NVIDIA 推出的物理 AI 模型研究、训练及部署开源框架。",
           "language": "Python",
-          "stars": 4159,
-          "delta_text": "+304 today",
+          "stars": 4260,
+          "delta_text": "+326 today",
           "is_ai": true,
           "ai_tags": [
             "Infra"
@@ -1365,7 +1365,7 @@
             "weather"
           ],
           "created_at": "2023-01-26T20:34:45Z",
-          "updated_at": "2026-12-20T03:57:39Z"
+          "updated_at": "2026-12-20T11:35:48Z"
         },
         {
           "rank": 9,
@@ -1374,8 +1374,8 @@
           "description_en": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
           "summary_zh": "Redis作者用C编写的DeepSeek 4本地推理引擎，支持Metal、CUDA与ROCm。",
           "language": "C",
-          "stars": 24888,
-          "delta_text": "+77 today",
+          "stars": 24946,
+          "delta_text": "+202 today",
           "is_ai": true,
           "ai_tags": [
             "Inference",
@@ -1383,7 +1383,7 @@
           ],
           "topics": [],
           "created_at": "2026-05-06T17:17:05Z",
-          "updated_at": "2026-12-20T03:52:53Z"
+          "updated_at": "2026-12-20T11:41:50Z"
         },
         {
           "rank": 10,
@@ -1392,8 +1392,8 @@
           "description_en": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
           "summary_zh": "集成 150+ 渗透测试工具的高级网络安全 MCP Agent 服务端。",
           "language": "Python",
-          "stars": 15818,
-          "delta_text": "+299 today",
+          "stars": 16015,
+          "delta_text": "+632 today",
           "is_ai": true,
           "ai_tags": [
             "Agent"
@@ -1421,7 +1421,7 @@
             "pentesting-tools"
           ],
           "created_at": "2025-07-10T17:53:18Z",
-          "updated_at": "2026-12-20T03:55:20Z"
+          "updated_at": "2026-12-20T11:39:00Z"
         },
         {
           "rank": 11,
@@ -1430,8 +1430,8 @@
           "description_en": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
           "summary_zh": "基于苹果Find My网络的开源蓝牙设备追踪框架，支持自制AirTag。",
           "language": "Swift",
-          "stars": 15001,
-          "delta_text": "+128 today",
+          "stars": 15166,
+          "delta_text": "+445 today",
           "is_ai": false,
           "ai_tags": [],
           "topics": [
@@ -1446,7 +1446,7 @@
             "reverse-engineering"
           ],
           "created_at": "2021-02-22T13:23:06Z",
-          "updated_at": "2026-12-20T03:57:22Z"
+          "updated_at": "2026-12-20T11:41:48Z"
         },
         {
           "rank": 12,
@@ -1455,8 +1455,8 @@
           "description_en": "High performance self-hosted photo and video management solution.",
           "summary_zh": "高性能自托管照片与视频管理系统，Google Photos的优秀私有化替代品。",
           "language": "TypeScript",
-          "stars": 122389,
-          "delta_text": "+165 today",
+          "stars": 122604,
+          "delta_text": "+684 today",
           "is_ai": false,
           "ai_tags": [],
           "topics": [
@@ -1478,7 +1478,7 @@
             "videos"
           ],
           "created_at": "2022-02-03T15:56:27Z",
-          "updated_at": "2026-12-20T03:58:08Z"
+          "updated_at": "2026-12-20T11:44:44Z"
         },
         {
           "rank": 13,
@@ -1487,8 +1487,8 @@
           "description_en": "Skills for the Gemini API, SDK and model/agent interactions",
           "summary_zh": "面向 Gemini API 和 SDK 的 Agent 扩展技能库，增强模型工具交互能力。",
           "language": "Python",
-          "stars": 7164,
-          "delta_text": "+464 today",
+          "stars": 7334,
+          "delta_text": "+564 today",
           "is_ai": true,
           "ai_tags": [
             "LLM",
@@ -1500,7 +1500,7 @@
             "skills"
           ],
           "created_at": "2026-02-06T04:17:28Z",
-          "updated_at": "2026-12-20T03:57:05Z"
+          "updated_at": "2026-12-20T11:43:27Z"
         },
         {
           "rank": 14,
@@ -1509,8 +1509,8 @@
           "description_en": "\"Vibe-Trading: Your Personal Trading Agent\"",
           "summary_zh": "结合 MCP 与多智能体架构的开源个人量化金融交易 Agent。",
           "language": "Python",
-          "stars": 40785,
-          "delta_text": "+78 today",
+          "stars": 40955,
+          "delta_text": "+660 today",
           "is_ai": true,
           "ai_tags": [
             "Agent",
@@ -1529,7 +1529,7 @@
             "trading"
           ],
           "created_at": "2026-04-01T09:52:20Z",
-          "updated_at": "2026-12-20T03:54:36Z"
+          "updated_at": "2026-12-20T11:43:01Z"
         },
         {
           "rank": 15,
@@ -1538,7 +1538,7 @@
           "description_en": "FreeToken brings datacenter-scale model serving to your desktop. Run massive models locally, fast and efficiently.",
           "summary_zh": "将数据中心级服务带到桌面端，支持在本地高效运行超大规模MoE模型。",
           "language": "Python",
-          "stars": 18096,
+          "stars": 18105,
           "delta_text": "+55 today",
           "is_ai": true,
           "ai_tags": [
@@ -1556,7 +1556,7 @@
             "transformer"
           ],
           "created_at": "2026-07-20T20:44:11Z",
-          "updated_at": "2026-12-20T00:46:49Z"
+          "updated_at": "2026-12-20T11:33:08Z"
         },
         {
           "rank": 16,
@@ -1565,7 +1565,7 @@
           "description_en": "Open Data Platform for analysts, quants and AI agents.",
           "summary_zh": "专为分析师、量化人员与AI Agent打造的开源金融全资产数据平台。",
           "language": "Python",
-          "stars": 76609,
+          "stars": 76629,
           "delta_text": "+78 today",
           "is_ai": true,
           "ai_tags": [
@@ -1588,7 +1588,7 @@
             "stocks"
           ],
           "created_at": "2020-12-20T10:46:38Z",
-          "updated_at": "2026-12-20T03:25:50Z"
+          "updated_at": "2026-12-20T11:13:03Z"
         },
         {
           "rank": 17,
@@ -1597,7 +1597,7 @@
           "description_en": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
           "summary_zh": "包含 100 多个开源 AI Agent、技能及 RAG 应用的开发合集",
           "language": "Python",
-          "stars": 148596,
+          "stars": 148631,
           "delta_text": "+111 today",
           "is_ai": true,
           "ai_tags": [
@@ -1611,7 +1611,7 @@
             "rag"
           ],
           "created_at": "2024-04-29T05:30:25Z",
-          "updated_at": "2026-12-20T03:31:39Z"
+          "updated_at": "2026-12-20T11:25:50Z"
         },
         {
           "rank": 18,
@@ -1620,7 +1620,7 @@
           "description_en": "Open-source voice-and-screen agent. Say it, your Mac does it.",
           "summary_zh": "开源语音与屏幕多模态 Agent，支持通过语音指令自动控制与操作 Mac 桌面。",
           "language": "Python",
-          "stars": 4290,
+          "stars": 4347,
           "delta_text": "+128 today",
           "is_ai": true,
           "ai_tags": [
@@ -1650,7 +1650,7 @@
             "voice-control"
           ],
           "created_at": "2023-11-10T07:55:31Z",
-          "updated_at": "2026-12-20T03:52:38Z"
+          "updated_at": "2026-12-20T11:40:08Z"
         },
         {
           "rank": 19,
@@ -1659,7 +1659,7 @@
           "description_en": "Stealth Chromium that passes every bot detection test. Drop-in Playwright replacement with source-level fingerprint patches. 50+ tests passed.",
           "summary_zh": "专为AI Agent防检测优化的隐身Chromium，源码级反指纹且兼容Playwright。",
           "language": "Python",
-          "stars": 36209,
+          "stars": 36222,
           "delta_text": "+136 today",
           "is_ai": true,
           "ai_tags": [
@@ -1689,7 +1689,7 @@
             "webscraping"
           ],
           "created_at": "2026-02-22T08:09:57Z",
-          "updated_at": "2026-12-20T03:57:41Z"
+          "updated_at": "2026-12-20T11:20:35Z"
         },
         {
           "rank": 20,
@@ -1698,7 +1698,7 @@
           "description_en": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
           "summary_zh": "无需微调的语言模型修改工具，支持去除安全审查、减少阿谀奉承与废话。",
           "language": "Python",
-          "stars": 48002,
+          "stars": 48295,
           "delta_text": "+212 today",
           "is_ai": true,
           "ai_tags": [
@@ -1714,7 +1714,7 @@
             "transformer"
           ],
           "created_at": "2025-09-21T05:46:16Z",
-          "updated_at": "2026-12-20T03:51:18Z"
+          "updated_at": "2026-12-20T11:43:02Z"
         }
       ],
       "ai": [
@@ -1725,8 +1725,8 @@
           "description_en": "Cinematic launch films and motion design from code, directed by your coding agent.",
           "summary_zh": "借助 coding agent 驱动 Remotion 代码生成电影级发布视频与动效设计。",
           "language": "TypeScript",
-          "stars": 5492,
-          "delta_text": "+1,319 today",
+          "stars": 5971,
+          "delta_text": "+1,368 today",
           "is_ai": true,
           "ai_tags": [
             "Agent",
@@ -1741,7 +1741,7 @@
             "remotion"
           ],
           "created_at": "2026-09-28T22:57:22Z",
-          "updated_at": "2026-12-20T03:51:34Z"
+          "updated_at": "2026-12-20T11:44:21Z"
         },
         {
           "rank": 2,
@@ -1750,8 +1750,8 @@
           "description_en": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
           "summary_zh": "汇集3800+可复用AI Agent技能库，支持MCP协议、本地发现与计划预览。",
           "language": "Python",
-          "stars": 52226,
-          "delta_text": "+91 today",
+          "stars": 52414,
+          "delta_text": "+613 today",
           "is_ai": true,
           "ai_tags": [
             "Agent"
@@ -1779,7 +1779,7 @@
             "skill-library"
           ],
           "created_at": "2026-01-14T17:48:09Z",
-          "updated_at": "2026-12-20T03:56:07Z"
+          "updated_at": "2026-12-20T11:42:40Z"
         },
         {
           "rank": 3,
@@ -1788,8 +1788,8 @@
           "description_en": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
           "summary_zh": "面向AI Agent的确定性知识共享框架，无需向量库，支持MCP本地挂载。",
           "language": "JavaScript",
-          "stars": 500,
-          "delta_text": "+21 today",
+          "stars": 596,
+          "delta_text": "+326 today",
           "is_ai": true,
           "ai_tags": [
             "Agent",
@@ -1815,7 +1815,7 @@
             "verifiable-ai"
           ],
           "created_at": "2025-08-24T20:27:08Z",
-          "updated_at": "2026-12-20T03:57:03Z"
+          "updated_at": "2026-12-20T11:41:47Z"
         },
         {
           "rank": 4,
@@ -1824,15 +1824,15 @@
           "description_en": "Skills for Real Engineers. Straight from my .agents directory.",
           "summary_zh": "面向 AI Agent 的工程师实用技能集与自动化提示词扩展工具库",
           "language": "Shell",
-          "stars": 353163,
-          "delta_text": "+1,170 today",
+          "stars": 353438,
+          "delta_text": "+937 today",
           "is_ai": true,
           "ai_tags": [
             "Agent"
           ],
           "topics": [],
           "created_at": "2026-02-03T11:15:53Z",
-          "updated_at": "2026-12-20T03:58:06Z"
+          "updated_at": "2026-12-20T11:43:40Z"
         },
         {
           "rank": 5,
@@ -1841,8 +1841,8 @@
           "description_en": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
           "summary_zh": "基于 Rust 与 GPUI 开发的本地优先、支持 BYOK 的隐私会议 AI 笔记。",
           "language": "Rust",
-          "stars": 11158,
-          "delta_text": "+595 today",
+          "stars": 11336,
+          "delta_text": "+532 today",
           "is_ai": true,
           "ai_tags": [
             "Agent"
@@ -1863,7 +1863,7 @@
             "whisper"
           ],
           "created_at": "2024-12-09T02:51:21Z",
-          "updated_at": "2026-12-20T03:56:57Z"
+          "updated_at": "2026-12-20T11:42:30Z"
         },
         {
           "rank": 6,
@@ -1872,8 +1872,8 @@
           "description_en": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
           "summary_zh": "NVIDIA 推出的物理 AI 模型研究、训练及部署开源框架。",
           "language": "Python",
-          "stars": 4159,
-          "delta_text": "+304 today",
+          "stars": 4260,
+          "delta_text": "+326 today",
           "is_ai": true,
           "ai_tags": [
             "Infra"
@@ -1894,7 +1894,7 @@
             "weather"
           ],
           "created_at": "2023-01-26T20:34:45Z",
-          "updated_at": "2026-12-20T03:57:39Z"
+          "updated_at": "2026-12-20T11:35:48Z"
         },
         {
           "rank": 7,
@@ -1903,8 +1903,8 @@
           "description_en": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
           "summary_zh": "Redis作者用C编写的DeepSeek 4本地推理引擎，支持Metal、CUDA与ROCm。",
           "language": "C",
-          "stars": 24888,
-          "delta_text": "+77 today",
+          "stars": 24946,
+          "delta_text": "+202 today",
           "is_ai": true,
           "ai_tags": [
             "Inference",
@@ -1912,7 +1912,7 @@
           ],
           "topics": [],
           "created_at": "2026-05-06T17:17:05Z",
-          "updated_at": "2026-12-20T03:52:53Z"
+          "updated_at": "2026-12-20T11:41:50Z"
         },
         {
           "rank": 8,
@@ -1921,8 +1921,8 @@
           "description_en": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
           "summary_zh": "集成 150+ 渗透测试工具的高级网络安全 MCP Agent 服务端。",
           "language": "Python",
-          "stars": 15818,
-          "delta_text": "+299 today",
+          "stars": 16015,
+          "delta_text": "+632 today",
           "is_ai": true,
           "ai_tags": [
             "Agent"
@@ -1950,7 +1950,7 @@
             "pentesting-tools"
           ],
           "created_at": "2025-07-10T17:53:18Z",
-          "updated_at": "2026-12-20T03:55:20Z"
+          "updated_at": "2026-12-20T11:39:00Z"
         },
         {
           "rank": 9,
@@ -1959,8 +1959,8 @@
           "description_en": "Skills for the Gemini API, SDK and model/agent interactions",
           "summary_zh": "面向 Gemini API 和 SDK 的 Agent 扩展技能库，增强模型工具交互能力。",
           "language": "Python",
-          "stars": 7164,
-          "delta_text": "+464 today",
+          "stars": 7334,
+          "delta_text": "+564 today",
           "is_ai": true,
           "ai_tags": [
             "LLM",
@@ -1972,7 +1972,7 @@
             "skills"
           ],
           "created_at": "2026-02-06T04:17:28Z",
-          "updated_at": "2026-12-20T03:57:05Z"
+          "updated_at": "2026-12-20T11:43:27Z"
         },
         {
           "rank": 10,
@@ -1981,8 +1981,8 @@
           "description_en": "\"Vibe-Trading: Your Personal Trading Agent\"",
           "summary_zh": "结合 MCP 与多智能体架构的开源个人量化金融交易 Agent。",
           "language": "Python",
-          "stars": 40785,
-          "delta_text": "+78 today",
+          "stars": 40955,
+          "delta_text": "+660 today",
           "is_ai": true,
           "ai_tags": [
             "Agent",
@@ -2001,7 +2001,7 @@
             "trading"
           ],
           "created_at": "2026-04-01T09:52:20Z",
-          "updated_at": "2026-12-20T03:54:36Z"
+          "updated_at": "2026-12-20T11:43:01Z"
         },
         {
           "rank": 11,
@@ -2010,7 +2010,7 @@
           "description_en": "Open Data Platform for analysts, quants and AI agents.",
           "summary_zh": "专为分析师、量化人员与AI Agent打造的开源金融全资产数据平台。",
           "language": "Python",
-          "stars": 76609,
+          "stars": 76629,
           "delta_text": "+78 today",
           "is_ai": true,
           "ai_tags": [
@@ -2033,7 +2033,7 @@
             "stocks"
           ],
           "created_at": "2020-12-20T10:46:38Z",
-          "updated_at": "2026-12-20T03:25:50Z"
+          "updated_at": "2026-12-20T11:13:03Z"
         },
         {
           "rank": 12,
@@ -2042,7 +2042,7 @@
           "description_en": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
           "summary_zh": "包含 100 多个开源 AI Agent、技能及 RAG 应用的开发合集",
           "language": "Python",
-          "stars": 148596,
+          "stars": 148631,
           "delta_text": "+111 today",
           "is_ai": true,
           "ai_tags": [
@@ -2056,7 +2056,7 @@
             "rag"
           ],
           "created_at": "2024-04-29T05:30:25Z",
-          "updated_at": "2026-12-20T03:31:39Z"
+          "updated_at": "2026-12-20T11:25:50Z"
         },
         {
           "rank": 13,
@@ -2065,7 +2065,7 @@
           "description_en": "Open-source voice-and-screen agent. Say it, your Mac does it.",
           "summary_zh": "开源语音与屏幕多模态 Agent，支持通过语音指令自动控制与操作 Mac 桌面。",
           "language": "Python",
-          "stars": 4290,
+          "stars": 4347,
           "delta_text": "+128 today",
           "is_ai": true,
           "ai_tags": [
@@ -2095,7 +2095,7 @@
             "voice-control"
           ],
           "created_at": "2023-11-10T07:55:31Z",
-          "updated_at": "2026-12-20T03:52:38Z"
+          "updated_at": "2026-12-20T11:40:08Z"
         },
         {
           "rank": 14,
@@ -2104,7 +2104,7 @@
           "description_en": "Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.",
           "summary_zh": "通过MCP协议允许任意LLM控制Blender进行3D建模与自动化操作。",
           "language": "Python",
-          "stars": 40134,
+          "stars": 40212,
           "delta_text": "+205 today",
           "is_ai": true,
           "ai_tags": [
@@ -2125,7 +2125,7 @@
             "python"
           ],
           "created_at": "2025-03-07T09:58:58Z",
-          "updated_at": "2026-12-20T03:56:14Z"
+          "updated_at": "2026-12-20T11:34:17Z"
         },
         {
           "rank": 15,
@@ -2134,7 +2134,7 @@
           "description_en": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
           "summary_zh": "从零开始学习 AI 工程化的实践教程，涵盖 Agent 与深度学习全栈构建。",
           "language": "Python",
-          "stars": 83685,
+          "stars": 83713,
           "delta_text": "+86 today",
           "is_ai": true,
           "ai_tags": [
@@ -2164,7 +2164,7 @@
             "typescript"
           ],
           "created_at": "2026-03-18T18:38:02Z",
-          "updated_at": "2026-12-20T03:45:18Z"
+          "updated_at": "2026-12-20T11:43:32Z"
         },
         {
           "rank": 16,
@@ -2173,7 +2173,7 @@
           "description_en": "Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI.",
           "summary_zh": "面向建筑工程的开源3D设计软件，支持点云转BIM并深度集成MCP与Agent。",
           "language": "TypeScript",
-          "stars": 26402,
+          "stars": 26410,
           "delta_text": "+51 today",
           "is_ai": true,
           "ai_tags": [
@@ -2202,7 +2202,7 @@
             "webgpu"
           ],
           "created_at": "2025-10-16T19:35:06Z",
-          "updated_at": "2026-12-20T03:17:10Z"
+          "updated_at": "2026-12-20T08:14:07Z"
         },
         {
           "rank": 17,
@@ -2211,7 +2211,7 @@
           "description_en": "Free unlimited AI coding agent for desktop, terminal (CLI), browser, and full-stack app deployment — plus Buffy personal AI assistant. Used by 1M+ developers.",
           "summary_zh": "免费无限量的AI编码Agent，覆盖终端、桌面与浏览器全栈开发部署。",
           "language": "TypeScript",
-          "stars": 14928,
+          "stars": 14941,
           "delta_text": "+59 today",
           "is_ai": true,
           "ai_tags": [
@@ -2241,7 +2241,7 @@
             "web-development"
           ],
           "created_at": "2024-07-09T21:21:56Z",
-          "updated_at": "2026-12-20T03:43:58Z"
+          "updated_at": "2026-12-20T11:31:55Z"
         },
         {
           "rank": 18,
@@ -2250,7 +2250,7 @@
           "description_en": "Let's use AI to Earn!",
           "summary_zh": "基于 Electron 的自媒体自动化发布应用，利用 Agent Skills 变现创作。",
           "language": "TypeScript",
-          "stars": 30545,
+          "stars": 30589,
           "delta_text": "+233 today",
           "is_ai": true,
           "ai_tags": [
@@ -2275,7 +2275,7 @@
             "xiaohongshu"
           ],
           "created_at": "2025-02-24T08:03:24Z",
-          "updated_at": "2026-12-20T03:54:46Z"
+          "updated_at": "2026-12-20T11:39:37Z"
         },
         {
           "rank": 19,
@@ -2284,7 +2284,7 @@
           "description_en": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
           "summary_zh": "Agent与用户交互协议（AG-UI），旨在将AI智能体无缝接入前端UI应用。",
           "language": "TypeScript",
-          "stars": 23136,
+          "stars": 23151,
           "delta_text": "+94 today",
           "is_ai": true,
           "ai_tags": [
@@ -2299,7 +2299,7 @@
             "ai-agents"
           ],
           "created_at": "2025-05-07T12:49:37Z",
-          "updated_at": "2026-12-20T02:16:00Z"
+          "updated_at": "2026-12-20T11:34:33Z"
         },
         {
           "rank": 20,
@@ -2308,7 +2308,7 @@
           "description_en": "A self-hosted job search and resume builder app that writes tailored resumes and cover letters from your profile.",
           "summary_zh": "基于本地LLM的自托管求职助手，能根据个人档案定制简历与求职信。",
           "language": "TypeScript",
-          "stars": 6180,
+          "stars": 6188,
           "delta_text": "+114 today",
           "is_ai": true,
           "ai_tags": [
@@ -2330,7 +2330,7 @@
             "typescript"
           ],
           "created_at": "2026-10-03T21:26:15Z",
-          "updated_at": "2026-12-20T03:11:00Z"
+          "updated_at": "2026-12-20T11:26:03Z"
         }
       ]
     },
@@ -2343,7 +2343,7 @@
           "description_en": "Autonomous Hacking Agent for Red Team",
           "summary_zh": "面向红队的自主化渗透测试与安全漏洞利用AI Agent。",
           "language": "Python",
-          "stars": 20642,
+          "stars": 20790,
           "delta_text": "+9,188 this week",
           "is_ai": true,
           "ai_tags": [
@@ -2364,7 +2364,7 @@
             "pentesting"
           ],
           "created_at": "2025-06-06T12:55:02Z",
-          "updated_at": "2026-12-20T03:57:14Z"
+          "updated_at": "2026-12-20T11:44:50Z"
         },
         {
           "rank": 2,
@@ -2373,13 +2373,13 @@
           "description_en": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
           "summary_zh": "跨平台多媒体资源聚合客户端，支持搜索、播放与离线下载。",
           "language": "TypeScript",
-          "stars": 20496,
+          "stars": 20641,
           "delta_text": "+11,441 this week",
           "is_ai": false,
           "ai_tags": [],
           "topics": [],
           "created_at": "2026-10-11T04:00:54Z",
-          "updated_at": "2026-12-20T03:58:21Z"
+          "updated_at": "2026-12-20T11:40:05Z"
         },
         {
           "rank": 3,
@@ -2388,7 +2388,7 @@
           "description_en": "OpenAI Plugins",
           "summary_zh": "OpenAI官方早期插件规范与工具生态集成仓库。",
           "language": "JavaScript",
-          "stars": 12300,
+          "stars": 12345,
           "delta_text": "+3,634 this week",
           "is_ai": true,
           "ai_tags": [
@@ -2397,7 +2397,7 @@
           ],
           "topics": [],
           "created_at": "2026-03-04T21:52:32Z",
-          "updated_at": "2026-12-20T03:57:12Z"
+          "updated_at": "2026-12-20T11:19:00Z"
         },
         {
           "rank": 4,
@@ -2406,7 +2406,7 @@
           "description_en": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
           "summary_zh": "利用SQLite FTS5过滤Agent输出，减少99%上下文占用。",
           "language": "JavaScript",
-          "stars": 42947,
+          "stars": 43032,
           "delta_text": "+5,515 this week",
           "is_ai": true,
           "ai_tags": [
@@ -2436,7 +2436,7 @@
             "zed-extension"
           ],
           "created_at": "2026-02-23T05:56:28Z",
-          "updated_at": "2026-12-20T03:57:36Z"
+          "updated_at": "2026-12-20T11:44:19Z"
         },
         {
           "rank": 5,
@@ -2445,7 +2445,7 @@
           "description_en": "from vibe coding to agentic engineering - practice makes claude perfect",
           "summary_zh": "指导从 Vibe Coding 进阶到 Agentic 工程的 Claude Code 最佳实践指南。",
           "language": "HTML",
-          "stars": 74124,
+          "stars": 74223,
           "delta_text": "+4,166 this week",
           "is_ai": true,
           "ai_tags": [
@@ -2475,7 +2475,7 @@
             "vibe-coding"
           ],
           "created_at": "2025-10-31T14:15:28Z",
-          "updated_at": "2026-12-20T03:48:32Z"
+          "updated_at": "2026-12-20T11:45:03Z"
         },
         {
           "rank": 6,
@@ -2484,7 +2484,7 @@
           "description_en": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
           "summary_zh": "基于 Rust 与 GPUI 构建的现代化 Windows 任务管理器。",
           "language": "Rust",
-          "stars": 27811,
+          "stars": 28367,
           "delta_text": "+11,610 this week",
           "is_ai": false,
           "ai_tags": [],
@@ -2498,7 +2498,7 @@
             "windows-11"
           ],
           "created_at": "2026-10-12T12:11:07Z",
-          "updated_at": "2026-12-20T03:57:50Z"
+          "updated_at": "2026-12-20T11:44:43Z"
         },
         {
           "rank": 7,
@@ -2507,7 +2507,7 @@
           "description_en": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
           "summary_zh": "多平台 IM 机器人接入框架，连接各类大模型与 Agent 工作流",
           "language": "Python",
-          "stars": 26113,
+          "stars": 26186,
           "delta_text": "+2,531 this week",
           "is_ai": true,
           "ai_tags": [
@@ -2537,7 +2537,7 @@
             "wechat"
           ],
           "created_at": "2022-12-07T08:48:02Z",
-          "updated_at": "2026-12-20T03:55:20Z"
+          "updated_at": "2026-12-20T11:37:18Z"
         },
         {
           "rank": 8,
@@ -2546,7 +2546,7 @@
           "description_en": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
           "summary_zh": "用 Rust 编写的高效推理引擎，可将模型负载分散至 GPU、RAM 与 SSD。",
           "language": "Rust",
-          "stars": 23008,
+          "stars": 23127,
           "delta_text": "+4,755 this week",
           "is_ai": true,
           "ai_tags": [
@@ -2555,7 +2555,7 @@
           ],
           "topics": [],
           "created_at": "2026-06-12T09:06:26Z",
-          "updated_at": "2026-12-20T03:57:20Z"
+          "updated_at": "2026-12-20T11:38:20Z"
         },
         {
           "rank": 9,
@@ -2564,7 +2564,7 @@
           "description_en": "The agent that grows with you",
           "summary_zh": "Nous推出的伴随式自适应AI Agent，增强编码与交互能力。",
           "language": "Python",
-          "stars": 274632,
+          "stars": 274705,
           "delta_text": "+3,944 this week",
           "is_ai": true,
           "ai_tags": [
@@ -2587,7 +2587,7 @@
             "openai"
           ],
           "created_at": "2025-07-22T22:22:28Z",
-          "updated_at": "2026-12-20T03:55:11Z"
+          "updated_at": "2026-12-20T11:45:08Z"
         },
         {
           "rank": 10,
@@ -2596,7 +2596,7 @@
           "description_en": "Kronos: A Foundation Model for the Language of Financial Markets",
           "summary_zh": "专门针对金融市场时序数据与语言分析的基础大模型。",
           "language": "Python",
-          "stars": 50316,
+          "stars": 50342,
           "delta_text": "+1,443 this week",
           "is_ai": true,
           "ai_tags": [
@@ -2604,7 +2604,7 @@
           ],
           "topics": [],
           "created_at": "2025-07-01T02:54:32Z",
-          "updated_at": "2026-12-20T03:56:55Z"
+          "updated_at": "2026-12-20T11:44:38Z"
         },
         {
           "rank": 11,
@@ -2613,7 +2613,7 @@
           "description_en": "Skills for the Gemini API, SDK and model/agent interactions",
           "summary_zh": "面向 Gemini API 和 SDK 的 Agent 扩展技能库，增强模型工具交互能力。",
           "language": "Python",
-          "stars": 7164,
+          "stars": 7334,
           "delta_text": "+1,508 this week",
           "is_ai": true,
           "ai_tags": [
@@ -2626,7 +2626,7 @@
             "skills"
           ],
           "created_at": "2026-02-06T04:17:28Z",
-          "updated_at": "2026-12-20T03:57:05Z"
+          "updated_at": "2026-12-20T11:43:27Z"
         },
         {
           "rank": 12,
@@ -2635,7 +2635,7 @@
           "description_en": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
           "summary_zh": "Zed 团队开源的高性能 GPU 加速 Rust 跨平台 UI 框架。",
           "language": "Rust",
-          "stars": 8020,
+          "stars": 8092,
           "delta_text": "+2,226 this week",
           "is_ai": false,
           "ai_tags": [],
@@ -2652,7 +2652,7 @@
             "web"
           ],
           "created_at": "2022-06-20T19:43:39Z",
-          "updated_at": "2026-12-20T03:52:19Z"
+          "updated_at": "2026-12-20T11:38:07Z"
         },
         {
           "rank": 13,
@@ -2661,7 +2661,7 @@
           "description_en": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
           "summary_zh": "支持跨平台运行 Claude Code 等订阅制多 Agent 机队的协同平台",
           "language": "TypeScript",
-          "stars": 197013,
+          "stars": 197811,
           "delta_text": "+19,157 this week",
           "is_ai": true,
           "ai_tags": [
@@ -2690,7 +2690,7 @@
             "yc-backed"
           ],
           "created_at": "2026-03-17T03:28:57Z",
-          "updated_at": "2026-12-20T03:58:15Z"
+          "updated_at": "2026-12-20T11:42:31Z"
         },
         {
           "rank": 14,
@@ -2699,7 +2699,7 @@
           "description_en": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
           "summary_zh": "用于 Claude Code 等工具的高效极简代码生成与重构 Agent 技能",
           "language": "JavaScript",
-          "stars": 216725,
+          "stars": 216916,
           "delta_text": "+6,668 this week",
           "is_ai": true,
           "ai_tags": [
@@ -2719,7 +2719,7 @@
             "yagni"
           ],
           "created_at": "2026-06-12T00:52:37Z",
-          "updated_at": "2026-12-20T03:57:21Z"
+          "updated_at": "2026-12-20T11:37:51Z"
         },
         {
           "rank": 15,
@@ -2728,7 +2728,7 @@
           "description_en": "Local inference engine optimized for NVIDIA Blackwell",
           "summary_zh": "专为 NVIDIA Blackwell 架构深度优化的本地高效推理引擎",
           "language": "C++",
-          "stars": 8669,
+          "stars": 8752,
           "delta_text": "+2,194 this week",
           "is_ai": true,
           "ai_tags": [
@@ -2743,7 +2743,7 @@
             "nvidia"
           ],
           "created_at": "2026-10-06T22:17:02Z",
-          "updated_at": "2026-12-20T03:56:29Z"
+          "updated_at": "2026-12-20T11:41:51Z"
         },
         {
           "rank": 16,
@@ -2752,7 +2752,7 @@
           "description_en": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
           "summary_zh": "实时全球地缘与情报监控看板，提供 REST API 及 MCP 服务",
           "language": "TypeScript",
-          "stars": 95767,
+          "stars": 95818,
           "delta_text": "+2,563 this week",
           "is_ai": true,
           "ai_tags": [
@@ -2775,7 +2775,7 @@
             "situation"
           ],
           "created_at": "2026-01-08T17:26:06Z",
-          "updated_at": "2026-12-20T03:56:33Z"
+          "updated_at": "2026-12-20T11:32:51Z"
         },
         {
           "rank": 17,
@@ -2784,7 +2784,7 @@
           "description_en": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
           "summary_zh": "开源机器人操作系统与高级辅助驾驶系统 (ADAS)，支持 300+ 车型自动巡航。",
           "language": "Python",
-          "stars": 66242,
+          "stars": 66330,
           "delta_text": "+1,684 this week",
           "is_ai": true,
           "ai_tags": [
@@ -2797,7 +2797,7 @@
             "robotics"
           ],
           "created_at": "2016-11-24T01:33:30Z",
-          "updated_at": "2026-12-20T03:54:21Z"
+          "updated_at": "2026-12-20T11:41:54Z"
         },
         {
           "rank": 18,
@@ -2806,7 +2806,7 @@
           "description_en": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
           "summary_zh": "Salesforce 官方精选 Agent 技能集合，适配多种主流 AI 工具",
           "language": "Python",
-          "stars": 1781,
+          "stars": 1782,
           "delta_text": "+202 this week",
           "is_ai": true,
           "ai_tags": [
@@ -2814,7 +2814,7 @@
           ],
           "topics": [],
           "created_at": "2025-11-07T17:10:54Z",
-          "updated_at": "2026-12-20T00:13:05Z"
+          "updated_at": "2026-12-20T11:09:50Z"
         },
         {
           "rank": 19,
@@ -2823,7 +2823,7 @@
           "description_en": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
           "summary_zh": "开源端到端 LLM 与 Agent 评测、可观测性及安全防护平台",
           "language": "Python",
-          "stars": 3420,
+          "stars": 3592,
           "delta_text": "+777 this week",
           "is_ai": true,
           "ai_tags": [
@@ -2853,7 +2853,7 @@
             "tracing"
           ],
           "created_at": "2026-04-23T14:11:31Z",
-          "updated_at": "2026-12-20T03:54:09Z"
+          "updated_at": "2026-12-20T11:24:27Z"
         },
         {
           "rank": 20,
@@ -2862,7 +2862,7 @@
           "description_en": "Skills Catalog for Codex",
           "summary_zh": "OpenAI 官方为 Codex 编程智能体提供的技能目录与集成扩展。",
           "language": "Python",
-          "stars": 30512,
+          "stars": 30525,
           "delta_text": "+1,073 this week",
           "is_ai": true,
           "ai_tags": [
@@ -2871,7 +2871,7 @@
           ],
           "topics": [],
           "created_at": "2025-11-25T06:25:42Z",
-          "updated_at": "2026-12-20T03:53:56Z"
+          "updated_at": "2026-12-20T11:04:11Z"
         }
       ],
       "ai": [
@@ -2882,7 +2882,7 @@
           "description_en": "Autonomous Hacking Agent for Red Team",
           "summary_zh": "面向红队的自主化渗透测试与安全漏洞利用AI Agent。",
           "language": "Python",
-          "stars": 20642,
+          "stars": 20790,
           "delta_text": "+9,188 this week",
           "is_ai": true,
           "ai_tags": [
@@ -2903,7 +2903,7 @@
             "pentesting"
           ],
           "created_at": "2025-06-06T12:55:02Z",
-          "updated_at": "2026-12-20T03:57:14Z"
+          "updated_at": "2026-12-20T11:44:50Z"
         },
         {
           "rank": 2,
@@ -2912,7 +2912,7 @@
           "description_en": "OpenAI Plugins",
           "summary_zh": "OpenAI官方早期插件规范与工具生态集成仓库。",
           "language": "JavaScript",
-          "stars": 12300,
+          "stars": 12345,
           "delta_text": "+3,634 this week",
           "is_ai": true,
           "ai_tags": [
@@ -2921,7 +2921,7 @@
           ],
           "topics": [],
           "created_at": "2026-03-04T21:52:32Z",
-          "updated_at": "2026-12-20T03:57:12Z"
+          "updated_at": "2026-12-20T11:19:00Z"
         },
         {
           "rank": 3,
@@ -2930,7 +2930,7 @@
           "description_en": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
           "summary_zh": "利用SQLite FTS5过滤Agent输出，减少99%上下文占用。",
           "language": "JavaScript",
-          "stars": 42947,
+          "stars": 43032,
           "delta_text": "+5,515 this week",
           "is_ai": true,
           "ai_tags": [
@@ -2960,7 +2960,7 @@
             "zed-extension"
           ],
           "created_at": "2026-02-23T05:56:28Z",
-          "updated_at": "2026-12-20T03:57:36Z"
+          "updated_at": "2026-12-20T11:44:19Z"
         },
         {
           "rank": 4,
@@ -2969,7 +2969,7 @@
           "description_en": "from vibe coding to agentic engineering - practice makes claude perfect",
           "summary_zh": "指导从 Vibe Coding 进阶到 Agentic 工程的 Claude Code 最佳实践指南。",
           "language": "HTML",
-          "stars": 74124,
+          "stars": 74223,
           "delta_text": "+4,166 this week",
           "is_ai": true,
           "ai_tags": [
@@ -2999,7 +2999,7 @@
             "vibe-coding"
           ],
           "created_at": "2025-10-31T14:15:28Z",
-          "updated_at": "2026-12-20T03:48:32Z"
+          "updated_at": "2026-12-20T11:45:03Z"
         },
         {
           "rank": 5,
@@ -3008,7 +3008,7 @@
           "description_en": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
           "summary_zh": "多平台 IM 机器人接入框架，连接各类大模型与 Agent 工作流",
           "language": "Python",
-          "stars": 26113,
+          "stars": 26186,
           "delta_text": "+2,531 this week",
           "is_ai": true,
           "ai_tags": [
@@ -3038,7 +3038,7 @@
             "wechat"
           ],
           "created_at": "2022-12-07T08:48:02Z",
-          "updated_at": "2026-12-20T03:55:20Z"
+          "updated_at": "2026-12-20T11:37:18Z"
         },
         {
           "rank": 6,
@@ -3047,7 +3047,7 @@
           "description_en": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
           "summary_zh": "用 Rust 编写的高效推理引擎，可将模型负载分散至 GPU、RAM 与 SSD。",
           "language": "Rust",
-          "stars": 23008,
+          "stars": 23127,
           "delta_text": "+4,755 this week",
           "is_ai": true,
           "ai_tags": [
@@ -3056,7 +3056,7 @@
           ],
           "topics": [],
           "created_at": "2026-06-12T09:06:26Z",
-          "updated_at": "2026-12-20T03:57:20Z"
+          "updated_at": "2026-12-20T11:38:20Z"
         },
         {
           "rank": 7,
@@ -3065,7 +3065,7 @@
           "description_en": "The agent that grows with you",
           "summary_zh": "Nous推出的伴随式自适应AI Agent，增强编码与交互能力。",
           "language": "Python",
-          "stars": 274632,
+          "stars": 274705,
           "delta_text": "+3,944 this week",
           "is_ai": true,
           "ai_tags": [
@@ -3088,7 +3088,7 @@
             "openai"
           ],
           "created_at": "2025-07-22T22:22:28Z",
-          "updated_at": "2026-12-20T03:55:11Z"
+          "updated_at": "2026-12-20T11:45:08Z"
         },
         {
           "rank": 8,
@@ -3097,7 +3097,7 @@
           "description_en": "Skills for the Gemini API, SDK and model/agent interactions",
           "summary_zh": "面向 Gemini API 和 SDK 的 Agent 扩展技能库，增强模型工具交互能力。",
           "language": "Python",
-          "stars": 7164,
+          "stars": 7334,
           "delta_text": "+1,508 this week",
           "is_ai": true,
           "ai_tags": [
@@ -3110,7 +3110,7 @@
             "skills"
           ],
           "created_at": "2026-02-06T04:17:28Z",
-          "updated_at": "2026-12-20T03:57:05Z"
+          "updated_at": "2026-12-20T11:43:27Z"
         },
         {
           "rank": 9,
@@ -3119,7 +3119,7 @@
           "description_en": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
           "summary_zh": "支持跨平台运行 Claude Code 等订阅制多 Agent 机队的协同平台",
           "language": "TypeScript",
-          "stars": 197013,
+          "stars": 197811,
           "delta_text": "+19,157 this week",
           "is_ai": true,
           "ai_tags": [
@@ -3148,7 +3148,7 @@
             "yc-backed"
           ],
           "created_at": "2026-03-17T03:28:57Z",
-          "updated_at": "2026-12-20T03:58:15Z"
+          "updated_at": "2026-12-20T11:42:31Z"
         },
         {
           "rank": 10,
@@ -3157,7 +3157,7 @@
           "description_en": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
           "summary_zh": "用于 Claude Code 等工具的高效极简代码生成与重构 Agent 技能",
           "language": "JavaScript",
-          "stars": 216725,
+          "stars": 216916,
           "delta_text": "+6,668 this week",
           "is_ai": true,
           "ai_tags": [
@@ -3177,7 +3177,7 @@
             "yagni"
           ],
           "created_at": "2026-06-12T00:52:37Z",
-          "updated_at": "2026-12-20T03:57:21Z"
+          "updated_at": "2026-12-20T11:37:51Z"
         },
         {
           "rank": 11,
@@ -3186,7 +3186,7 @@
           "description_en": "Local inference engine optimized for NVIDIA Blackwell",
           "summary_zh": "专为 NVIDIA Blackwell 架构深度优化的本地高效推理引擎",
           "language": "C++",
-          "stars": 8669,
+          "stars": 8752,
           "delta_text": "+2,194 this week",
           "is_ai": true,
           "ai_tags": [
@@ -3201,7 +3201,7 @@
             "nvidia"
           ],
           "created_at": "2026-10-06T22:17:02Z",
-          "updated_at": "2026-12-20T03:56:29Z"
+          "updated_at": "2026-12-20T11:41:51Z"
         },
         {
           "rank": 12,
@@ -3210,7 +3210,7 @@
           "description_en": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
           "summary_zh": "实时全球地缘与情报监控看板，提供 REST API 及 MCP 服务",
           "language": "TypeScript",
-          "stars": 95767,
+          "stars": 95818,
           "delta_text": "+2,563 this week",
           "is_ai": true,
           "ai_tags": [
@@ -3233,7 +3233,7 @@
             "situation"
           ],
           "created_at": "2026-01-08T17:26:06Z",
-          "updated_at": "2026-12-20T03:56:33Z"
+          "updated_at": "2026-12-20T11:32:51Z"
         },
         {
           "rank": 13,
@@ -3242,7 +3242,7 @@
           "description_en": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
           "summary_zh": "Salesforce 官方精选 Agent 技能集合，适配多种主流 AI 工具",
           "language": "Python",
-          "stars": 1781,
+          "stars": 1782,
           "delta_text": "+202 this week",
           "is_ai": true,
           "ai_tags": [
@@ -3250,7 +3250,7 @@
           ],
           "topics": [],
           "created_at": "2025-11-07T17:10:54Z",
-          "updated_at": "2026-12-20T00:13:05Z"
+          "updated_at": "2026-12-20T11:09:50Z"
         },
         {
           "rank": 14,
@@ -3259,7 +3259,7 @@
           "description_en": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
           "summary_zh": "开源端到端 LLM 与 Agent 评测、可观测性及安全防护平台",
           "language": "Python",
-          "stars": 3420,
+          "stars": 3592,
           "delta_text": "+777 this week",
           "is_ai": true,
           "ai_tags": [
@@ -3289,7 +3289,7 @@
             "tracing"
           ],
           "created_at": "2026-04-23T14:11:31Z",
-          "updated_at": "2026-12-20T03:54:09Z"
+          "updated_at": "2026-12-20T11:24:27Z"
         },
         {
           "rank": 15,
@@ -3298,7 +3298,7 @@
           "description_en": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
           "summary_zh": "集成 150+ 渗透测试工具的高级网络安全 MCP Agent 服务端。",
           "language": "Python",
-          "stars": 15818,
+          "stars": 16015,
           "delta_text": "+1,077 this week",
           "is_ai": true,
           "ai_tags": [
@@ -3327,7 +3327,7 @@
             "pentesting-tools"
           ],
           "created_at": "2025-07-10T17:53:18Z",
-          "updated_at": "2026-12-20T03:55:20Z"
+          "updated_at": "2026-12-20T11:39:00Z"
         },
         {
           "rank": 16,
@@ -3336,7 +3336,7 @@
           "description_en": "Hindsight: Agent Memory That Learns",
           "summary_zh": "支持自主持续学习与更新的 AI Agent 长期记忆系统",
           "language": "Python",
-          "stars": 75136,
+          "stars": 75228,
           "delta_text": "+4,527 this week",
           "is_ai": true,
           "ai_tags": [
@@ -3349,7 +3349,7 @@
             "memory"
           ],
           "created_at": "2025-10-30T11:49:48Z",
-          "updated_at": "2026-12-20T03:47:30Z"
+          "updated_at": "2026-12-20T11:45:06Z"
         },
         {
           "rank": 17,
@@ -3358,7 +3358,7 @@
           "description_en": "An MCP server for interacting with Google Colab",
           "summary_zh": "官方开源的 Google Colab MCP 服务器，便于 Agent 交互云端计算资源。",
           "language": "Python",
-          "stars": 1994,
+          "stars": 1996,
           "delta_text": "+199 this week",
           "is_ai": true,
           "ai_tags": [
@@ -3367,7 +3367,7 @@
           ],
           "topics": [],
           "created_at": "2025-10-24T18:38:59Z",
-          "updated_at": "2026-12-20T03:57:16Z"
+          "updated_at": "2026-12-20T08:50:55Z"
         },
         {
           "rank": 18,
@@ -3376,7 +3376,7 @@
           "description_en": "Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.",
           "summary_zh": "用 Markdown 统一定义并可多端编译适配 Claude Code 及 Cursor 等工具的 Agent 技能库。",
           "language": "Python",
-          "stars": 43962,
+          "stars": 43969,
           "delta_text": "+487 this week",
           "is_ai": true,
           "ai_tags": [
@@ -3406,7 +3406,7 @@
             "subagents"
           ],
           "created_at": "2025-07-24T23:28:14Z",
-          "updated_at": "2026-12-20T03:02:53Z"
+          "updated_at": "2026-12-20T10:37:05Z"
         },
         {
           "rank": 19,
@@ -3415,7 +3415,7 @@
           "description_en": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
           "summary_zh": "将流程或项目重构为文件夹形式 Agent 架构的专属 Agent 技能",
           "language": "Python",
-          "stars": 13750,
+          "stars": 13992,
           "delta_text": "+2,069 this week",
           "is_ai": true,
           "ai_tags": [
@@ -3423,25 +3423,36 @@
           ],
           "topics": [],
           "created_at": "2026-07-18T14:11:04Z",
-          "updated_at": "2026-12-20T03:55:42Z"
+          "updated_at": "2026-12-20T11:45:09Z"
         },
         {
           "rank": 20,
           "full_name": "NousResearch/hermes-agent-self-evolution",
           "url": "https://github.com/NousResearch/hermes-agent-self-evolution",
-          "description_en": "⚒ Evolutionary self-improvement for Hermes Agent — optimize skills, prompts, and code using DSPy + GEPA",
+          "description_en": "A research toolkit for improving Hermes Agent. Evolve skills, tool descriptions and prompts, then test what changed against held-out tasks and regression checks.",
           "summary_zh": "基于 DSPy 与 GEPA 实现 Hermes Agent 技能与提示词的自我进化。",
           "language": "Python",
-          "stars": 6021,
+          "stars": 6024,
           "delta_text": "+135 this week",
           "is_ai": true,
           "ai_tags": [
             "Agent",
             "LLM"
           ],
-          "topics": [],
+          "topics": [
+            "agent-skills",
+            "ai-agents",
+            "dspy",
+            "evolutionary-search",
+            "gepa",
+            "hermes-agent",
+            "llm-evaluation",
+            "prompt-optimization",
+            "regression-testing",
+            "self-improvement"
+          ],
           "created_at": "2026-03-09T10:42:48Z",
-          "updated_at": "2026-12-20T03:30:52Z"
+          "updated_at": "2026-12-20T08:34:02Z"
         }
       ]
     },
@@ -3454,16 +3465,16 @@
           "description_en": "No description provided.",
           "summary_zh": "Anthropic 开源的 Rust 语言底层基础设施与开发工具库。",
           "language": "Rust",
-          "stars": 21603,
-          "delta_text": "创建 2 天 · 日均 +10802 ★",
+          "stars": 23228,
+          "delta_text": "创建 2 天 · 日均 +11614 ★",
           "is_ai": true,
           "ai_tags": [
             "Infra"
           ],
           "topics": [],
           "created_at": "2026-12-17T15:10:54Z",
-          "updated_at": "2026-12-20T03:58:38Z",
-          "velocity_score": 10801.5
+          "updated_at": "2026-12-20T11:45:20Z",
+          "velocity_score": 11614.0
         },
         {
           "rank": 2,
@@ -3472,8 +3483,8 @@
           "description_en": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
           "summary_zh": "适配 macOS 的开源语音与屏幕操作 Agent，支持 MCP 及任意大模型",
           "language": "Python",
-          "stars": 34120,
-          "delta_text": "创建 5 天 · 日均 +6824 ★",
+          "stars": 34994,
+          "delta_text": "创建 5 天 · 日均 +6999 ★",
           "is_ai": true,
           "ai_tags": [
             "Agent",
@@ -3500,40 +3511,40 @@
             "windows"
           ],
           "created_at": "2026-12-15T00:03:35Z",
-          "updated_at": "2026-12-20T03:58:39Z",
-          "velocity_score": 6824.0
+          "updated_at": "2026-12-20T11:45:10Z",
+          "velocity_score": 6998.8
         },
         {
           "rank": 3,
-          "full_name": "jonathanmuller/NoModem",
-          "url": "https://github.com/jonathanmuller/NoModem",
-          "description_en": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
-          "summary_zh": "基于ESP32-S3射频实现软件定义LTE，免Modem与SIM卡支持网络通信。",
-          "language": "C",
-          "stars": 5801,
-          "delta_text": "创建 2 天 · 日均 +2900 ★",
-          "is_ai": false,
-          "ai_tags": [],
-          "topics": [],
-          "created_at": "2026-12-17T08:51:46Z",
-          "updated_at": "2026-12-20T03:57:49Z",
-          "velocity_score": 2900.5
-        },
-        {
-          "rank": 4,
           "full_name": "the-shop/mitnc",
           "url": "https://github.com/the-shop/mitnc",
           "description_en": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
           "summary_zh": "基于 MIT 协议修改的开源许可证，禁止 Anthropic 及其产品使用该代码。",
           "language": "Unknown",
-          "stars": 2835,
-          "delta_text": "创建 1 天 · 日均 +2835 ★",
+          "stars": 6837,
+          "delta_text": "创建 1 天 · 日均 +6837 ★",
           "is_ai": false,
           "ai_tags": [],
           "topics": [],
           "created_at": "2026-12-19T13:24:49Z",
-          "updated_at": "2026-12-20T03:58:26Z",
-          "velocity_score": 2835.0
+          "updated_at": "2026-12-20T11:45:16Z",
+          "velocity_score": 6837.0
+        },
+        {
+          "rank": 4,
+          "full_name": "jonathanmuller/NoModem",
+          "url": "https://github.com/jonathanmuller/NoModem",
+          "description_en": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+          "summary_zh": "基于ESP32-S3射频实现软件定义LTE，免Modem与SIM卡支持网络通信。",
+          "language": "C",
+          "stars": 6605,
+          "delta_text": "创建 3 天 · 日均 +2202 ★",
+          "is_ai": false,
+          "ai_tags": [],
+          "topics": [],
+          "created_at": "2026-12-17T08:51:46Z",
+          "updated_at": "2026-12-20T11:45:17Z",
+          "velocity_score": 2201.7
         },
         {
           "rank": 5,
@@ -3542,8 +3553,8 @@
           "description_en": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
           "summary_zh": "仅 1.2MB 的纯 Rust 3D 建模引擎，为 Agent 提供 MCP 服务与 CLI",
           "language": "Rust",
-          "stars": 33274,
-          "delta_text": "创建 17 天 · 日均 +1957 ★",
+          "stars": 33543,
+          "delta_text": "创建 17 天 · 日均 +1973 ★",
           "is_ai": true,
           "ai_tags": [
             "Agent",
@@ -3560,8 +3571,8 @@
             "step"
           ],
           "created_at": "2026-12-02T18:09:07Z",
-          "updated_at": "2026-12-20T03:58:36Z",
-          "velocity_score": 1957.3
+          "updated_at": "2026-12-20T11:41:02Z",
+          "velocity_score": 1973.1
         },
         {
           "rank": 6,
@@ -3570,8 +3581,8 @@
           "description_en": "Open an app. You're in iOS.",
           "summary_zh": "在 Android 设备上运行 iOS 应用的底层虚拟化兼容层项目",
           "language": "C++",
-          "stars": 17151,
-          "delta_text": "创建 10 天 · 日均 +1715 ★",
+          "stars": 17391,
+          "delta_text": "创建 10 天 · 日均 +1739 ★",
           "is_ai": false,
           "ai_tags": [],
           "topics": [
@@ -3580,8 +3591,8 @@
             "ios-on-android"
           ],
           "created_at": "2026-12-09T12:52:57Z",
-          "updated_at": "2026-12-20T03:52:29Z",
-          "velocity_score": 1715.1
+          "updated_at": "2026-12-20T11:44:15Z",
+          "velocity_score": 1739.1
         },
         {
           "rank": 7,
@@ -3590,8 +3601,8 @@
           "description_en": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
           "summary_zh": "跨平台开源桌面Agent，支持语音/文本通过ChatGPT与本地Ollama操控系统。",
           "language": "JavaScript",
-          "stars": 6241,
-          "delta_text": "创建 5 天 · 日均 +1248 ★",
+          "stars": 6383,
+          "delta_text": "创建 5 天 · 日均 +1277 ★",
           "is_ai": true,
           "ai_tags": [
             "Agent",
@@ -3620,50 +3631,83 @@
             "windows"
           ],
           "created_at": "2026-12-14T22:23:08Z",
-          "updated_at": "2026-12-20T03:58:19Z",
-          "velocity_score": 1248.2
+          "updated_at": "2026-12-20T11:43:53Z",
+          "velocity_score": 1276.6
         },
         {
           "rank": 8,
-          "full_name": "skuza-oss/vodka",
-          "url": "https://github.com/skuza-oss/vodka",
-          "description_en": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
-          "summary_zh": "高性能 Windows D3D12 Xbox Series 兼容层与桌面启动器",
-          "language": "HLSL",
-          "stars": 15091,
-          "delta_text": "创建 13 天 · 日均 +1161 ★",
-          "is_ai": false,
-          "ai_tags": [],
-          "topics": [],
-          "created_at": "2026-12-06T21:12:44Z",
-          "updated_at": "2026-12-20T03:58:07Z",
-          "velocity_score": 1160.8
-        },
-        {
-          "rank": 9,
           "full_name": "azakhary/humanoit",
           "url": "https://github.com/azakhary/humanoit",
           "description_en": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
           "summary_zh": "开源3D角色编辑器，支持人体雕刻、发丝修剪、服装设计与角色动画。",
           "language": "JavaScript",
-          "stars": 4295,
-          "delta_text": "创建 4 天 · 日均 +1074 ★",
+          "stars": 4823,
+          "delta_text": "创建 4 天 · 日均 +1206 ★",
           "is_ai": false,
           "ai_tags": [],
           "topics": [],
           "created_at": "2026-12-15T16:09:30Z",
-          "updated_at": "2026-12-20T03:57:58Z",
-          "velocity_score": 1073.8
+          "updated_at": "2026-12-20T11:45:18Z",
+          "velocity_score": 1205.8
+        },
+        {
+          "rank": 9,
+          "full_name": "skuza-oss/vodka",
+          "url": "https://github.com/skuza-oss/vodka",
+          "description_en": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
+          "summary_zh": "高性能 Windows D3D12 Xbox Series 兼容层与桌面启动器",
+          "language": "HLSL",
+          "stars": 15417,
+          "delta_text": "创建 13 天 · 日均 +1186 ★",
+          "is_ai": false,
+          "ai_tags": [],
+          "topics": [],
+          "created_at": "2026-12-06T21:12:44Z",
+          "updated_at": "2026-12-20T11:43:57Z",
+          "velocity_score": 1185.9
         },
         {
           "rank": 10,
+          "full_name": "51bodila/all-uncensored-ai",
+          "url": "https://github.com/51bodila/all-uncensored-ai",
+          "description_en": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+          "summary_zh": "一键检测设备并自动配置部署 Ollama 无审查模型的本地 CLI 工具",
+          "language": "Python",
+          "stars": 8209,
+          "delta_text": "创建 9 天 · 日均 +912 ★",
+          "is_ai": true,
+          "ai_tags": [
+            "LLM",
+            "Inference"
+          ],
+          "topics": [
+            "abliterated",
+            "cli",
+            "gguf",
+            "llm",
+            "local-ai",
+            "local-llm",
+            "offline-ai",
+            "ollama",
+            "privacy",
+            "python",
+            "self-hosted",
+            "uncensored",
+            "uncensored-ai"
+          ],
+          "created_at": "2026-12-10T16:25:28Z",
+          "updated_at": "2026-12-20T11:40:07Z",
+          "velocity_score": 912.1
+        },
+        {
+          "rank": 11,
           "full_name": "lymvista/DeskDive",
           "url": "https://github.com/lymvista/DeskDive",
           "description_en": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
           "summary_zh": "基于 Rust 的轻量桌面 Agent，实现超低延迟捕获并支持 MCP 协议与主流大模型。",
           "language": "Rust",
-          "stars": 4070,
-          "delta_text": "创建 4 天 · 日均 +1018 ★",
+          "stars": 4248,
+          "delta_text": "创建 5 天 · 日均 +850 ★",
           "is_ai": true,
           "ai_tags": [
             "Agent",
@@ -3690,41 +3734,8 @@
             "windows"
           ],
           "created_at": "2026-12-15T09:45:49Z",
-          "updated_at": "2026-12-20T03:57:47Z",
-          "velocity_score": 1017.5
-        },
-        {
-          "rank": 11,
-          "full_name": "51bodila/all-uncensored-ai",
-          "url": "https://github.com/51bodila/all-uncensored-ai",
-          "description_en": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-          "summary_zh": "一键检测设备并自动配置部署 Ollama 无审查模型的本地 CLI 工具",
-          "language": "Python",
-          "stars": 8158,
-          "delta_text": "创建 9 天 · 日均 +906 ★",
-          "is_ai": true,
-          "ai_tags": [
-            "LLM",
-            "Inference"
-          ],
-          "topics": [
-            "abliterated",
-            "cli",
-            "gguf",
-            "llm",
-            "local-ai",
-            "local-llm",
-            "offline-ai",
-            "ollama",
-            "privacy",
-            "python",
-            "self-hosted",
-            "uncensored",
-            "uncensored-ai"
-          ],
-          "created_at": "2026-12-10T16:25:28Z",
-          "updated_at": "2026-12-20T03:44:55Z",
-          "velocity_score": 906.4
+          "updated_at": "2026-12-20T11:42:21Z",
+          "velocity_score": 849.6
         },
         {
           "rank": 12,
@@ -3733,8 +3744,8 @@
           "description_en": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
           "summary_zh": "端侧端到端音乐生成模型，基于 2B 循环 LM 与 DiT，支持 vLLM 和 MLX",
           "language": "Python",
-          "stars": 5675,
-          "delta_text": "创建 8 天 · 日均 +709 ★",
+          "stars": 6188,
+          "delta_text": "创建 9 天 · 日均 +688 ★",
           "is_ai": true,
           "ai_tags": [
             "Multimodal",
@@ -3752,8 +3763,8 @@
             "vllm"
           ],
           "created_at": "2026-12-11T04:21:45Z",
-          "updated_at": "2026-12-20T03:52:00Z",
-          "velocity_score": 709.4
+          "updated_at": "2026-12-20T11:42:16Z",
+          "velocity_score": 687.6
         },
         {
           "rank": 13,
@@ -3762,8 +3773,8 @@
           "description_en": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.",
           "summary_zh": "体积仅 0.5MB、基于 Tailscale 的超低延迟轻量级远程桌面工具",
           "language": "C",
-          "stars": 11831,
-          "delta_text": "创建 17 天 · 日均 +696 ★",
+          "stars": 12037,
+          "delta_text": "创建 18 天 · 日均 +669 ★",
           "is_ai": false,
           "ai_tags": [],
           "topics": [
@@ -3782,8 +3793,8 @@
             "windows"
           ],
           "created_at": "2026-12-02T11:33:28Z",
-          "updated_at": "2026-12-20T03:56:42Z",
-          "velocity_score": 695.9
+          "updated_at": "2026-12-20T11:41:28Z",
+          "velocity_score": 668.7
         },
         {
           "rank": 14,
@@ -3792,8 +3803,8 @@
           "description_en": "Game-Anything: Play Games. Learn Anything",
           "summary_zh": "港大开源的 Agent 驱动自适应小游戏生成与互动学习框架",
           "language": "JavaScript",
-          "stars": 8573,
-          "delta_text": "创建 13 天 · 日均 +660 ★",
+          "stars": 8622,
+          "delta_text": "创建 14 天 · 日均 +616 ★",
           "is_ai": true,
           "ai_tags": [
             "Agent",
@@ -3812,8 +3823,8 @@
             "rl-environment"
           ],
           "created_at": "2026-12-06T05:12:35Z",
-          "updated_at": "2026-12-20T03:54:16Z",
-          "velocity_score": 659.5
+          "updated_at": "2026-12-20T11:25:34Z",
+          "velocity_score": 615.9
         },
         {
           "rank": 15,
@@ -3822,14 +3833,14 @@
           "description_en": "Visual Studio Code, rebuilt in Rust",
           "summary_zh": "使用 Rust 语言从底层完整重写的 Visual Studio Code",
           "language": "Rust",
-          "stars": 13833,
-          "delta_text": "创建 24 天 · 日均 +576 ★",
+          "stars": 13979,
+          "delta_text": "创建 25 天 · 日均 +559 ★",
           "is_ai": false,
           "ai_tags": [],
           "topics": [],
           "created_at": "2026-11-25T10:08:13Z",
-          "updated_at": "2026-12-20T03:51:35Z",
-          "velocity_score": 576.4
+          "updated_at": "2026-12-20T11:44:30Z",
+          "velocity_score": 559.2
         },
         {
           "rank": 16,
@@ -3838,8 +3849,8 @@
           "description_en": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
           "summary_zh": "自动向数据经纪商发送数据删除请求的 Python 工具，提供 MCP 接口",
           "language": "Python",
-          "stars": 10887,
-          "delta_text": "创建 23 天 · 日均 +473 ★",
+          "stars": 10921,
+          "delta_text": "创建 23 天 · 日均 +475 ★",
           "is_ai": false,
           "ai_tags": [],
           "topics": [
@@ -3859,8 +3870,8 @@
             "python"
           ],
           "created_at": "2026-11-26T17:53:07Z",
-          "updated_at": "2026-12-20T03:29:27Z",
-          "velocity_score": 473.3
+          "updated_at": "2026-12-20T11:42:06Z",
+          "velocity_score": 474.8
         },
         {
           "rank": 17,
@@ -3869,14 +3880,14 @@
           "description_en": "Run Mac apps on Windows in their own windows, with Xcode, iOS Simulator and desktop integration. macOS 27 support is experimental. Download only from the official repository: https://github.com/mxhm11cr/WSM/releases",
           "summary_zh": "支持在 Windows 独立窗口运行 Mac 原生应用及 iOS 模拟器的工具",
           "language": "C++",
-          "stars": 8018,
-          "delta_text": "创建 17 天 · 日均 +472 ★",
+          "stars": 8050,
+          "delta_text": "创建 18 天 · 日均 +447 ★",
           "is_ai": false,
           "ai_tags": [],
           "topics": [],
           "created_at": "2026-12-02T08:36:55Z",
-          "updated_at": "2026-12-20T03:41:16Z",
-          "velocity_score": 471.6
+          "updated_at": "2026-12-20T11:44:32Z",
+          "velocity_score": 447.2
         },
         {
           "rank": 18,
@@ -3885,8 +3896,8 @@
           "description_en": "Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 CUDA, NVML, Vulkan, and DRM/KMS compatibility",
           "summary_zh": "用 Rust 净室实现的开源 NVIDIA Linux 内核驱动，兼容 CUDA 和 Vulkan",
           "language": "Rust",
-          "stars": 9613,
-          "delta_text": "创建 22 天 · 日均 +437 ★",
+          "stars": 9666,
+          "delta_text": "创建 22 天 · 日均 +439 ★",
           "is_ai": false,
           "ai_tags": [],
           "topics": [
@@ -3900,39 +3911,17 @@
             "vulkan"
           ],
           "created_at": "2026-11-27T20:42:34Z",
-          "updated_at": "2026-12-20T03:19:44Z",
-          "velocity_score": 437.0
+          "updated_at": "2026-12-20T11:31:08Z",
+          "velocity_score": 439.4
         },
         {
           "rank": 19,
-          "full_name": "RitOnchain/awesome-claude-trading",
-          "url": "https://github.com/RitOnchain/awesome-claude-trading",
-          "description_en": "Curated list of awesome Claude trading resources.",
-          "summary_zh": "精选的使用 Claude 进行算法交易与量化策略开发的资源列表",
-          "language": "Python",
-          "stars": 4736,
-          "delta_text": "创建 11 天 · 日均 +430 ★",
-          "is_ai": true,
-          "ai_tags": [
-            "LLM",
-            "Agent"
-          ],
-          "topics": [
-            "algorithmic-trading",
-            "claude"
-          ],
-          "created_at": "2026-12-08T10:52:45Z",
-          "updated_at": "2026-12-19T22:08:30Z",
-          "velocity_score": 430.5
-        },
-        {
-          "rank": 20,
           "full_name": "51bodila/quant-trading-math",
           "url": "https://github.com/51bodila/quant-trading-math",
           "description_en": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
           "summary_zh": "量化交易核心数学公式与 148 个经过测试的 Python 函数实现合集",
           "language": "Python",
-          "stars": 4109,
+          "stars": 4113,
           "delta_text": "创建 10 天 · 日均 +411 ★",
           "is_ai": false,
           "ai_tags": [],
@@ -3945,8 +3934,30 @@
             "quantitative-finance"
           ],
           "created_at": "2026-12-09T22:03:13Z",
-          "updated_at": "2026-12-20T02:25:25Z",
-          "velocity_score": 410.9
+          "updated_at": "2026-12-20T09:59:39Z",
+          "velocity_score": 411.3
+        },
+        {
+          "rank": 20,
+          "full_name": "RitOnchain/awesome-claude-trading",
+          "url": "https://github.com/RitOnchain/awesome-claude-trading",
+          "description_en": "Curated list of awesome Claude trading resources.",
+          "summary_zh": "精选的使用 Claude 进行算法交易与量化策略开发的资源列表",
+          "language": "Python",
+          "stars": 4743,
+          "delta_text": "创建 12 天 · 日均 +395 ★",
+          "is_ai": true,
+          "ai_tags": [
+            "LLM",
+            "Agent"
+          ],
+          "topics": [
+            "algorithmic-trading",
+            "claude"
+          ],
+          "created_at": "2026-12-08T10:52:45Z",
+          "updated_at": "2026-12-20T11:31:54Z",
+          "velocity_score": 395.2
         }
       ],
       "ai": [
@@ -3957,8 +3968,8 @@
           "description_en": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
           "summary_zh": "适配 macOS 的开源语音与屏幕操作 Agent，支持 MCP 及任意大模型",
           "language": "Python",
-          "stars": 34120,
-          "delta_text": "创建 5 天 · 日均 +6824 ★",
+          "stars": 34994,
+          "delta_text": "创建 5 天 · 日均 +6999 ★",
           "is_ai": true,
           "ai_tags": [
             "Agent",
@@ -3985,8 +3996,8 @@
             "windows"
           ],
           "created_at": "2026-12-15T00:03:35Z",
-          "updated_at": "2026-12-20T03:58:39Z",
-          "velocity_score": 6824.0
+          "updated_at": "2026-12-20T11:45:10Z",
+          "velocity_score": 6998.8
         },
         {
           "rank": 2,
@@ -3995,8 +4006,8 @@
           "description_en": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
           "summary_zh": "仅 1.2MB 的纯 Rust 3D 建模引擎，为 Agent 提供 MCP 服务与 CLI",
           "language": "Rust",
-          "stars": 33274,
-          "delta_text": "创建 17 天 · 日均 +1957 ★",
+          "stars": 33543,
+          "delta_text": "创建 17 天 · 日均 +1973 ★",
           "is_ai": true,
           "ai_tags": [
             "Agent",
@@ -4013,8 +4024,8 @@
             "step"
           ],
           "created_at": "2026-12-02T18:09:07Z",
-          "updated_at": "2026-12-20T03:58:36Z",
-          "velocity_score": 1957.3
+          "updated_at": "2026-12-20T11:41:02Z",
+          "velocity_score": 1973.1
         },
         {
           "rank": 3,
@@ -4023,8 +4034,8 @@
           "description_en": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
           "summary_zh": "跨平台开源桌面Agent，支持语音/文本通过ChatGPT与本地Ollama操控系统。",
           "language": "JavaScript",
-          "stars": 6241,
-          "delta_text": "创建 5 天 · 日均 +1248 ★",
+          "stars": 6383,
+          "delta_text": "创建 5 天 · 日均 +1277 ★",
           "is_ai": true,
           "ai_tags": [
             "Agent",
@@ -4053,18 +4064,51 @@
             "windows"
           ],
           "created_at": "2026-12-14T22:23:08Z",
-          "updated_at": "2026-12-20T03:58:19Z",
-          "velocity_score": 1248.2
+          "updated_at": "2026-12-20T11:43:53Z",
+          "velocity_score": 1276.6
         },
         {
           "rank": 4,
+          "full_name": "51bodila/all-uncensored-ai",
+          "url": "https://github.com/51bodila/all-uncensored-ai",
+          "description_en": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+          "summary_zh": "一键检测设备并自动配置部署 Ollama 无审查模型的本地 CLI 工具",
+          "language": "Python",
+          "stars": 8209,
+          "delta_text": "创建 9 天 · 日均 +912 ★",
+          "is_ai": true,
+          "ai_tags": [
+            "LLM",
+            "Inference"
+          ],
+          "topics": [
+            "abliterated",
+            "cli",
+            "gguf",
+            "llm",
+            "local-ai",
+            "local-llm",
+            "offline-ai",
+            "ollama",
+            "privacy",
+            "python",
+            "self-hosted",
+            "uncensored",
+            "uncensored-ai"
+          ],
+          "created_at": "2026-12-10T16:25:28Z",
+          "updated_at": "2026-12-20T11:40:07Z",
+          "velocity_score": 912.1
+        },
+        {
+          "rank": 5,
           "full_name": "lymvista/DeskDive",
           "url": "https://github.com/lymvista/DeskDive",
           "description_en": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
           "summary_zh": "基于 Rust 的轻量桌面 Agent，实现超低延迟捕获并支持 MCP 协议与主流大模型。",
           "language": "Rust",
-          "stars": 4070,
-          "delta_text": "创建 4 天 · 日均 +1018 ★",
+          "stars": 4248,
+          "delta_text": "创建 5 天 · 日均 +850 ★",
           "is_ai": true,
           "ai_tags": [
             "Agent",
@@ -4091,41 +4135,8 @@
             "windows"
           ],
           "created_at": "2026-12-15T09:45:49Z",
-          "updated_at": "2026-12-20T03:57:47Z",
-          "velocity_score": 1017.5
-        },
-        {
-          "rank": 5,
-          "full_name": "51bodila/all-uncensored-ai",
-          "url": "https://github.com/51bodila/all-uncensored-ai",
-          "description_en": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-          "summary_zh": "一键检测设备并自动配置部署 Ollama 无审查模型的本地 CLI 工具",
-          "language": "Python",
-          "stars": 8158,
-          "delta_text": "创建 9 天 · 日均 +906 ★",
-          "is_ai": true,
-          "ai_tags": [
-            "LLM",
-            "Inference"
-          ],
-          "topics": [
-            "abliterated",
-            "cli",
-            "gguf",
-            "llm",
-            "local-ai",
-            "local-llm",
-            "offline-ai",
-            "ollama",
-            "privacy",
-            "python",
-            "self-hosted",
-            "uncensored",
-            "uncensored-ai"
-          ],
-          "created_at": "2026-12-10T16:25:28Z",
-          "updated_at": "2026-12-20T03:44:55Z",
-          "velocity_score": 906.4
+          "updated_at": "2026-12-20T11:42:21Z",
+          "velocity_score": 849.6
         },
         {
           "rank": 6,
@@ -4134,8 +4145,8 @@
           "description_en": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
           "summary_zh": "端侧端到端音乐生成模型，基于 2B 循环 LM 与 DiT，支持 vLLM 和 MLX",
           "language": "Python",
-          "stars": 5675,
-          "delta_text": "创建 8 天 · 日均 +709 ★",
+          "stars": 6188,
+          "delta_text": "创建 9 天 · 日均 +688 ★",
           "is_ai": true,
           "ai_tags": [
             "Multimodal",
@@ -4153,8 +4164,8 @@
             "vllm"
           ],
           "created_at": "2026-12-11T04:21:45Z",
-          "updated_at": "2026-12-20T03:52:00Z",
-          "velocity_score": 709.4
+          "updated_at": "2026-12-20T11:42:16Z",
+          "velocity_score": 687.6
         },
         {
           "rank": 7,
@@ -4163,8 +4174,8 @@
           "description_en": "Game-Anything: Play Games. Learn Anything",
           "summary_zh": "港大开源的 Agent 驱动自适应小游戏生成与互动学习框架",
           "language": "JavaScript",
-          "stars": 8573,
-          "delta_text": "创建 13 天 · 日均 +660 ★",
+          "stars": 8622,
+          "delta_text": "创建 14 天 · 日均 +616 ★",
           "is_ai": true,
           "ai_tags": [
             "Agent",
@@ -4183,8 +4194,8 @@
             "rl-environment"
           ],
           "created_at": "2026-12-06T05:12:35Z",
-          "updated_at": "2026-12-20T03:54:16Z",
-          "velocity_score": 659.5
+          "updated_at": "2026-12-20T11:25:34Z",
+          "velocity_score": 615.9
         },
         {
           "rank": 8,
@@ -4193,8 +4204,8 @@
           "description_en": "Curated list of awesome Claude trading resources.",
           "summary_zh": "精选的使用 Claude 进行算法交易与量化策略开发的资源列表",
           "language": "Python",
-          "stars": 4736,
-          "delta_text": "创建 11 天 · 日均 +430 ★",
+          "stars": 4743,
+          "delta_text": "创建 12 天 · 日均 +395 ★",
           "is_ai": true,
           "ai_tags": [
             "LLM",
@@ -4205,52 +4216,18 @@
             "claude"
           ],
           "created_at": "2026-12-08T10:52:45Z",
-          "updated_at": "2026-12-19T22:08:30Z",
-          "velocity_score": 430.5
+          "updated_at": "2026-12-20T11:31:54Z",
+          "velocity_score": 395.2
         },
         {
           "rank": 9,
-          "full_name": "alesha-pro/llm.asm",
-          "url": "https://github.com/alesha-pro/llm.asm",
-          "description_en": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
-          "summary_zh": "纯汇编裸机 UEFI Ring-0 AI 系统，单卡 3090 高速运行 35B 大模型",
-          "language": "Assembly",
-          "stars": 9041,
-          "delta_text": "创建 24 天 · 日均 +377 ★",
-          "is_ai": true,
-          "ai_tags": [
-            "LLM",
-            "Infra"
-          ],
-          "topics": [
-            "assembly",
-            "avx2",
-            "bare-metal",
-            "gpu",
-            "llm",
-            "machine-learning",
-            "nasm",
-            "nvidia",
-            "osdev",
-            "qwen",
-            "rtx3090",
-            "sass",
-            "transformer",
-            "x86-64"
-          ],
-          "created_at": "2026-11-25T07:28:51Z",
-          "updated_at": "2026-12-20T03:55:23Z",
-          "velocity_score": 376.7
-        },
-        {
-          "rank": 10,
           "full_name": "Misakago/langcore-live2d-studio",
           "url": "https://github.com/Misakago/langcore-live2d-studio",
           "description_en": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
           "summary_zh": "开源 WebGL2 动画与本地面捕工作台，支持 AI Agent 交互技能",
           "language": "TypeScript",
-          "stars": 3723,
-          "delta_text": "创建 10 天 · 日均 +372 ★",
+          "stars": 3742,
+          "delta_text": "创建 10 天 · 日均 +374 ★",
           "is_ai": true,
           "ai_tags": [
             "Agent",
@@ -4277,8 +4254,42 @@
             "zero-sdk"
           ],
           "created_at": "2026-12-09T12:17:22Z",
-          "updated_at": "2026-12-20T03:09:23Z",
-          "velocity_score": 372.3
+          "updated_at": "2026-12-20T11:17:53Z",
+          "velocity_score": 374.2
+        },
+        {
+          "rank": 10,
+          "full_name": "alesha-pro/llm.asm",
+          "url": "https://github.com/alesha-pro/llm.asm",
+          "description_en": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
+          "summary_zh": "纯汇编裸机 UEFI Ring-0 AI 系统，单卡 3090 高速运行 35B 大模型",
+          "language": "Assembly",
+          "stars": 9113,
+          "delta_text": "创建 25 天 · 日均 +364 ★",
+          "is_ai": true,
+          "ai_tags": [
+            "LLM",
+            "Infra"
+          ],
+          "topics": [
+            "assembly",
+            "avx2",
+            "bare-metal",
+            "gpu",
+            "llm",
+            "machine-learning",
+            "nasm",
+            "nvidia",
+            "osdev",
+            "qwen",
+            "rtx3090",
+            "sass",
+            "transformer",
+            "x86-64"
+          ],
+          "created_at": "2026-11-25T07:28:51Z",
+          "updated_at": "2026-12-20T11:33:41Z",
+          "velocity_score": 364.5
         },
         {
           "rank": 11,
@@ -4287,8 +4298,8 @@
           "description_en": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
           "summary_zh": "精选收录 89 个提供商和 458 个免费 LLM API 的资源集合",
           "language": "Python",
-          "stars": 3237,
-          "delta_text": "创建 9 天 · 日均 +360 ★",
+          "stars": 3269,
+          "delta_text": "创建 9 天 · 日均 +363 ★",
           "is_ai": true,
           "ai_tags": [
             "LLM"
@@ -4298,8 +4309,8 @@
             "free-llm-api"
           ],
           "created_at": "2026-12-10T15:21:20Z",
-          "updated_at": "2026-12-20T03:35:32Z",
-          "velocity_score": 359.7
+          "updated_at": "2026-12-20T11:20:20Z",
+          "velocity_score": 363.2
         },
         {
           "rank": 12,
@@ -4308,8 +4319,8 @@
           "description_en": "No description provided.",
           "summary_zh": "通义千问官方出品的 SVG 矢量图形生成与代码理解模型",
           "language": "Unknown",
-          "stars": 3521,
-          "delta_text": "创建 11 天 · 日均 +320 ★",
+          "stars": 3539,
+          "delta_text": "创建 11 天 · 日均 +322 ★",
           "is_ai": true,
           "ai_tags": [
             "LLM",
@@ -4317,18 +4328,36 @@
           ],
           "topics": [],
           "created_at": "2026-12-08T14:10:15Z",
-          "updated_at": "2026-12-20T03:50:44Z",
-          "velocity_score": 320.1
+          "updated_at": "2026-12-20T11:27:20Z",
+          "velocity_score": 321.7
         },
         {
           "rank": 13,
+          "full_name": "sai2fast/zword",
+          "url": "https://github.com/sai2fast/zword",
+          "description_en": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+          "summary_zh": "专为 AI Agent 打造的 Rust 逆向工程引擎，秒级反编译二进制文件",
+          "language": "Rust",
+          "stars": 3982,
+          "delta_text": "创建 13 天 · 日均 +306 ★",
+          "is_ai": true,
+          "ai_tags": [
+            "Agent"
+          ],
+          "topics": [],
+          "created_at": "2026-12-07T06:58:03Z",
+          "updated_at": "2026-12-20T11:44:49Z",
+          "velocity_score": 306.3
+        },
+        {
+          "rank": 14,
           "full_name": "DeadInternetStudios/100x-engineer-skill",
           "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
           "description_en": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
           "summary_zh": "将自然语言需求转化为形式化验证生产级代码的编程 Agent 技能插件",
           "language": "JavaScript",
-          "stars": 8110,
-          "delta_text": "创建 26 天 · 日均 +312 ★",
+          "stars": 8194,
+          "delta_text": "创建 27 天 · 日均 +304 ★",
           "is_ai": true,
           "ai_tags": [
             "Agent"
@@ -4356,18 +4385,18 @@
             "windsurf"
           ],
           "created_at": "2026-11-23T11:06:07Z",
-          "updated_at": "2026-12-20T03:57:37Z",
-          "velocity_score": 311.9
+          "updated_at": "2026-12-20T11:42:53Z",
+          "velocity_score": 303.5
         },
         {
-          "rank": 14,
+          "rank": 15,
           "full_name": "doorlessai/explainer-video",
           "url": "https://github.com/doorlessai/explainer-video",
           "description_en": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
           "summary_zh": "面向 Claude Code 等 Agent 的技能库，用纯 Three.js/Canvas 复刻 YouTube 爆款",
           "language": "HTML",
-          "stars": 3990,
-          "delta_text": "创建 13 天 · 日均 +307 ★",
+          "stars": 4138,
+          "delta_text": "创建 14 天 · 日均 +296 ★",
           "is_ai": true,
           "ai_tags": [
             "Agent",
@@ -4396,18 +4425,18 @@
             "youtube-automation"
           ],
           "created_at": "2026-12-06T11:32:02Z",
-          "updated_at": "2026-12-20T03:51:46Z",
-          "velocity_score": 306.9
+          "updated_at": "2026-12-20T11:40:47Z",
+          "velocity_score": 295.6
         },
         {
-          "rank": 15,
+          "rank": 16,
           "full_name": "nexu-io/opengame",
           "url": "https://github.com/nexu-io/opengame",
           "description_en": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
           "summary_zh": "面向 Unity 和虚幻引擎的 AI 游戏开发 Agent，支持多平台一键发布",
           "language": "TypeScript",
-          "stars": 7280,
-          "delta_text": "创建 24 天 · 日均 +303 ★",
+          "stars": 7301,
+          "delta_text": "创建 25 天 · 日均 +292 ★",
           "is_ai": true,
           "ai_tags": [
             "Agent"
@@ -4435,26 +4464,8 @@
             "wechat-minigame"
           ],
           "created_at": "2026-11-25T10:35:45Z",
-          "updated_at": "2026-12-20T03:29:37Z",
-          "velocity_score": 303.3
-        },
-        {
-          "rank": 16,
-          "full_name": "sai2fast/zword",
-          "url": "https://github.com/sai2fast/zword",
-          "description_en": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
-          "summary_zh": "专为 AI Agent 打造的 Rust 逆向工程引擎，秒级反编译二进制文件",
-          "language": "Rust",
-          "stars": 3572,
-          "delta_text": "创建 12 天 · 日均 +298 ★",
-          "is_ai": true,
-          "ai_tags": [
-            "Agent"
-          ],
-          "topics": [],
-          "created_at": "2026-12-07T06:58:03Z",
-          "updated_at": "2026-12-20T03:58:39Z",
-          "velocity_score": 297.7
+          "updated_at": "2026-12-20T11:45:12Z",
+          "velocity_score": 292.0
         },
         {
           "rank": 17,
@@ -4463,8 +4474,8 @@
           "description_en": "Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
           "summary_zh": "性能瓶颈分析与优化工具，支持通过 MCP 配合 Coding Agent 自动调优",
           "language": "Rust",
-          "stars": 7964,
-          "delta_text": "创建 28 天 · 日均 +284 ★",
+          "stars": 7998,
+          "delta_text": "创建 28 天 · 日均 +286 ★",
           "is_ai": true,
           "ai_tags": [
             "Agent",
@@ -4493,8 +4504,8 @@
             "typescript"
           ],
           "created_at": "2026-11-21T14:40:27Z",
-          "updated_at": "2026-12-20T03:44:27Z",
-          "velocity_score": 284.4
+          "updated_at": "2026-12-20T11:30:50Z",
+          "velocity_score": 285.6
         },
         {
           "rank": 18,
@@ -4503,7 +4514,7 @@
           "description_en": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
           "summary_zh": "基于 vLLM 为 AWS Trainium 深度优化的生产级 LLM 推理引擎及算子库",
           "language": "Python",
-          "stars": 3464,
+          "stars": 3461,
           "delta_text": "创建 14 天 · 日均 +247 ★",
           "is_ai": true,
           "ai_tags": [
@@ -4520,8 +4531,8 @@
             "vllm"
           ],
           "created_at": "2026-12-05T14:06:06Z",
-          "updated_at": "2026-12-20T00:24:39Z",
-          "velocity_score": 247.4
+          "updated_at": "2026-12-20T11:06:46Z",
+          "velocity_score": 247.2
         },
         {
           "rank": 19,
@@ -4530,8 +4541,8 @@
           "description_en": "MCP Filesystem Tools",
           "summary_zh": "OpenAI 官方推出的 Rust 版 Model Context Protocol 文件系统工具",
           "language": "Rust",
-          "stars": 4116,
-          "delta_text": "创建 18 天 · 日均 +229 ★",
+          "stars": 4133,
+          "delta_text": "创建 18 天 · 日均 +230 ★",
           "is_ai": true,
           "ai_tags": [
             "Agent",
@@ -4539,8 +4550,8 @@
           ],
           "topics": [],
           "created_at": "2026-12-01T22:52:12Z",
-          "updated_at": "2026-12-20T01:56:46Z",
-          "velocity_score": 228.7
+          "updated_at": "2026-12-20T11:07:31Z",
+          "velocity_score": 229.6
         },
         {
           "rank": 20,
@@ -4549,8 +4560,8 @@
           "description_en": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
           "summary_zh": "融合文档、白板与Office编辑的下一代开源AI协作工作空间。",
           "language": "TypeScript",
-          "stars": 3756,
-          "delta_text": "创建 17 天 · 日均 +221 ★",
+          "stars": 3805,
+          "delta_text": "创建 17 天 · 日均 +224 ★",
           "is_ai": true,
           "ai_tags": [
             "Productivity",
@@ -4579,8 +4590,8 @@
             "xlsx"
           ],
           "created_at": "2026-12-02T12:46:30Z",
-          "updated_at": "2026-12-20T03:49:18Z",
-          "velocity_score": 220.9
+          "updated_at": "2026-12-20T11:42:54Z",
+          "velocity_score": 223.8
         }
       ]
     }
@@ -4840,108 +4851,33 @@
         "3D立体视频",
         "免训练"
       ]
-    },
-    {
-      "id": "db47c8f72a6ba7cc",
-      "category": "breakthrough",
-      "title_en": "PEAR-Go: Learning to Use Robots Efficiently",
-      "title_zh": "PEAR-Go：通过精细化奖励反馈提升具身机器人学习效率",
-      "summary_zh": "针对机器人二元成功奖励导致的样本效率低下问题，提出 PEAR-Go，细化失败场景与进度反馈，大幅降低大模型控制机器人的训练成本。",
-      "source": "Hugging Face Daily Papers",
-      "url": "https://huggingface.co/papers/2612.29072",
-      "published_at": "2026-12-17T11:26:37+00:00",
-      "tags": [
-        "具身智能",
-        "强化学习",
-        "机器人控制"
-      ]
-    },
-    {
-      "id": "c26fb4260d31d86a",
-      "category": "breakthrough",
-      "title_en": "DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising",
-      "title_zh": "DirectAct：无需迭代去噪直接预测动作块的动作专家模型",
-      "summary_zh": "提出 DirectAct 确定性预测方法，替代流匹配动作模型中耗时的多步去噪过程，在保持机器人控制精度的同时大幅降低计算开销。",
-      "source": "Hugging Face Daily Papers",
-      "url": "https://huggingface.co/papers/2612.29037",
-      "published_at": "2026-12-17T11:11:43+00:00",
-      "tags": [
-        "VLA",
-        "动作预测",
-        "具身智能"
-      ]
-    },
-    {
-      "id": "d1b419e8d61b8436",
-      "category": "breakthrough",
-      "title_en": "Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction",
-      "title_zh": "SubtleLens：面向双人交互中微小非语言行为变化的智能感知框架",
-      "summary_zh": "引入 SubtleLens 智能感知框架，捕捉面对面双人交互中转瞬即逝的非语言基线漂移，突破了传统单片段分类与通用视频问答的局限。",
-      "source": "Hugging Face Daily Papers",
-      "url": "https://huggingface.co/papers/2612.29005",
-      "published_at": "2026-12-17T10:58:28+00:00",
-      "tags": [
-        "行为感知",
-        "多模态",
-        "Agent"
-      ]
-    },
-    {
-      "id": "8466f936cf34892e",
-      "category": "breakthrough",
-      "title_en": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
-      "title_zh": "ARC-AGI-3D：模拟 3D 环境中抽象目标任务执行基准",
-      "summary_zh": "发布基于物理引擎的 3D 智能体基准，评测具身智能在不同指令抽象度和控制级别下的执行能力。",
-      "source": "Hugging Face Daily Papers",
-      "url": "https://huggingface.co/papers/2612.28817",
-      "published_at": "2026-12-17T09:40:56+00:00",
-      "tags": [
-        "基准测试",
-        "具身智能",
-        "ARC-AGI"
-      ]
-    },
-    {
-      "id": "42a2a7088754c3b0",
-      "category": "breakthrough",
-      "title_en": "RoboForcing: Streaming Action-Conditioned World Models across Embodiments",
-      "title_zh": "RoboForcing：跨本体流式动作条件世界模型",
-      "summary_zh": "提出跨本体动作条件视频世界模型 RoboForcing，支持高保真动作跟随与流式物理交互模拟，服务于具身策略学习与高效规划。",
-      "source": "Hugging Face Daily Papers",
-      "url": "https://huggingface.co/papers/2612.28590",
-      "published_at": "2026-12-17T08:00:36+00:00",
-      "tags": [
-        "世界模型",
-        "具身智能",
-        "物理仿真"
-      ]
     }
   ],
   "digest": {
-    "headline": "桌面操作与协议生态迈向极简 Rust 化，多模态实时交互驱动终端工程全面升级",
+    "headline": "MCP生态爆发重塑端侧智能体，全双工多模态与系统级交互成落地新标杆",
     "trends": [
-      "MCP 标准已成 Agent 工具链事实标准，开发者正加速通过 Rust 重构极轻量、低延迟的本地系统级智能体。",
-      "全双工视频与代码驱动多模态崛起，模型正从生成静态文本转向协同代码引擎（如 Remotion）直接生产富媒体应用。",
-      "从 C 语言本地推理引擎到定制硬件内核优化，端侧与极速推理基础设施成为压低多智能体落地成本的兵家必争之地。"
+      "Agent协议生态正向MCP全面收敛，从技能库、安全工具到轻量化3D与桌面控制，端侧自主交互已成落地主流。",
+      "多模态从静态理解升级为全双工实时交互，配合服务端与客户端运行时，推动智能UI与动态视觉生成深度融合。",
+      "底层推理向极致效能演进，从C语言裸写内核到专用ASIC优化，边缘端与消费级硬件大模型运行门槛显著降低。"
     ],
     "highlights": [
       {
-        "title": "walidboulanouar/freefall",
+        "title": "sickn33/agentic-awesome-skills",
         "kind": "repo",
-        "reason": "原生系统级操作与多模型支持，桌面 Agent 落地首选",
-        "url": "https://github.com/walidboulanouar/freefall"
+        "reason": "覆盖3800+技能，开箱即用的MCP工具集",
+        "url": "https://github.com/sickn33/agentic-awesome-skills"
       },
       {
-        "title": "Leonxlnx/cinetic",
-        "kind": "repo",
-        "reason": "Agent驱动Remotion代码生成动态视频的绝佳范式",
-        "url": "https://github.com/Leonxlnx/cinetic"
-      },
-      {
-        "title": "OpenAI 推出支持全双工视频交互的模型 GPT-Live-1.2",
+        "title": "OpenAI 解密 ChatGPT 智能 UI 构建架构与技术实现",
         "kind": "news",
-        "reason": "实时双向视频与音频交互，革新多模态客户端交互架构",
-        "url": "https://openai.com/index/introducing-gpt-live-1-2"
+        "reason": "详解服务端编译与端侧渲染的智能UI架构",
+        "url": "https://openai.com/index/how-we-built-intelligent-ui"
+      },
+      {
+        "title": "antirez/ds4",
+        "kind": "repo",
+        "reason": "Redis作者纯C打造，极简高性能本地推理引擎",
+        "url": "https://github.com/antirez/ds4"
       }
     ],
     "generated_by": "gemini"
