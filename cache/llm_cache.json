@@ -3942,5 +3942,240 @@
       "ai_tags": [],
       "summary_zh": "提供 630 种动画风格与范例短片的 C++ 3D 渲染与场景适配样式库。"
     }
+  },
+  "repo:1jehuang/jcode": {
+    "cached_at": "2026-12-20T16:58:07.446585+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "Coding"
+      ],
+      "summary_zh": "用 Rust 编写的高性能编码 Agent 框架，面向高负载多 Agent 开发。"
+    }
+  },
+  "repo:SnailSploit/Claude-Red": {
+    "cached_at": "2026-12-20T16:58:07.446601+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "LLM",
+        "Security"
+      ],
+      "summary_zh": "专为 Claude 设计的进攻性安全技能库，提供结构化红队方法论提示词。"
+    }
+  },
+  "repo:openhackai/OpenHack": {
+    "cached_at": "2026-12-20T16:58:07.446604+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "Security"
+      ],
+      "summary_zh": "开源渗透测试自动化测试框架，结合 LLM Agent 实现安全评估。"
+    }
+  },
+  "repo:ZigZagBoi1/V14.00-v14.23-Research": {
+    "cached_at": "2026-12-20T16:58:07.446606+00:00",
+    "data": {
+      "is_ai": false,
+      "ai_tags": [],
+      "summary_zh": "针对 PS5 14.00-14.23 固件的开源内核读写漏洞利用研究仓库。"
+    }
+  },
+  "repo:kalil0321/reverse-api-engineer": {
+    "cached_at": "2026-12-20T16:58:07.446609+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "LLM"
+      ],
+      "summary_zh": "反向工程任意网站为强类型 API 客户端，适配 Claude Code 与 Cursor。"
+    }
+  },
+  "repo:livekit/agents": {
+    "cached_at": "2026-12-20T16:58:07.446610+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "Multimodal"
+      ],
+      "summary_zh": "专为构建低延迟实时语音与多模态 AI Agent 设计的 Python 框架。"
+    }
+  },
+  "repo:pytest-dev/pytest": {
+    "cached_at": "2026-12-20T16:58:07.446612+00:00",
+    "data": {
+      "is_ai": false,
+      "ai_tags": [],
+      "summary_zh": "成熟且功能强大的 Python 单元与自动化测试框架。"
+    }
+  },
+  "repo:mistralai/mistral-vibe": {
+    "cached_at": "2026-12-20T16:58:07.446614+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "LLM"
+      ],
+      "summary_zh": "Mistral 官方推出的轻量级 CLI 代码生成 Agent 工具。"
+    }
+  },
+  "repo:shy3130/tick-stock-panel": {
+    "cached_at": "2026-12-20T16:58:07.446616+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "LLM"
+      ],
+      "summary_zh": "自托管 A 股量化平台，利用 LLM 实现策略定制、个股分析与回测复盘。"
+    }
+  },
+  "repo:tashfeenahmed/freellmapi": {
+    "cached_at": "2026-12-20T16:58:07.446618+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Infra",
+        "LLM"
+      ],
+      "summary_zh": "聚合海量免费 LLM 端点的统一网关，支持智能路由与自动故障转移。"
+    }
+  },
+  "repo:cline/cline": {
+    "cached_at": "2026-12-20T16:58:07.446621+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "Coding"
+      ],
+      "summary_zh": "自主编码 Agent，支持作为 SDK、IDE 插件或 CLI 助手执行软件开发。"
+    }
+  },
+  "repo:thedotmack/claude-mem": {
+    "cached_at": "2026-12-20T16:58:07.446623+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "RAG"
+      ],
+      "summary_zh": "跨会话 Agent 持久化记忆引擎，自动提炼压缩上下文并按需注入。"
+    }
+  },
+  "repo:assistant-ui/assistant-ui": {
+    "cached_at": "2026-12-20T16:58:07.446625+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "LLM"
+      ],
+      "summary_zh": "用于快速构建 AI 聊天机器人与 Copilot 界面的 React/TypeScript 组件库。"
+    }
+  },
+  "repo:TauricResearch/TradingAgents": {
+    "cached_at": "2026-12-20T16:58:07.446627+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "LLM"
+      ],
+      "summary_zh": "面向金融量化研究与投资的多 Agent 协作与实验框架。"
+    }
+  },
+  "repo:supermemoryai/supermemory": {
+    "cached_at": "2026-12-20T16:58:07.446629+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "RAG"
+      ],
+      "summary_zh": "高性能记忆与上下文引擎，支持全本地运行的 AI 专属记忆 API。"
+    }
+  },
+  "repo:PrimeIntellect-ai/prime-agent": {
+    "cached_at": "2026-12-20T16:58:07.446631+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "Coding"
+      ],
+      "summary_zh": "基于 Rust 开发的具备自我提升能力的 RLM 编码与长期任务自主 Agent。"
+    }
+  },
+  "repo:google-gemini/gemini-api-cli": {
+    "cached_at": "2026-12-20T16:58:07.446632+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "LLM",
+        "Infra"
+      ],
+      "summary_zh": "Google Gemini API 的官方实验性 Go 语言命令行交互工具。"
+    }
+  },
+  "repo:zzet/gortex": {
+    "cached_at": "2026-12-20T16:58:07.446634+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "Infra"
+      ],
+      "summary_zh": "基于图的高性能代码智能引擎，作为 MCP 削减 Agent 高达 50 倍 Token。"
+    }
+  },
+  "repo:aldinokemal/go-whatsapp-web-multidevice": {
+    "cached_at": "2026-12-20T16:58:21.514345+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Infra",
+        "Agent"
+      ],
+      "summary_zh": "基于 Go 的轻量级 WhatsApp REST API，支持 MCP 与多账号接入"
+    }
+  },
+  "repo:dagucloud/dagu": {
+    "cached_at": "2026-12-20T16:58:21.514358+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Infra",
+        "Agent"
+      ],
+      "summary_zh": "单二进制免数据库工作流编排引擎，支持 YAML 编排 Agentic 流水线"
+    }
+  },
+  "repo:abhinavxd/libredesk": {
+    "cached_at": "2026-12-20T16:58:21.514361+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent"
+      ],
+      "summary_zh": "单二进制自托管客服工单平台，集成 AI Agent 自动化服务能力"
+    }
+  },
+  "repo:future-agi/omega": {
+    "cached_at": "2026-12-20T16:58:21.514363+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "Infra"
+      ],
+      "summary_zh": "支持长时运行与自我迭代的开源自主多智能体框架，兼容 MCP 规范"
+    }
   }
 }
