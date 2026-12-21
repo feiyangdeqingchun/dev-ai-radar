@@ -4196,5 +4196,253 @@
       ],
       "summary_zh": "面向 AI Agent 的单文件零依赖 3D 建模、光照与路径追踪工具。"
     }
+  },
+  "repo:NVIDIA/garak": {
+    "cached_at": "2026-12-21T14:30:13.711469+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "LLM",
+        "Security"
+      ],
+      "summary_zh": "NVIDIA 开源的 LLM 漏洞扫描器，评估大模型越狱、幻觉与安全风险"
+    }
+  },
+  "repo:scenario-labs/skills": {
+    "cached_at": "2026-12-21T14:30:13.711482+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "Multimodal"
+      ],
+      "summary_zh": "面向 AI Agent 的多模态技能库，通过 MCP 驱动 3D 渲染与音视频生成"
+    }
+  },
+  "repo:HuskerMinion/techo5": {
+    "cached_at": "2026-12-21T14:30:13.711486+00:00",
+    "data": {
+      "is_ai": false,
+      "ai_tags": [],
+      "summary_zh": "Echo Show 5 开源固件，改用 Alpine Linux 构建本地语音交互卫星终端"
+    }
+  },
+  "repo:deepseek-ai/3FS": {
+    "cached_at": "2026-12-21T14:30:13.711488+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Infra",
+        "Inference"
+      ],
+      "summary_zh": "DeepSeek 开源的高性能分布式文件系统，专为 AI 训练与推理 KVCache 优化"
+    }
+  },
+  "repo:MengTo/Skills": {
+    "cached_at": "2026-12-21T14:30:13.711491+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "LLM"
+      ],
+      "summary_zh": "面向设计师与开发者的 Agent skills，适配 Codex、Claude 与 Cursor"
+    }
+  },
+  "repo:lcy362/agnes-video-generator": {
+    "cached_at": "2026-12-21T14:30:13.711493+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Multimodal"
+      ],
+      "summary_zh": "开源自托管 AI 视频生成器，支持文本/图像成片与免费 TTS 配音字幕"
+    }
+  },
+  "repo:wilsonfreitas/awesome-quant": {
+    "cached_at": "2026-12-21T14:30:13.711495+00:00",
+    "data": {
+      "is_ai": false,
+      "ai_tags": [],
+      "summary_zh": "精选量化金融（Quant）领域相关库、包和资源的 Awesome 清单"
+    }
+  },
+  "repo:NVIDIA/NOCA": {
+    "cached_at": "2026-12-21T14:30:13.711498+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent"
+      ],
+      "summary_zh": "NVIDIA 开源的计算机使用 Agent，支持桌面、浏览器及终端工作流自动化"
+    }
+  },
+  "repo:microsoft/agent-governance-toolkit": {
+    "cached_at": "2026-12-21T14:30:13.711500+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "Security"
+      ],
+      "summary_zh": "微软开源的 AI Agent 治理工具包，覆盖 OWASP Top 10 安全与沙箱策略"
+    }
+  },
+  "repo:jamiepine/voicebox": {
+    "cached_at": "2026-12-21T14:30:13.711502+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Multimodal"
+      ],
+      "summary_zh": "基于 Qwen3-TTS 与 Whisper 的开源 AI 语音工作站，支持声音克隆与听写"
+    }
+  },
+  "repo:invoke-ai/InvokeAI": {
+    "cached_at": "2026-12-21T14:30:13.711504+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Multimodal"
+      ],
+      "summary_zh": "基于潜在扩散模型的开源专业级图像与视频生成创意引擎及 WebUI"
+    }
+  },
+  "repo:anthropics/claude-code": {
+    "cached_at": "2026-12-21T14:30:13.711506+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "LLM"
+      ],
+      "summary_zh": "Anthropic 推出的终端 Agentic 编程助手，通过自然语言执行代码与 Git 流"
+    }
+  },
+  "repo:Bennettxai/FounderOS": {
+    "cached_at": "2026-12-21T14:30:13.711508+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent"
+      ],
+      "summary_zh": "面向单人企业家的开源控制中心，通过 AI Agent 协作管理各部门业务与知识库"
+    }
+  },
+  "repo:can1357/oh-my-pi": {
+    "cached_at": "2026-12-21T14:30:13.711510+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "LLM"
+      ],
+      "summary_zh": "深度集成 IDE 交互的终端 AI 编程 Agent，基于 Bun 与 Claude 构建"
+    }
+  },
+  "repo:apache/maka": {
+    "cached_at": "2026-12-21T14:30:13.711513+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "Infra"
+      ],
+      "summary_zh": "Apache 孵化的高性能 Rust Agent 工作区，利用事件溯源完整记录操作历程"
+    }
+  },
+  "repo:zeroclaw-labs/zeroclaw": {
+    "cached_at": "2026-12-21T14:30:13.711515+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "Infra"
+      ],
+      "summary_zh": "Rust 编写的轻量全自主 AI 个人助理基础设施，支持跨平台即时部署与替换"
+    }
+  },
+  "repo:henjicc/say-it": {
+    "cached_at": "2026-12-21T14:30:13.711517+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Multimodal",
+        "LLM"
+      ],
+      "summary_zh": "基于 Rust 的开源跨平台 AI 语音听写润色工具，支持本地离线与屏幕交互"
+    }
+  },
+  "repo:ollama/ollama": {
+    "cached_at": "2026-12-21T14:30:13.711519+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "LLM",
+        "Inference"
+      ],
+      "summary_zh": "极简本地大模型运行与推理工具，支持 DeepSeek、Llama 等各类开源模型"
+    }
+  },
+  "repo:experientiallabs/experiential": {
+    "cached_at": "2026-12-21T14:30:16.924949+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "LLM",
+        "Infra"
+      ],
+      "summary_zh": "开源零加价模型网关，根据流量优化成本、推荐模型并训练专属大模型。"
+    }
+  },
+  "repo:SirilLM/siri-llm": {
+    "cached_at": "2026-12-21T14:30:16.924961+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "LLM",
+        "Agent"
+      ],
+      "summary_zh": "将苹果 Siri 的通用问答与画图功能无缝接入自定义大语言模型。"
+    }
+  },
+  "news:9935b53850acd722": {
+    "cached_at": "2026-12-21T14:30:34.966598+00:00",
+    "data": {
+      "category": "industry",
+      "title_zh": "OpenAI 推出 Voyager 计划，开放前沿 AI 能力访问",
+      "summary_zh": "OpenAI 推出 Voyager 计划，为企业与研究人员开放下一代前沿 AI 能力，以助力解决长期难题并实现技术突破。",
+      "tags": [
+        "OpenAI",
+        "Voyager",
+        "生态计划"
+      ]
+    }
+  },
+  "news:446ffdd3202a17c5": {
+    "cached_at": "2026-12-21T14:30:34.966610+00:00",
+    "data": {
+      "category": "breakthrough",
+      "title_zh": "物理学家借助 GPT-Ada 推进宇宙学与标准模型计算难题",
+      "summary_zh": "最新预印本论文显示，物理学家利用 GPT-Ada 成功建模宇宙加速膨胀，并大幅推进了粒子物理标准模型的实时模拟。",
+      "tags": [
+        "GPT-Ada",
+        "AI科研",
+        "科学计算"
+      ]
+    }
+  },
+  "news:7686e777aa8296aa": {
+    "cached_at": "2026-12-21T14:30:34.966614+00:00",
+    "data": {
+      "category": "industry",
+      "title_zh": "OpenAI 探索游戏开发新范式：两周内基于 GPT-Ada 构建两款游戏",
+      "summary_zh": "OpenAI 展示了借助 GPT-Ada 在两周内完成两款游戏开发的成果，验证了生成式 AI 在游戏快速原型制作中的落地能力。",
+      "tags": [
+        "GPT-Ada",
+        "游戏开发",
+        "应用落地"
+      ]
+    }
   }
 }
