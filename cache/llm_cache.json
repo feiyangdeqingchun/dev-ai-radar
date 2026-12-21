@@ -4177,5 +4177,24 @@
       ],
       "summary_zh": "支持长时运行与自我迭代的开源自主多智能体框架，兼容 MCP 规范"
     }
+  },
+  "repo:ChipBeeRegister/Lossless-Scaling-2026": {
+    "cached_at": "2026-12-21T04:28:33.578309+00:00",
+    "data": {
+      "is_ai": false,
+      "ai_tags": [],
+      "summary_zh": "支持多格式与算法的高保真跨平台图像及视频无损缩放应用。"
+    }
+  },
+  "repo:Bndrwe/bob": {
+    "cached_at": "2026-12-21T04:28:33.578324+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "Multimodal"
+      ],
+      "summary_zh": "面向 AI Agent 的单文件零依赖 3D 建模、光照与路径追踪工具。"
+    }
   }
 }
