@@ -4444,5 +4444,63 @@
         "应用落地"
       ]
     }
+  },
+  "repo:GuangYiDing/OPPO-Pad-Mini-macOS-Release": {
+    "cached_at": "2026-12-22T00:09:36.851864+00:00",
+    "data": {
+      "is_ai": false,
+      "ai_tags": [],
+      "summary_zh": "为 OPPO Pad Mini 打造的原生 macOS 启动镜像与双系统触控引导方案。"
+    }
+  },
+  "repo:stencil-hq/tern": {
+    "cached_at": "2026-12-22T00:09:36.851881+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "Infra"
+      ],
+      "summary_zh": "Rust 编写的 GPU 渲染终端仿真器，深度集成工作区与 AI Agent 能力。"
+    }
+  },
+  "news:67626c11204e8ab4": {
+    "cached_at": "2026-12-22T00:09:47.766419+00:00",
+    "data": {
+      "category": "breakthrough",
+      "title_zh": "借助 DFlash2 投机解码，LFM3 在笔电与手机端推理加速高达 4.5 倍",
+      "summary_zh": "通过引入 DFlash2 投机采样草稿模型，LFM3 成功在笔记本和智能手机等端侧设备上实现了最高 4.5 倍的推理加速。",
+      "tags": [
+        "端侧AI",
+        "投机解码",
+        "LFM3"
+      ]
+    }
+  },
+  "news:52890464b930b8e6": {
+    "cached_at": "2026-12-22T00:09:47.766432+00:00",
+    "data": {
+      "category": "breakthrough",
+      "title_zh": "从提示词到动作：基于 Isaac Sim 与 Jetson Orin Nano 的 Microduck 智能体控制",
+      "summary_zh": "结合 Isaac Sim 仿真平台与 Jetson Orin Nano 硬件，实现了基于自然语言提示驱动 Microduck 机器人执行动作的具身智能控制。",
+      "tags": [
+        "具身智能",
+        "Isaac Sim",
+        "机器人"
+      ]
+    }
+  },
+  "news:7bcfd617ed679f32": {
+    "cached_at": "2026-12-22T00:09:47.766435+00:00",
+    "data": {
+      "category": "model",
+      "title_zh": "OpenAI 发布网络安全专精模型 GPT-6.2 Cyber",
+      "summary_zh": "OpenAI 推出面向漏洞挖掘与二进制逆向工程的专用模型 GPT-6.2 Cyber，并率先向 Daybreak Red 用户开放测试。",
+      "tags": [
+        "OpenAI",
+        "网络安全",
+        "大模型"
+      ]
+    }
   }
 }
