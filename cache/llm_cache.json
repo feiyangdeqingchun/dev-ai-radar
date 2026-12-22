@@ -4502,5 +4502,351 @@
         "大模型"
       ]
     }
+  },
+  "repo:google/skills": {
+    "cached_at": "2026-12-22T13:38:47.458557+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent"
+      ],
+      "summary_zh": "面向 Google 产品和技术的 Agent Skills 扩展库。"
+    }
+  },
+  "repo:alibaba/open-code-review": {
+    "cached_at": "2026-12-22T13:38:47.458571+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "LLM"
+      ],
+      "summary_zh": "阿里开源结合确定性流水线与 LLM Agent 的精准代码审查工具。"
+    }
+  },
+  "repo:twbs/bootstrap": {
+    "cached_at": "2026-12-22T13:38:47.458574+00:00",
+    "data": {
+      "is_ai": false,
+      "ai_tags": [],
+      "summary_zh": "流行的响应式、移动优先的前端 HTML/CSS/JS 框架。"
+    }
+  },
+  "repo:nextlevelbuilder/ui-ux-pro-max-skill": {
+    "cached_at": "2026-12-22T13:38:47.458578+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent"
+      ],
+      "summary_zh": "适配 Claude 与 Cursor 的多平台专业 UI/UX 设计智能技能库。"
+    }
+  },
+  "repo:Jakubantalik/transitions.dev": {
+    "cached_at": "2026-12-22T13:38:47.458582+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent"
+      ],
+      "summary_zh": "提供 43+ 精选动效转换的 UI 动效 Agent 技能库。"
+    }
+  },
+  "repo:vitejs/vite": {
+    "cached_at": "2026-12-22T13:38:47.458584+00:00",
+    "data": {
+      "is_ai": false,
+      "ai_tags": [],
+      "summary_zh": "基于原生 ESM 和 Rollup 的现代轻量前端构建与开发工具。"
+    }
+  },
+  "repo:hacksider/Deep-Live-Cam": {
+    "cached_at": "2026-12-22T13:38:47.458586+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Multimodal"
+      ],
+      "summary_zh": "仅需单张图片即可实现实时摄像头换脸与一键视频换脸的 AI 工具。"
+    }
+  },
+  "repo:sirkirby/unifi-mcp": {
+    "cached_at": "2026-12-22T13:38:47.458589+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent"
+      ],
+      "summary_zh": "适用于 UniFi 系列网络与安防应用套件的 MCP 服务器与 API。"
+    }
+  },
+  "repo:NVIDIA/TensorRT-LLM": {
+    "cached_at": "2026-12-22T13:38:47.458591+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Inference",
+        "LLM"
+      ],
+      "summary_zh": "NVIDIA 官方优化的大语言模型 GPU 高性能推理加速框架。"
+    }
+  },
+  "repo:QwenLM/Qwen3-TTS": {
+    "cached_at": "2026-12-22T13:38:47.458593+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Multimodal"
+      ],
+      "summary_zh": "通义开源 TTS 模型，支持流式高表现力语音合成与声音复刻。"
+    }
+  },
+  "repo:MDX-Tom/gpt-instruct": {
+    "cached_at": "2026-12-22T13:38:47.458596+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "LLM"
+      ],
+      "summary_zh": "针对 GPT 系列模型的 Codex 破甲（Jailbreak）提示词与测试包。"
+    }
+  },
+  "repo:usestrix/strix": {
+    "cached_at": "2026-12-22T13:38:47.458598+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent"
+      ],
+      "summary_zh": "用于自动发现并修复应用安全漏洞的开源 AI 渗透测试智能体工具。"
+    }
+  },
+  "repo:K-Dense-AI/scientific-agent-skills": {
+    "cached_at": "2026-12-22T13:38:47.458601+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent"
+      ],
+      "summary_zh": "赋能 AI 智能体科研能力的科学技能库，覆盖生物与药物发现等多学科。"
+    }
+  },
+  "repo:tianma-if/edgeever": {
+    "cached_at": "2026-12-22T13:38:47.458603+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "RAG"
+      ],
+      "summary_zh": "支持 MCP 与富文本的 AI 原生笔记工具，可无缝平替 Notion。"
+    }
+  },
+  "repo:chatfire-AI/huobao-drama": {
+    "cached_at": "2026-12-22T13:38:47.458605+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Multimodal",
+        "Agent"
+      ],
+      "summary_zh": "一句话生成短剧的 AI 平台，实现剧本到视频成片的全流程自动化。"
+    }
+  },
+  "repo:vercel-labs/skills": {
+    "cached_at": "2026-12-22T13:38:47.458608+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent"
+      ],
+      "summary_zh": "Vercel 推出的开源通用 Agent Skills CLI 工具链。"
+    }
+  },
+  "repo:sansan0/TrendRadar": {
+    "cached_at": "2026-12-22T13:38:47.458610+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "LLM"
+      ],
+      "summary_zh": "多平台热点聚合与舆情监控助手，集成 MCP 架构与 AI 智能筛选。"
+    }
+  },
+  "repo:brijr/gui": {
+    "cached_at": "2026-12-22T13:38:47.458613+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent"
+      ],
+      "summary_zh": "借助专属 AI Agents 驱动与构建真实 UI 界面的设计开发工具。"
+    }
+  },
+  "repo:colbymchenry/codegraph": {
+    "cached_at": "2026-12-22T13:38:55.671366+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "RAG",
+        "Agent"
+      ],
+      "summary_zh": "本地预索引代码知识图谱，随代码变动自动同步，为各 AI Agent 降低 Token 消耗。"
+    }
+  },
+  "repo:ZSeven-W/op-studio": {
+    "cached_at": "2026-12-22T13:38:55.671378+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "Multimodal"
+      ],
+      "summary_zh": "基于 Rust 的开源 AI 原生设计编辑器，内置 MCP 服务，支持矢量与 3D 场景导出。"
+    }
+  },
+  "news:8d12fe1fc95325c9": {
+    "cached_at": "2026-12-22T13:39:10.825017+00:00",
+    "data": {
+      "category": "industry",
+      "title_zh": "Hebbia 采用 GPT-6.3 使财务复杂推理步骤减少 40%",
+      "summary_zh": "Hebbia 接入 GPT-6.3 Astra，帮助交易团队减少 40% 的数值整合步骤，加速核心决策分析。",
+      "tags": [
+        "GPT-6.3",
+        "Hebbia",
+        "金融AI"
+      ]
+    }
+  },
+  "news:4b823018b467a39f": {
+    "cached_at": "2026-12-22T13:39:10.825029+00:00",
+    "data": {
+      "category": "breakthrough",
+      "title_zh": "自管理智能体团队实现群体智能协作",
+      "summary_zh": "提出让多智能体团队自主组织协调的新范式，摆脱单一设计者调度限制，以更低成本实现群体智能。",
+      "tags": [
+        "Multi-Agent",
+        "群体智能",
+        "LLM"
+      ]
+    }
+  },
+  "news:b2fbe178f945bf8f": {
+    "cached_at": "2026-12-22T13:39:10.825033+00:00",
+    "data": {
+      "category": "breakthrough",
+      "title_zh": "CoSiT：用于机械臂操作的真机-仿真-真机闭环框架",
+      "summary_zh": "提出 CoSiT 框架，通过在仿真环境中演化策略并利用试验记录部署至真机，解决真机试错成本高昂难题。",
+      "tags": [
+        "具身智能",
+        "Sim2Real",
+        "机器人操作"
+      ]
+    }
+  },
+  "news:b1976566a44381e1": {
+    "cached_at": "2026-12-22T13:39:10.825035+00:00",
+    "data": {
+      "category": "breakthrough",
+      "title_zh": "Keep Moving, Robot：消除视觉语言模型端到端控制停顿",
+      "summary_zh": "针对视觉语言模型控制机器人时同步等待导致的运动停顿问题，提出更流畅连续的动作生成机制。",
+      "tags": [
+        "VLM",
+        "具身智能",
+        "机器人控制"
+      ]
+    }
+  },
+  "news:0442353d36157576": {
+    "cached_at": "2026-12-22T13:39:10.825038+00:00",
+    "data": {
+      "category": "breakthrough",
+      "title_zh": "Ichnia：面向医学深度研究的自主 Agent 框架",
+      "summary_zh": "推出医学深度研究智能体 Ichnia，能够评估医学证据强度并在发现新成果时更新临床建议。",
+      "tags": [
+        "AI医疗",
+        "Deep Research",
+        "智能体"
+      ]
+    }
+  },
+  "news:8572c120d7268e1b": {
+    "cached_at": "2026-12-22T13:39:10.825041+00:00",
+    "data": {
+      "category": "breakthrough",
+      "title_zh": "LLScenes：基于真实扫描的可编辑三维场景数据集",
+      "summary_zh": "发布 LLScenes 数据集，包含 2000 个高保真可编辑 3D 室内外场景，专为物理仿真与具身交互设计。",
+      "tags": [
+        "3D重建",
+        "数据集",
+        "物理仿真"
+      ]
+    }
+  },
+  "news:250b85cb1d27887d": {
+    "cached_at": "2026-12-22T13:39:10.825044+00:00",
+    "data": {
+      "category": "breakthrough",
+      "title_zh": "RealQ-Bench：自主量子实验室 AI 智能体评估基准",
+      "summary_zh": "推出 RealQ-Bench，系统评估 AI Agent 在电路设计与基于实验噪声数据推断物理参数的核心能力。",
+      "tags": [
+        "量子计算",
+        "Benchmark",
+        "AI Agent"
+      ]
+    }
+  },
+  "news:fcd6625b4ab1aa41": {
+    "cached_at": "2026-12-22T13:39:10.825046+00:00",
+    "data": {
+      "category": "breakthrough",
+      "title_zh": "ProgramBench Pro：评估代码智能体从零构建真实 GUI 应用能力",
+      "summary_zh": "提出 ProgramBench Pro 基准，测试编程智能体独立黑盒重构真实桌面 GUI 应用的端到端能力。",
+      "tags": [
+        "代码智能体",
+        "GUI开发",
+        "基准评测"
+      ]
+    }
+  },
+  "news:eb7fda8d7d1b6b26": {
+    "cached_at": "2026-12-22T13:39:10.825049+00:00",
+    "data": {
+      "category": "breakthrough",
+      "title_zh": "Datum：原生机器人控制视觉语言模型的强基线方案",
+      "summary_zh": "提出开源 VLM 机器然后训练基准 Datum，通过后训练技术实现无需大量真机微调的高性能指令控制。",
+      "tags": [
+        "具身智能",
+        "VLM",
+        "强化学习"
+      ]
+    }
+  },
+  "news:03e50285ed41af3f": {
+    "cached_at": "2026-12-22T13:39:10.825051+00:00",
+    "data": {
+      "category": "breakthrough",
+      "title_zh": "SyncStream：低步数实时双视角视频流生成模型",
+      "summary_zh": "推出 SyncStream 隐式扩散模型，单网络仅需 4 步去噪即可流式生成同步双视角视频，首帧仅需 1 秒。",
+      "tags": [
+        "视频生成",
+        "多视角视频",
+        "扩散模型"
+      ]
+    }
+  },
+  "news:dd9d09adc6c7cc4d": {
+    "cached_at": "2026-12-22T13:39:10.825054+00:00",
+    "data": {
+      "category": "breakthrough",
+      "title_zh": "Hidden Positives：揭示代码检索评测严重低估模型能力的系统性缺陷",
+      "summary_zh": "发现代码检索基准常将有效替代实现错判为负样本，导致现有评测严重低估代码嵌入模型的实际质量。",
+      "tags": [
+        "代码检索",
+        "文本嵌入",
+        "评测基准"
+      ]
+    }
   }
 }
