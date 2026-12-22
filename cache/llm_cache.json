@@ -4848,5 +4848,98 @@
         "评测基准"
       ]
     }
+  },
+  "repo:jingyaogong/minimind": {
+    "cached_at": "2026-12-22T22:49:51.722892+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "LLM"
+      ],
+      "summary_zh": "轻量级极简模型实践，支持在 2 小时内从零预训练并微调 64M LLM。"
+    }
+  },
+  "repo:t8y2/motty": {
+    "cached_at": "2026-12-22T22:49:51.722906+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent"
+      ],
+      "summary_zh": "基于 Go 的原生远程管理桌面端，无 Webview 并集成 MCP AI 助手。"
+    }
+  },
+  "repo:21ar/open-ui": {
+    "cached_at": "2026-12-22T22:49:51.722911+00:00",
+    "data": {
+      "is_ai": false,
+      "ai_tags": [],
+      "summary_zh": "基于 Swift 编写的开源 UI 界面组件库或前端交互工具。"
+    }
+  },
+  "news:485b3725f878d0a2": {
+    "cached_at": "2026-12-22T22:49:58.387371+00:00",
+    "data": {
+      "category": "model",
+      "title_zh": "OpenAI 推出面向金融服务的 ChatGPT，集成 GPT-6.3 Astra",
+      "summary_zh": "OpenAI 升级金融版 ChatGPT，搭载 GPT-6.3 Astra，强化了财务推理、金融检索、公司筛选工具及数据覆盖能力。",
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "金融科技"
+      ]
+    }
+  },
+  "news:405742c61e44c0a9": {
+    "cached_at": "2026-12-22T22:49:58.387384+00:00",
+    "data": {
+      "category": "breakthrough",
+      "title_zh": "Google DeepMind 为 AI Agent 引入实时安全监管系统",
+      "summary_zh": "Google DeepMind 披露内置安全监管 Agent 的初步评估结果，旨在实现对 AI Agent 行为的实时监督与安全管控。",
+      "tags": [
+        "Google DeepMind",
+        "AI Agent",
+        "安全监管"
+      ]
+    }
+  },
+  "news:bcb138e2775990be": {
+    "cached_at": "2026-12-22T22:49:58.387388+00:00",
+    "data": {
+      "category": "industry",
+      "title_zh": "OpenAI 更新安全用例评估方案以指导模型训练启停",
+      "summary_zh": "OpenAI 详述其基于安全用例评估对齐、控制和监控指标的决策机制，用以确定模型训练的启动与暂停时机。",
+      "tags": [
+        "OpenAI",
+        "AI安全",
+        "模型训练"
+      ]
+    }
+  },
+  "news:f0d10c2831494cc6": {
+    "cached_at": "2026-12-22T22:49:58.387391+00:00",
+    "data": {
+      "category": "industry",
+      "title_zh": "OpenAI 在多伦多设立加拿大办事处并启动本地招聘",
+      "summary_zh": "OpenAI 宣布在多伦多开设加拿大办事处，进一步扩大本地招聘，并展示加拿大企业应用 AI 处理库存和财务的成果。",
+      "tags": [
+        "OpenAI",
+        "全球化",
+        "行业动态"
+      ]
+    }
+  },
+  "news:f577aecdc9728abe": {
+    "cached_at": "2026-12-22T22:49:58.387394+00:00",
+    "data": {
+      "category": "breakthrough",
+      "title_zh": "INTELLECT-4：面向长程 Agent 任务的 284B MoE 基础模型",
+      "summary_zh": "基于 DeepSeek-V4-Flash-Base 后训练构建的 284B MoE 模型，协同设计数据与 RL 环境以增强长程任务表现。",
+      "tags": [
+        "开源模型",
+        "MoE",
+        "AI Agent"
+      ]
+    }
   }
 }
