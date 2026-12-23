@@ -4941,5 +4941,104 @@
         "AI Agent"
       ]
     }
+  },
+  "repo:emberian/swarmholler": {
+    "cached_at": "2026-12-23T05:07:11.475240+00:00",
+    "data": {
+      "is_ai": false,
+      "ai_tags": [],
+      "summary_zh": "支持离线检索Anna's Archive等图书论文目录，并通过BitTorrent或DOI下载"
+    }
+  },
+  "news:5d1e51019c3d7700": {
+    "cached_at": "2026-12-23T05:07:20.538713+00:00",
+    "data": {
+      "category": "breakthrough",
+      "title_zh": "研究表明循环机制可提升大语言模型的自我评估能力",
+      "summary_zh": "研究提出利用循环大模型（Looped LLMs）增加推理计算量，避免显式推理内容的干扰，从而有效改善模型过度自信并提升自评准确率。",
+      "tags": [
+        "LLM",
+        "自我评估",
+        "Looped Transformer"
+      ]
+    }
+  },
+  "news:0a1bb70d7396c400": {
+    "cached_at": "2026-12-23T05:07:20.538729+00:00",
+    "data": {
+      "category": "breakthrough",
+      "title_zh": "MiniSkydive：开源全双工实时电脑操作与交互智能体",
+      "summary_zh": "针对传统计算机操作智能体响应迟缓问题，该研究推出开源全双工智能体MiniSkydive，实现了实时桌面人机交互与操作协作。",
+      "tags": [
+        "CUA",
+        "全双工",
+        "桌面智能体"
+      ]
+    }
+  },
+  "news:c34ebc92c1bbbf92": {
+    "cached_at": "2026-12-23T05:07:20.538733+00:00",
+    "data": {
+      "category": "breakthrough",
+      "title_zh": "SIMON：面向人形机器人的智能体自提升运动合成框架",
+      "summary_zh": "研究提出SIMON框架，利用代码智能体的推理与工具调用能力，结合运动学比对与物理执行反馈，实现人形机器人全身运动合成的自主迭代。",
+      "tags": [
+        "人形机器人",
+        "具身智能",
+        "运动控制"
+      ]
+    }
+  },
+  "news:b7a446251e6e63a3": {
+    "cached_at": "2026-12-23T05:07:20.538737+00:00",
+    "data": {
+      "category": "breakthrough",
+      "title_zh": "StrideKV：通过周期性复用检索KV Cache加速长上下文批处理解码",
+      "summary_zh": "针对长上下文解码中反复检索KV Cache耗时严重的问题，StrideKV提出周期性复用策略，显著降低CPU-GPU传输开销并提升推理效率。",
+      "tags": [
+        "KV Cache",
+        "长上下文",
+        "推理加速"
+      ]
+    }
+  },
+  "news:ef8005758d23a53a": {
+    "cached_at": "2026-12-23T05:07:20.538740+00:00",
+    "data": {
+      "category": "breakthrough",
+      "title_zh": "OmegaLoop：探索语言模型中可扩展的深度循环架构",
+      "summary_zh": "针对循环Transformer扩展性不足问题，OmegaLoop深入探究迭代深度作为Scaling维度的可行性，旨在不增参数量下高效提升模型有效深度。",
+      "tags": [
+        "Looped Transformer",
+        "模型架构",
+        "模型扩展"
+      ]
+    }
+  },
+  "news:d8466060198af1e0": {
+    "cached_at": "2026-12-23T05:07:20.538744+00:00",
+    "data": {
+      "category": "breakthrough",
+      "title_zh": "SciDet-Bench：学术写作中AI生成文本检测的全新基准",
+      "summary_zh": "针对人机协作模糊学术写作边界的挑战，SciDet-Bench构建了涵盖生成与润色场景的评估基准，系统测试学术AI文本检测工具的泛化能力。",
+      "tags": [
+        "AI文本检测",
+        "学术写作",
+        "基准测试"
+      ]
+    }
+  },
+  "news:9a912f6b2d6143f5": {
+    "cached_at": "2026-12-23T05:07:20.538748+00:00",
+    "data": {
+      "category": "breakthrough",
+      "title_zh": "评估具身AI在自主科学实验中的进展与执行能力",
+      "summary_zh": "研究探讨了连接计算智能体与自动化实验室的路径，构建评估体系以衡量具身智能体执行科学实验协议并产出关键证据的能力。",
+      "tags": [
+        "具身智能",
+        "AI for Science",
+        "自动化实验室"
+      ]
+    }
   }
 }
