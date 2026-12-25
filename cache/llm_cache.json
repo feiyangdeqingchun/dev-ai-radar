@@ -1,62 +1,4 @@
 {
-  "repo:lymvista/DeskDive": {
-    "cached_at": "2026-12-18T04:21:36.010349+00:00",
-    "data": {
-      "is_ai": true,
-      "ai_tags": [
-        "Agent",
-        "Multimodal"
-      ],
-      "summary_zh": "基于 Rust 的轻量桌面 Agent，实现超低延迟捕获并支持 MCP 协议与主流大模型。"
-    }
-  },
-  "repo:lostfnm/hotd0g": {
-    "cached_at": "2026-12-18T04:21:36.010365+00:00",
-    "data": {
-      "is_ai": false,
-      "ai_tags": [],
-      "summary_zh": "Objective-C 编写的个人开源项目，仓库暂未提供详细功能描述。"
-    }
-  },
-  "news:2a314de7e8671607": {
-    "cached_at": "2026-12-18T04:21:42.071448+00:00",
-    "data": {
-      "category": "model",
-      "title_zh": "微调 NVIDIA Nemotron 3.5 实现智能体间的模型移交决策",
-      "summary_zh": "探索微调 NVIDIA Nemotron 3.5 决策模型，以优化多智能体系统中任务移交与协作决策的准确性与效率。",
-      "tags": [
-        "Nemotron 3.5",
-        "Multi-Agent",
-        "模型微调"
-      ]
-    }
-  },
-  "news:0163ac1a9db85430": {
-    "cached_at": "2026-12-18T04:21:42.071461+00:00",
-    "data": {
-      "category": "breakthrough",
-      "title_zh": "COOK-E：面向长程厨房任务的人机协作具身智能框架",
-      "summary_zh": "提出 COOK-E 基准与策略，超越单人任务，系统评估机器人在长程复杂厨房场景中的操作、规划、实时沟通与人机协作能力。",
-      "tags": [
-        "具身智能",
-        "人机协作",
-        "机器人"
-      ]
-    }
-  },
-  "news:c6a71f8f101da98f": {
-    "cached_at": "2026-12-18T04:21:42.071466+00:00",
-    "data": {
-      "category": "breakthrough",
-      "title_zh": "RoVeRSI：利用批处理数据流中噪声反馈的滚动验证递归自改进框架",
-      "summary_zh": "提出 RoVeRSI 框架，通过滚动验证机制从带噪声的数据流反馈中实现递归自改进，适应工业动态环境并降低人工干预。",
-      "tags": [
-        "自我改进",
-        "AI智能体",
-        "数据流"
-      ]
-    }
-  },
   "repo:php/php-src": {
     "cached_at": "2026-12-18T12:09:23.413334+00:00",
     "data": {
@@ -4011,6 +3953,56 @@
         "后训练",
         "知识遗忘",
         "LLM"
+      ]
+    }
+  },
+  "repo:lymvista/DeskDive": {
+    "cached_at": "2026-12-25T04:58:31.186424+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "Multimodal"
+      ],
+      "summary_zh": "基于Rust的原生轻量级桌面Agent，支持低延迟截屏、全模型兼容与MCP协议。"
+    }
+  },
+  "news:efb4897a715f90d0": {
+    "cached_at": "2026-12-25T04:58:37.020173+00:00",
+    "data": {
+      "category": "breakthrough",
+      "title_zh": "组织级 AGI：从自主智能体迈向自演化组织",
+      "summary_zh": "探讨从单智能体走向多角色、共享记忆与规则的自演化组织架构，打破独立智能体能力局限以应对复杂协作任务。",
+      "tags": [
+        "多智能体",
+        "AGI",
+        "组织架构"
+      ]
+    }
+  },
+  "news:67add4cb3d5d93fa": {
+    "cached_at": "2026-12-25T04:58:37.020186+00:00",
+    "data": {
+      "category": "breakthrough",
+      "title_zh": "WorldVerse：支持任意多视角组合与遍历的生成式世界模型",
+      "summary_zh": "提出 WorldVerse 模型，将稀疏观测转化为连贯 3D 世界，兼顾视角灵活性与路径平滑性，解决漫游计算冗余问题。",
+      "tags": [
+        "世界模型",
+        "3D生成",
+        "多视角合成"
+      ]
+    }
+  },
+  "news:64c23dc528c6f988": {
+    "cached_at": "2026-12-25T04:58:37.020190+00:00",
+    "data": {
+      "category": "breakthrough",
+      "title_zh": "Memory as Program：将智能体历史经验作为可执行程序运行",
+      "summary_zh": "提出将记忆转化为可执行代码而非仅作上下文参考，提升智能体在复杂决策中利用历史经验的确定性与执行效率。",
+      "tags": [
+        "智能体记忆",
+        "LLM Agent",
+        "程序合成"
       ]
     }
   }
