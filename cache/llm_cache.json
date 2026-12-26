@@ -3967,5 +3967,24 @@
       ],
       "summary_zh": "精通LLM大模型工程实战教程配套代码库，涵盖提示工程、Agent与微调。"
     }
+  },
+  "repo:anomalyco/bloodshot": {
+    "cached_at": "2026-12-26T21:29:47.863186+00:00",
+    "data": {
+      "is_ai": false,
+      "ai_tags": [],
+      "summary_zh": "用 Blood 语言编写的代码优先（code-first）电影工作室工具。"
+    }
+  },
+  "repo:codeWithNitish01/OpenUltron": {
+    "cached_at": "2026-12-26T21:29:47.863206+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "LLM"
+      ],
+      "summary_zh": "跨 Windows/Android 的开源语音智能体，支持离线运行与设备自动化操作。"
+    }
   }
 }
