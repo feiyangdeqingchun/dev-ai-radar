@@ -1,59 +1,4 @@
 {
-  "repo:jonathanmuller/NoModem": {
-    "cached_at": "2026-12-19T04:16:17.146178+00:00",
-    "data": {
-      "is_ai": false,
-      "ai_tags": [],
-      "summary_zh": "基于ESP32-S3射频实现软件定义LTE，免Modem与SIM卡支持网络通信。"
-    }
-  },
-  "repo:azakhary/humanoit": {
-    "cached_at": "2026-12-19T04:16:17.146192+00:00",
-    "data": {
-      "is_ai": false,
-      "ai_tags": [],
-      "summary_zh": "开源3D角色编辑器，支持人体雕刻、发丝修剪、服装设计与角色动画。"
-    }
-  },
-  "news:5bd559d3620895a8": {
-    "cached_at": "2026-12-19T04:16:24.980038+00:00",
-    "data": {
-      "category": "industry",
-      "title_zh": "财富管理机构借助 ChatGPT 与 Codex 实现业务自动化",
-      "summary_zh": "财富顾问机构运用 AI 自动化处理文书工作并构建定制工具，提前发现潜在问题并优化业务流程。",
-      "tags": [
-        "ChatGPT",
-        "Codex",
-        "金融AI"
-      ]
-    }
-  },
-  "news:cafa28babd98a68f": {
-    "cached_at": "2026-12-19T04:16:24.980052+00:00",
-    "data": {
-      "category": "breakthrough",
-      "title_zh": "Qodo 借助新一代模型提速代码审查并降低 50% Token 消耗",
-      "summary_zh": "模型将代码审查速度提升 1.5 倍并节省半数 Token，同时将用户采纳的 Bug 检出率提高 20%。",
-      "tags": [
-        "代码审查",
-        "Qodo",
-        "LLM优化"
-      ]
-    }
-  },
-  "news:30bc467cf00aa228": {
-    "cached_at": "2026-12-19T04:16:24.980055+00:00",
-    "data": {
-      "category": "breakthrough",
-      "title_zh": "Etched 芯片加速 OpenAI 模型推理，内核性能达理论上限 97%",
-      "summary_zh": "通过在 Etched 芯片上优化定制内核，28 小时内即实现达到预估理论性能上限 97% 的极速推理优化。",
-      "tags": [
-        "AI芯片",
-        "模型推理",
-        "Etched"
-      ]
-    }
-  },
   "repo:google/GNM": {
     "cached_at": "2026-12-19T11:38:21.147671+00:00",
     "data": {
@@ -3950,6 +3895,62 @@
         "LLM"
       ],
       "summary_zh": "Anthropic 出品的 Rust 基础设施工具库，赋能大模型工程与生态系统。"
+    }
+  },
+  "repo:chrisryugj/kordoc": {
+    "cached_at": "2026-12-26T04:57:03.406473+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "LLM",
+        "RAG"
+      ],
+      "summary_zh": "韩国公文双向转换工具，支持HWP与Markdown互转并提供MCP服务器支持"
+    }
+  },
+  "repo:fursonek/smooth": {
+    "cached_at": "2026-12-26T04:57:03.406488+00:00",
+    "data": {
+      "is_ai": false,
+      "ai_tags": [],
+      "summary_zh": "用Rust编写的Windows 11任务栏、主面板、开始菜单及窗口切换器"
+    }
+  },
+  "repo:cvhris144/uncensored-ai-photo-video-generators": {
+    "cached_at": "2026-12-26T04:57:03.406492+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Multimodal"
+      ],
+      "summary_zh": "成人向无审核AI图像与视频生成器集合，支持自然语音和文本交互"
+    }
+  },
+  "repo:jonathanmuller/NoModem": {
+    "cached_at": "2026-12-26T04:57:03.406495+00:00",
+    "data": {
+      "is_ai": false,
+      "ai_tags": [],
+      "summary_zh": "基于ESP32-S3的软件定义LTE系统，无需调制解调器芯片和实体SIM卡"
+    }
+  },
+  "repo:azakhary/humanoit": {
+    "cached_at": "2026-12-26T04:57:03.406498+00:00",
+    "data": {
+      "is_ai": false,
+      "ai_tags": [],
+      "summary_zh": "开源3D角色编辑器，支持面部雕刻、发丝毛发梳理、服装设计与动画制作"
+    }
+  },
+  "repo:nexu-io/opentv": {
+    "cached_at": "2026-12-26T04:57:03.406501+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "Multimodal"
+      ],
+      "summary_zh": "开源AI短剧与动态漫创作平台，专为编码Agent优化并提供海量模板"
     }
   }
 }
