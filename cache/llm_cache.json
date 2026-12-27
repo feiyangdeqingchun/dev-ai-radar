@@ -4008,5 +4008,230 @@
       ],
       "summary_zh": "NVIDIA Labs 开源的极简 code2video 生成与编码 Agent 框架。"
     }
+  },
+  "repo:openai/whisper": {
+    "cached_at": "2026-12-27T12:48:41.118316+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Multimodal"
+      ],
+      "summary_zh": "OpenAI开源的通用语音识别模型，基于弱监督实现高鲁棒性多语言转录与翻译"
+    }
+  },
+  "repo:HeyPuter/everything": {
+    "cached_at": "2026-12-27T12:48:41.118335+00:00",
+    "data": {
+      "is_ai": false,
+      "ai_tags": [],
+      "summary_zh": "从零开源重写全球主流桌面级软件（如Office、CAD等）的Web应用套件"
+    }
+  },
+  "repo:lusor-ai/lusor": {
+    "cached_at": "2026-12-27T12:48:41.118341+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent"
+      ],
+      "summary_zh": "支持真机云端规模化部署的移动端自动化与Agent执行平台"
+    }
+  },
+  "repo:NVIDIA/warp": {
+    "cached_at": "2026-12-27T12:48:41.118344+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Infra"
+      ],
+      "summary_zh": "NVIDIA面向物理仿真、机器人与机器学习的高性能可微Python GPU计算框架"
+    }
+  },
+  "repo:microsoft/agent-lightning": {
+    "cached_at": "2026-12-27T12:48:41.118348+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "LLM"
+      ],
+      "summary_zh": "微软推出的用于高效训练与优化AI Agent的强化学习框架"
+    }
+  },
+  "repo:fastapi/fastapi": {
+    "cached_at": "2026-12-27T12:48:41.118351+00:00",
+    "data": {
+      "is_ai": false,
+      "ai_tags": [],
+      "summary_zh": "基于标准Python类型提示构建的高性能异步Web API框架"
+    }
+  },
+  "repo:goldmansachs/gs-quant": {
+    "cached_at": "2026-12-27T12:48:41.118353+00:00",
+    "data": {
+      "is_ai": false,
+      "ai_tags": [],
+      "summary_zh": "高盛开源的量化金融与衍生品交易风险管理Python工具包"
+    }
+  },
+  "repo:DenisSergeevitch/ex-ussr-kinship-research": {
+    "cached_at": "2026-12-27T12:48:41.118356+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent"
+      ],
+      "summary_zh": "面向Claude Code等Agent的前苏联历史档案与家谱溯源查询技能"
+    }
+  },
+  "repo:anhao/ai-pose-gallery-zh": {
+    "cached_at": "2026-12-27T12:48:41.118359+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Multimodal"
+      ],
+      "summary_zh": "角色三视图与姿势参考工作台，支持ComfyUI插件与多款生图模型"
+    }
+  },
+  "repo:WhiskeySockets/Baileys": {
+    "cached_at": "2026-12-27T12:48:41.118362+00:00",
+    "data": {
+      "is_ai": false,
+      "ai_tags": [],
+      "summary_zh": "基于WebSocket实现的轻量级全功能WhatsApp Web TypeScript API库"
+    }
+  },
+  "repo:paperclipai/paperclip": {
+    "cached_at": "2026-12-27T12:48:41.118365+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent"
+      ],
+      "summary_zh": "用于企业工作流中统一编排、管理与治理多Agent的开源协作平台"
+    }
+  },
+  "repo:garrytan/gbrain": {
+    "cached_at": "2026-12-27T12:48:41.118367+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "LLM"
+      ],
+      "summary_zh": "为OpenClaw与Hermes构建的个性化决策Agent大脑核心"
+    }
+  },
+  "repo:huggingface/funes": {
+    "cached_at": "2026-12-27T12:48:41.118370+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "RAG"
+      ],
+      "summary_zh": "基于Rust构建的持久化可检索Agent历史会话长程记忆引擎"
+    }
+  },
+  "repo:netbirdio/netbird": {
+    "cached_at": "2026-12-27T12:48:41.118372+00:00",
+    "data": {
+      "is_ai": false,
+      "ai_tags": [],
+      "summary_zh": "基于WireGuard与零信任架构的点对点网状网络安全连接平台"
+    }
+  },
+  "repo:Gentleman-Programming/gentle-ai": {
+    "cached_at": "2026-12-27T12:48:41.118375+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent"
+      ],
+      "summary_zh": "集成MCP服务与持久记忆的多编码Agent配置与协同增强工具"
+    }
+  },
+  "repo:danielmiessler/Fabric": {
+    "cached_at": "2026-12-27T12:48:41.118378+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "LLM"
+      ],
+      "summary_zh": "基于模块化Prompt组件通过AI增强人类工作与生活能力的开源框架"
+    }
+  },
+  "repo:gastownhall/gascity": {
+    "cached_at": "2026-12-27T12:48:41.118380+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent"
+      ],
+      "summary_zh": "专为多Agent协同编码工作流打造的编排SDK与构建工具"
+    }
+  },
+  "repo:vllm-project/aibrix": {
+    "cached_at": "2026-12-27T12:48:41.118383+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Infra",
+        "Inference"
+      ],
+      "summary_zh": "vLLM生态下高性价比、可插拔的生成式AI推理云原生基础设施组件"
+    }
+  },
+  "repo:wagtail/wagtail": {
+    "cached_at": "2026-12-27T12:48:44.592706+00:00",
+    "data": {
+      "is_ai": false,
+      "ai_tags": [],
+      "summary_zh": "基于 Django 的开源 CMS，注重灵活性与优秀的编辑体验。"
+    }
+  },
+  "repo:EKKOLearnAI/ekko-studio": {
+    "cached_at": "2026-12-27T12:48:44.592719+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent"
+      ],
+      "summary_zh": "本地优先的 AI 工作区，支持多 Agent 对话、编程及可视化工作流。"
+    }
+  },
+  "repo:vllm-project/semantic-router": {
+    "cached_at": "2026-12-27T12:48:44.592723+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "LLM",
+        "Infra"
+      ],
+      "summary_zh": "面向大模型和算力的开源可编程决策层与智能语义路由网关。"
+    }
+  },
+  "repo:context-dot-dev/blood-browser": {
+    "cached_at": "2026-12-27T12:48:44.592727+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "Infra"
+      ],
+      "summary_zh": "单文件无头浏览器，原生支持 MCP、Playwright 及多格式提取。"
+    }
+  },
+  "repo:arezoumarita2-spec/ai-image-video-generators-no-filter": {
+    "cached_at": "2026-12-27T12:48:44.592731+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Multimodal"
+      ],
+      "summary_zh": "对比各 AI 图像与视频生成器质量、一致性及成本的工具榜单。"
+    }
   }
 }
