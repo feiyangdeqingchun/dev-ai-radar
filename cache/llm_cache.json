@@ -1,31 +1,4 @@
 {
-  "repo:Anil-matcha/open-skydive": {
-    "cached_at": "2026-12-20T03:58:54.689373+00:00",
-    "data": {
-      "is_ai": true,
-      "ai_tags": [
-        "Agent",
-        "Multimodal"
-      ],
-      "summary_zh": "开源语音与屏幕多模态 Agent，支持通过语音指令自动控制与操作 Mac 桌面。"
-    }
-  },
-  "repo:the-shop/mitnc": {
-    "cached_at": "2026-12-20T03:58:54.689389+00:00",
-    "data": {
-      "is_ai": false,
-      "ai_tags": [],
-      "summary_zh": "基于 MIT 协议修改的开源许可证，禁止 Anthropic 及其产品使用该代码。"
-    }
-  },
-  "repo:petergpt/cpp-3d-styles": {
-    "cached_at": "2026-12-20T03:58:54.689393+00:00",
-    "data": {
-      "is_ai": false,
-      "ai_tags": [],
-      "summary_zh": "提供 630 种动画风格与范例短片的 C++ 3D 渲染与场景适配样式库。"
-    }
-  },
   "repo:1jehuang/jcode": {
     "cached_at": "2026-12-20T16:58:07.446585+00:00",
     "data": {
@@ -3985,6 +3958,55 @@
         "LLM"
       ],
       "summary_zh": "跨 Windows/Android 的开源语音智能体，支持离线运行与设备自动化操作。"
+    }
+  },
+  "repo:mattprusak/autoresearch-genealogy": {
+    "cached_at": "2026-12-27T04:44:39.039090+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "LLM",
+        "Agent"
+      ],
+      "summary_zh": "专为 Claude Code 设计的家谱研究结构化提示词与模板库。"
+    }
+  },
+  "repo:Anil-matcha/open-skydive": {
+    "cached_at": "2026-12-27T04:44:39.039107+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "Multimodal"
+      ],
+      "summary_zh": "开源语音与屏幕 Agent，通过语音指令实现 Mac 桌面自动化操作。"
+    }
+  },
+  "repo:the-shop/mitnc": {
+    "cached_at": "2026-12-27T04:44:39.039111+00:00",
+    "data": {
+      "is_ai": false,
+      "ai_tags": [],
+      "summary_zh": "对所有人宽松但明确禁止 Anthropic 调用的开源许可证文本。"
+    }
+  },
+  "repo:petergpt/cpp-3d-styles": {
+    "cached_at": "2026-12-27T04:44:39.039114+00:00",
+    "data": {
+      "is_ai": false,
+      "ai_tags": [],
+      "summary_zh": "包含 630 种动画风格与多部影片的 C++ 3D 渲染与场景样式库。"
+    }
+  },
+  "repo:NVlabs/nanolize": {
+    "cached_at": "2026-12-27T04:44:39.039116+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "Multimodal"
+      ],
+      "summary_zh": "NVIDIA Labs 开源的极简 code2video 生成与编码 Agent 框架。"
     }
   }
 }
