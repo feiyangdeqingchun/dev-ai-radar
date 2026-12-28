@@ -1,23 +1,4 @@
 {
-  "repo:ChipBeeRegister/Lossless-Scaling-2026": {
-    "cached_at": "2026-12-21T04:28:33.578309+00:00",
-    "data": {
-      "is_ai": false,
-      "ai_tags": [],
-      "summary_zh": "支持多格式与算法的高保真跨平台图像及视频无损缩放应用。"
-    }
-  },
-  "repo:Bndrwe/bob": {
-    "cached_at": "2026-12-21T04:28:33.578324+00:00",
-    "data": {
-      "is_ai": true,
-      "ai_tags": [
-        "Agent",
-        "Multimodal"
-      ],
-      "summary_zh": "面向 AI Agent 的单文件零依赖 3D 建模、光照与路径追踪工具。"
-    }
-  },
   "repo:NVIDIA/garak": {
     "cached_at": "2026-12-21T14:30:13.711469+00:00",
     "data": {
@@ -4082,6 +4063,28 @@
         "AI安全",
         "密码分析"
       ]
+    }
+  },
+  "repo:User-fpj/-NSFW-AI-Image-Video-Generator": {
+    "cached_at": "2026-12-28T05:09:50.367464+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Multimodal",
+        "LLM"
+      ],
+      "summary_zh": "汇总并对比多款 NSFW AI 伴侣、聊天对话及图像视频生成平台的评测指南。"
+    }
+  },
+  "repo:Bndrwe/bob": {
+    "cached_at": "2026-12-28T05:09:50.367479+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "Multimodal"
+      ],
+      "summary_zh": "面向 AI Agent 的轻量级 3D 建模与渲染引擎，单文件零依赖且支持 MCP。"
     }
   }
 }
