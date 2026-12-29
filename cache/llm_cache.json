@@ -1,97 +1,4 @@
 {
-  "repo:jingyaogong/minimind": {
-    "cached_at": "2026-12-22T22:49:51.722892+00:00",
-    "data": {
-      "is_ai": true,
-      "ai_tags": [
-        "LLM"
-      ],
-      "summary_zh": "轻量级极简模型实践，支持在 2 小时内从零预训练并微调 64M LLM。"
-    }
-  },
-  "repo:t8y2/motty": {
-    "cached_at": "2026-12-22T22:49:51.722906+00:00",
-    "data": {
-      "is_ai": true,
-      "ai_tags": [
-        "Agent"
-      ],
-      "summary_zh": "基于 Go 的原生远程管理桌面端，无 Webview 并集成 MCP AI 助手。"
-    }
-  },
-  "repo:21ar/open-ui": {
-    "cached_at": "2026-12-22T22:49:51.722911+00:00",
-    "data": {
-      "is_ai": false,
-      "ai_tags": [],
-      "summary_zh": "基于 Swift 编写的开源 UI 界面组件库或前端交互工具。"
-    }
-  },
-  "news:485b3725f878d0a2": {
-    "cached_at": "2026-12-22T22:49:58.387371+00:00",
-    "data": {
-      "category": "model",
-      "title_zh": "OpenAI 推出面向金融服务的 ChatGPT，集成 GPT-6.3 Astra",
-      "summary_zh": "OpenAI 升级金融版 ChatGPT，搭载 GPT-6.3 Astra，强化了财务推理、金融检索、公司筛选工具及数据覆盖能力。",
-      "tags": [
-        "OpenAI",
-        "ChatGPT",
-        "金融科技"
-      ]
-    }
-  },
-  "news:405742c61e44c0a9": {
-    "cached_at": "2026-12-22T22:49:58.387384+00:00",
-    "data": {
-      "category": "breakthrough",
-      "title_zh": "Google DeepMind 为 AI Agent 引入实时安全监管系统",
-      "summary_zh": "Google DeepMind 披露内置安全监管 Agent 的初步评估结果，旨在实现对 AI Agent 行为的实时监督与安全管控。",
-      "tags": [
-        "Google DeepMind",
-        "AI Agent",
-        "安全监管"
-      ]
-    }
-  },
-  "news:bcb138e2775990be": {
-    "cached_at": "2026-12-22T22:49:58.387388+00:00",
-    "data": {
-      "category": "industry",
-      "title_zh": "OpenAI 更新安全用例评估方案以指导模型训练启停",
-      "summary_zh": "OpenAI 详述其基于安全用例评估对齐、控制和监控指标的决策机制，用以确定模型训练的启动与暂停时机。",
-      "tags": [
-        "OpenAI",
-        "AI安全",
-        "模型训练"
-      ]
-    }
-  },
-  "news:f0d10c2831494cc6": {
-    "cached_at": "2026-12-22T22:49:58.387391+00:00",
-    "data": {
-      "category": "industry",
-      "title_zh": "OpenAI 在多伦多设立加拿大办事处并启动本地招聘",
-      "summary_zh": "OpenAI 宣布在多伦多开设加拿大办事处，进一步扩大本地招聘，并展示加拿大企业应用 AI 处理库存和财务的成果。",
-      "tags": [
-        "OpenAI",
-        "全球化",
-        "行业动态"
-      ]
-    }
-  },
-  "news:f577aecdc9728abe": {
-    "cached_at": "2026-12-22T22:49:58.387394+00:00",
-    "data": {
-      "category": "breakthrough",
-      "title_zh": "INTELLECT-4：面向长程 Agent 任务的 284B MoE 基础模型",
-      "summary_zh": "基于 DeepSeek-V4-Flash-Base 后训练构建的 284B MoE 模型，协同设计数据与 RL 环境以增强长程任务表现。",
-      "tags": [
-        "开源模型",
-        "MoE",
-        "AI Agent"
-      ]
-    }
-  },
   "repo:emberian/swarmholler": {
     "cached_at": "2026-12-23T05:07:11.475240+00:00",
     "data": {
@@ -3939,6 +3846,74 @@
         "DNA语言模型",
         "生物计算",
         "基准测试"
+      ]
+    }
+  },
+  "repo:jingyaogong/minimind": {
+    "cached_at": "2026-12-29T23:12:43.581683+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "LLM"
+      ],
+      "summary_zh": "两小时内单卡从零预训练、微调属于自己的 64M 超轻量 LLM 教学项目。"
+    }
+  },
+  "repo:21ar/open-ui": {
+    "cached_at": "2026-12-29T23:12:43.581697+00:00",
+    "data": {
+      "is_ai": false,
+      "ai_tags": [],
+      "summary_zh": "面向设计与前端的真实 UI 交互动效与设计模式精选指南。"
+    }
+  },
+  "repo:stencil-hq/tern": {
+    "cached_at": "2026-12-29T23:12:43.581701+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "Infra"
+      ],
+      "summary_zh": "基于 Rust 与 GPU 渲染的下一代终端，深度内置 AI Agent 与工作区协作。"
+    }
+  },
+  "news:cb04dd6c7e47a212": {
+    "cached_at": "2026-12-29T23:12:49.374140+00:00",
+    "data": {
+      "category": "breakthrough",
+      "title_zh": "Code2Pref：利用视觉代码构建多模态偏好数据的新范式",
+      "summary_zh": "该研究提出Code2Pref，将视觉代码作为接口生成多模态偏好数据，解决了传统人工反馈标注成本高且监督信号受限的难题。",
+      "tags": [
+        "多模态",
+        "偏好对齐",
+        "Reward Model"
+      ]
+    }
+  },
+  "news:e24fae37824501c5": {
+    "cached_at": "2026-12-29T23:12:49.374152+00:00",
+    "data": {
+      "category": "breakthrough",
+      "title_zh": "C2A-Kernel-Bench：面向CUDA至昇腾迁移的连续算子演进评测基准",
+      "summary_zh": "该研究发布C2A-Kernel-Bench，用于评估跨架构内核迁移与持续演化优化能力，推动自主代码智能体在昇腾适配中的应用。",
+      "tags": [
+        "CUDA迁移",
+        "昇腾",
+        "算子优化"
+      ]
+    }
+  },
+  "news:bab126c5bb8863b5": {
+    "cached_at": "2026-12-29T23:12:49.374156+00:00",
+    "data": {
+      "category": "breakthrough",
+      "title_zh": "GIFGen-Bench：面向图像模型生成GIF动画的评测基准与智能体工作流",
+      "summary_zh": "针对图像模型通过精灵图生成动图缺乏系统评估的问题，该研究推出首个专门评测模型按指令生成连贯GIF的基准与Agent框架。",
+      "tags": [
+        "GIF生成",
+        "评测基准",
+        "智能体"
       ]
     }
   }
