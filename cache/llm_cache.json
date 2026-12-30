@@ -1,103 +1,4 @@
 {
-  "repo:emberian/swarmholler": {
-    "cached_at": "2026-12-23T05:07:11.475240+00:00",
-    "data": {
-      "is_ai": false,
-      "ai_tags": [],
-      "summary_zh": "支持离线检索Anna's Archive等图书论文目录，并通过BitTorrent或DOI下载"
-    }
-  },
-  "news:5d1e51019c3d7700": {
-    "cached_at": "2026-12-23T05:07:20.538713+00:00",
-    "data": {
-      "category": "breakthrough",
-      "title_zh": "研究表明循环机制可提升大语言模型的自我评估能力",
-      "summary_zh": "研究提出利用循环大模型（Looped LLMs）增加推理计算量，避免显式推理内容的干扰，从而有效改善模型过度自信并提升自评准确率。",
-      "tags": [
-        "LLM",
-        "自我评估",
-        "Looped Transformer"
-      ]
-    }
-  },
-  "news:0a1bb70d7396c400": {
-    "cached_at": "2026-12-23T05:07:20.538729+00:00",
-    "data": {
-      "category": "breakthrough",
-      "title_zh": "MiniSkydive：开源全双工实时电脑操作与交互智能体",
-      "summary_zh": "针对传统计算机操作智能体响应迟缓问题，该研究推出开源全双工智能体MiniSkydive，实现了实时桌面人机交互与操作协作。",
-      "tags": [
-        "CUA",
-        "全双工",
-        "桌面智能体"
-      ]
-    }
-  },
-  "news:c34ebc92c1bbbf92": {
-    "cached_at": "2026-12-23T05:07:20.538733+00:00",
-    "data": {
-      "category": "breakthrough",
-      "title_zh": "SIMON：面向人形机器人的智能体自提升运动合成框架",
-      "summary_zh": "研究提出SIMON框架，利用代码智能体的推理与工具调用能力，结合运动学比对与物理执行反馈，实现人形机器人全身运动合成的自主迭代。",
-      "tags": [
-        "人形机器人",
-        "具身智能",
-        "运动控制"
-      ]
-    }
-  },
-  "news:b7a446251e6e63a3": {
-    "cached_at": "2026-12-23T05:07:20.538737+00:00",
-    "data": {
-      "category": "breakthrough",
-      "title_zh": "StrideKV：通过周期性复用检索KV Cache加速长上下文批处理解码",
-      "summary_zh": "针对长上下文解码中反复检索KV Cache耗时严重的问题，StrideKV提出周期性复用策略，显著降低CPU-GPU传输开销并提升推理效率。",
-      "tags": [
-        "KV Cache",
-        "长上下文",
-        "推理加速"
-      ]
-    }
-  },
-  "news:ef8005758d23a53a": {
-    "cached_at": "2026-12-23T05:07:20.538740+00:00",
-    "data": {
-      "category": "breakthrough",
-      "title_zh": "OmegaLoop：探索语言模型中可扩展的深度循环架构",
-      "summary_zh": "针对循环Transformer扩展性不足问题，OmegaLoop深入探究迭代深度作为Scaling维度的可行性，旨在不增参数量下高效提升模型有效深度。",
-      "tags": [
-        "Looped Transformer",
-        "模型架构",
-        "模型扩展"
-      ]
-    }
-  },
-  "news:d8466060198af1e0": {
-    "cached_at": "2026-12-23T05:07:20.538744+00:00",
-    "data": {
-      "category": "breakthrough",
-      "title_zh": "SciDet-Bench：学术写作中AI生成文本检测的全新基准",
-      "summary_zh": "针对人机协作模糊学术写作边界的挑战，SciDet-Bench构建了涵盖生成与润色场景的评估基准，系统测试学术AI文本检测工具的泛化能力。",
-      "tags": [
-        "AI文本检测",
-        "学术写作",
-        "基准测试"
-      ]
-    }
-  },
-  "news:9a912f6b2d6143f5": {
-    "cached_at": "2026-12-23T05:07:20.538748+00:00",
-    "data": {
-      "category": "breakthrough",
-      "title_zh": "评估具身AI在自主科学实验中的进展与执行能力",
-      "summary_zh": "研究探讨了连接计算智能体与自动化实验室的路径，构建评估体系以衡量具身智能体执行科学实验协议并产出关键证据的能力。",
-      "tags": [
-        "具身智能",
-        "AI for Science",
-        "自动化实验室"
-      ]
-    }
-  },
   "repo:codecrafters-io/build-your-own-x": {
     "cached_at": "2026-12-23T13:16:25.380822+00:00",
     "data": {
@@ -3914,6 +3815,66 @@
         "GIF生成",
         "评测基准",
         "智能体"
+      ]
+    }
+  },
+  "repo:zhinea/tinydroid": {
+    "cached_at": "2026-12-30T05:22:22.190477+00:00",
+    "data": {
+      "is_ai": false,
+      "ai_tags": [],
+      "summary_zh": "仅需50MB内存的轻量级Android模拟器，无需虚拟机即可跨平台单进程运行。"
+    }
+  },
+  "news:e3fdcaffa17754aa": {
+    "cached_at": "2026-12-30T05:22:27.972040+00:00",
+    "data": {
+      "category": "breakthrough",
+      "title_zh": "GWM-Elysium-v1：面向实时全双工流式交互的智能体驱动世界模型",
+      "summary_zh": "提出GWM-Elysium-v1，结合智能规划与连续音视频生成，解决实时交互中世界演化推理与感官一致性难题。",
+      "tags": [
+        "世界模型",
+        "实时交互",
+        "流式生成"
+      ]
+    }
+  },
+  "news:f981573ecdac9466": {
+    "cached_at": "2026-12-30T05:22:27.972053+00:00",
+    "data": {
+      "category": "breakthrough",
+      "title_zh": "YiMu：支持多模态实时灵活控制的数字人视频生成框架",
+      "summary_zh": "提出交互式视频生成框架YiMu，能在实时响应多样控制序列的同时保持时序连贯性，赋能虚拟助手与影视制作。",
+      "tags": [
+        "数字人",
+        "实时视频生成",
+        "交互控制"
+      ]
+    }
+  },
+  "news:0f4314138d5c3c6b": {
+    "cached_at": "2026-12-30T05:22:27.972057+00:00",
+    "data": {
+      "category": "breakthrough",
+      "title_zh": "探究无梯度智能体直接重写模型权重的能力与局限",
+      "summary_zh": "研究测试了代码智能体直接修改模型权重表现，发现其在格式控制与修复故障更有效，但难以真正提升推理能力。",
+      "tags": [
+        "智能体",
+        "模型编辑",
+        "权重重写"
+      ]
+    }
+  },
+  "news:748b3bb1c29f7919": {
+    "cached_at": "2026-12-30T05:22:27.972061+00:00",
+    "data": {
+      "category": "breakthrough",
+      "title_zh": "HandCrafter：利用多视角视频扩散先验重建单目3D手部动作",
+      "summary_zh": "提出HandCrafter框架，通过单目视频生成多视角扩散先验，有效解决了手物交互中遮挡严重的3D手势重建难题。",
+      "tags": [
+        "3D手势重建",
+        "扩散模型",
+        "单目视频"
       ]
     }
   }
