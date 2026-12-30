@@ -1,84 +1,4 @@
 {
-  "repo:shanraisshan/claude-code-best-practice": {
-    "cached_at": "2026-12-23T22:39:55.180056+00:00",
-    "data": {
-      "is_ai": true,
-      "ai_tags": [
-        "Agent",
-        "LLM"
-      ],
-      "summary_zh": "提炼从氛围编码到智能体工程的最佳实践，助力 Claude 高效编程。"
-    }
-  },
-  "repo:commaai/openpilot": {
-    "cached_at": "2026-12-23T22:39:55.180075+00:00",
-    "data": {
-      "is_ai": true,
-      "ai_tags": [
-        "Infra"
-      ],
-      "summary_zh": "开源机器人与自动驾驶系统，基于深度学习升级超300款车型的辅助驾驶。"
-    }
-  },
-  "repo:wshobson/agents": {
-    "cached_at": "2026-12-23T22:39:55.180080+00:00",
-    "data": {
-      "is_ai": true,
-      "ai_tags": [
-        "Agent",
-        "LLM"
-      ],
-      "summary_zh": "用 Markdown 编写并自动适配 Claude Code 等多平台的智能体技能与插件库。"
-    }
-  },
-  "repo:ardia-browser/ardia": {
-    "cached_at": "2026-12-23T22:39:55.180084+00:00",
-    "data": {
-      "is_ai": true,
-      "ai_tags": [
-        "Agent",
-        "Infra"
-      ],
-      "summary_zh": "开源 Chromium 浏览器，结合 Arc 侧边栏设计并内置供 Agent 调用的 CLI。"
-    }
-  },
-  "repo:doorlessai/explainer-video": {
-    "cached_at": "2026-12-23T22:39:55.180088+00:00",
-    "data": {
-      "is_ai": true,
-      "ai_tags": [
-        "Agent",
-        "Multimodal"
-      ],
-      "summary_zh": "适配 Claude Code 等工具，通过纯 Three.js 零成本复现百种大牌科普动画风格。"
-    }
-  },
-  "news:7c825765ca7384c2": {
-    "cached_at": "2026-12-23T22:40:00.884890+00:00",
-    "data": {
-      "category": "model",
-      "title_zh": "OpenAI 预览 AI 驱动的完全可编辑动画生成工具",
-      "summary_zh": "OpenAI 展示了创作者如何利用 AI 生成并精细调整完全可编辑的动画世界，提升数字艺术创作流的工作效率。",
-      "tags": [
-        "OpenAI",
-        "动画生成",
-        "AIGC"
-      ]
-    }
-  },
-  "news:b39184cdf1e17d35": {
-    "cached_at": "2026-12-23T22:40:00.884904+00:00",
-    "data": {
-      "category": "breakthrough",
-      "title_zh": "移动操作中的全身协调控制研究取得新进展",
-      "summary_zh": "针对机器人移动操作中的全身协调难题，该研究分析躯干与手部的物理约束关系，提出优化复杂物理交互任务的新方案。",
-      "tags": [
-        "机器人",
-        "全身协调",
-        "具身智能"
-      ]
-    }
-  },
   "repo:mlflow/mlflow": {
     "cached_at": "2026-12-24T05:14:32.383250+00:00",
     "data": {
@@ -3813,6 +3733,30 @@
         "代码生成视频",
         "Benchmark",
         "Agent"
+      ]
+    }
+  },
+  "repo:doorlessai/explainer-video": {
+    "cached_at": "2026-12-30T23:37:05.373512+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "Multimodal"
+      ],
+      "summary_zh": "面向 Claude Code 与 Cursor 的 Agent 技能库，用纯 Three.js 零成本复刻科普动画。"
+    }
+  },
+  "news:78dec9800ba6ff36": {
+    "cached_at": "2026-12-30T23:37:25.088528+00:00",
+    "data": {
+      "category": "breakthrough",
+      "title_zh": "ChangeJEPA：聚焦环境动态变化的新型世界模型规划架构",
+      "summary_zh": "针对JEPA易受静态场景特征干扰的问题，ChangeJEPA将预测重心聚焦于关键环境变化，显著提升世界模型在规划任务中的表征能力。",
+      "tags": [
+        "ChangeJEPA",
+        "世界模型",
+        "JEPA"
       ]
     }
   }
