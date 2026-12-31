@@ -1,39 +1,4 @@
 {
-  "repo:Thysrael/Horizon": {
-    "cached_at": "2026-12-24T22:34:55.441884+00:00",
-    "data": {
-      "is_ai": true,
-      "ai_tags": [
-        "LLM",
-        "Agent"
-      ],
-      "summary_zh": "基于 LLM 与 MCP 的双语个人新闻雷达，支持每日资讯自动聚合与简报生成。"
-    }
-  },
-  "repo:PycKamil/skyfall": {
-    "cached_at": "2026-12-24T22:34:55.441898+00:00",
-    "data": {
-      "is_ai": true,
-      "ai_tags": [
-        "Agent",
-        "Multimodal"
-      ],
-      "summary_zh": "基于 Gemma 与 Apple Core AI 的本地 macOS 屏幕操作 Agent，隐私数据不上云。"
-    }
-  },
-  "news:476d0e1356d5c715": {
-    "cached_at": "2026-12-24T22:34:59.377309+00:00",
-    "data": {
-      "category": "breakthrough",
-      "title_zh": "大模型后训练是否导致遗忘？研究提出事实回忆能力评估新方法",
-      "summary_zh": "针对后训练可能引发预训练事实知识遗忘的问题，该研究系统衡量并分析了LLM在对齐与推理后训练中的事实回忆能力。",
-      "tags": [
-        "后训练",
-        "知识遗忘",
-        "LLM"
-      ]
-    }
-  },
   "repo:lymvista/DeskDive": {
     "cached_at": "2026-12-25T04:58:31.186424+00:00",
     "data": {
@@ -3397,6 +3362,62 @@
         "视频生成",
         "长视频",
         "参考视频"
+      ]
+    }
+  },
+  "repo:motiondivision/motion": {
+    "cached_at": "2026-12-31T23:14:55.669898+00:00",
+    "data": {
+      "is_ai": false,
+      "ai_tags": [],
+      "summary_zh": "面向 React 和 JavaScript 的现代高性能声明式动画制作库。"
+    }
+  },
+  "repo:Thysrael/Horizon": {
+    "cached_at": "2026-12-31T23:14:55.669914+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "LLM",
+        "Agent"
+      ],
+      "summary_zh": "基于 LLM 与 MCP 构建的个人 AI 新闻雷达，支持过滤降噪与飞书推送。"
+    }
+  },
+  "repo:PycKamil/skyfall": {
+    "cached_at": "2026-12-31T23:14:55.669919+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "Multimodal"
+      ],
+      "summary_zh": "基于 Gemma 和 Apple 硬件加速的本地 macOS 屏幕理解与自动化 Agent。"
+    }
+  },
+  "news:bd9980bea6647d2d": {
+    "cached_at": "2026-12-31T23:15:05.269586+00:00",
+    "data": {
+      "category": "industry",
+      "title_zh": "Agentic Resource Discovery 1.0 与 Banyan 发布：连接智能体与全球开放数据",
+      "summary_zh": "发布 Agentic Resource Discovery 1.0 与 Banyan，旨在将自主智能体与全球开放数据连接，提升数据检索与利用效率。",
+      "tags": [
+        "AI Agent",
+        "开放数据",
+        "Banyan"
+      ]
+    }
+  },
+  "news:fedcb9f260fb7c7d": {
+    "cached_at": "2026-12-31T23:15:05.269600+00:00",
+    "data": {
+      "category": "breakthrough",
+      "title_zh": "WeaveWAM：融合人类与机器人公开数据的因果世界动作模型",
+      "summary_zh": "提出 WeaveWAM，解决视角与动作异构难题，将海量人类手持与机器人视频融为因果世界动作模型，突破通用机器人数据瓶颈。",
+      "tags": [
+        "世界模型",
+        "具身智能",
+        "WeaveWAM"
       ]
     }
   }
