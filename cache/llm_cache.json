@@ -1,416 +1,4 @@
 {
-  "repo:mlflow/mlflow": {
-    "cached_at": "2026-12-24T05:14:32.383250+00:00",
-    "data": {
-      "is_ai": true,
-      "ai_tags": [
-        "LLM",
-        "Infra"
-      ],
-      "summary_zh": "面向 Agent、LLM 与 ML 的全生命周期工程化与评估监控平台"
-    }
-  },
-  "repo:pydantic/pydantic": {
-    "cached_at": "2026-12-24T05:14:32.383264+00:00",
-    "data": {
-      "is_ai": false,
-      "ai_tags": [],
-      "summary_zh": "基于 Python 类型提示的高性能数据验证与解析库"
-    }
-  },
-  "repo:apache/kafka": {
-    "cached_at": "2026-12-24T05:14:32.383267+00:00",
-    "data": {
-      "is_ai": false,
-      "ai_tags": [],
-      "summary_zh": "高吞吐、分布式的开源事件流处理平台"
-    }
-  },
-  "repo:solidjs/solid": {
-    "cached_at": "2026-12-24T05:14:32.383269+00:00",
-    "data": {
-      "is_ai": false,
-      "ai_tags": [],
-      "summary_zh": "无虚拟 DOM、采用细粒度响应式更新的高性能 UI 库"
-    }
-  },
-  "repo:sveltejs/svelte": {
-    "cached_at": "2026-12-24T05:14:32.383271+00:00",
-    "data": {
-      "is_ai": false,
-      "ai_tags": [],
-      "summary_zh": "将声明式代码在编译期转化为高效原生 JS 的前端框架"
-    }
-  },
-  "repo:golang/go": {
-    "cached_at": "2026-12-24T05:14:32.383273+00:00",
-    "data": {
-      "is_ai": false,
-      "ai_tags": [],
-      "summary_zh": "Google 开发的高效、高并发、内置垃圾回收的静态编译语言"
-    }
-  },
-  "repo:dmlc/xgboost": {
-    "cached_at": "2026-12-24T05:14:32.383276+00:00",
-    "data": {
-      "is_ai": true,
-      "ai_tags": [
-        "Infra"
-      ],
-      "summary_zh": "高度可扩展、支持分布式的梯度提升树（GBDT）机器学习库"
-    }
-  },
-  "repo:n8n-io/n8n": {
-    "cached_at": "2026-12-24T05:14:32.383278+00:00",
-    "data": {
-      "is_ai": true,
-      "ai_tags": [
-        "Agent"
-      ],
-      "summary_zh": "原生支持 AI 的可自托管低代码可视化工作流自动化集成平台"
-    }
-  },
-  "repo:electron/electron": {
-    "cached_at": "2026-12-24T05:14:32.383280+00:00",
-    "data": {
-      "is_ai": false,
-      "ai_tags": [],
-      "summary_zh": "基于 Chromium 和 Node.js 的跨平台桌面应用开发框架"
-    }
-  },
-  "repo:eslint/eslint": {
-    "cached_at": "2026-12-24T05:14:32.383282+00:00",
-    "data": {
-      "is_ai": false,
-      "ai_tags": [],
-      "summary_zh": "高度可配置的 JavaScript/ECMAScript 静态代码检查工具"
-    }
-  },
-  "repo:ruvnet/RuView": {
-    "cached_at": "2026-12-24T05:14:32.383284+00:00",
-    "data": {
-      "is_ai": true,
-      "ai_tags": [
-        "Agent",
-        "Infra"
-      ],
-      "summary_zh": "基于 Rust 与 MCP，将 WiFi 信号转化为空间感知与体征监测系统"
-    }
-  },
-  "repo:gohugoio/hugo": {
-    "cached_at": "2026-12-24T05:14:32.383294+00:00",
-    "data": {
-      "is_ai": false,
-      "ai_tags": [],
-      "summary_zh": "基于 Go 语言构建的极速静态网站生成器"
-    }
-  },
-  "repo:mongodb/mongo": {
-    "cached_at": "2026-12-24T05:14:32.383296+00:00",
-    "data": {
-      "is_ai": false,
-      "ai_tags": [],
-      "summary_zh": "高性能、高可用且易扩展的文档型分布式 NoSQL 数据库"
-    }
-  },
-  "repo:keycloak/keycloak": {
-    "cached_at": "2026-12-24T05:14:32.383298+00:00",
-    "data": {
-      "is_ai": false,
-      "ai_tags": [],
-      "summary_zh": "支持 OIDC 和 SAML 的企业级开源身份与访问管理系统"
-    }
-  },
-  "repo:appwrite/appwrite": {
-    "cached_at": "2026-12-24T05:14:32.383299+00:00",
-    "data": {
-      "is_ai": false,
-      "ai_tags": [],
-      "summary_zh": "面向开发者与 Agent 的开源后端即服务（BaaS）云平台"
-    }
-  },
-  "repo:mrdoob/three.js": {
-    "cached_at": "2026-12-24T05:14:32.383301+00:00",
-    "data": {
-      "is_ai": false,
-      "ai_tags": [],
-      "summary_zh": "简单易用的轻量级 WebGL 3D JavaScript 渲染库"
-    }
-  },
-  "repo:evanw/esbuild": {
-    "cached_at": "2026-12-24T05:14:32.383303+00:00",
-    "data": {
-      "is_ai": false,
-      "ai_tags": [],
-      "summary_zh": "基于 Go 编写的极速 JavaScript/CSS 打包与压缩工具"
-    }
-  },
-  "repo:streamlit/streamlit": {
-    "cached_at": "2026-12-24T05:14:32.383305+00:00",
-    "data": {
-      "is_ai": true,
-      "ai_tags": [
-        "Agent"
-      ],
-      "summary_zh": "纯 Python 极速构建交互式数据应用与 Agent 界面的框架"
-    }
-  },
-  "repo:Lightning-AI/pytorch-lightning": {
-    "cached_at": "2026-12-24T05:14:47.957198+00:00",
-    "data": {
-      "is_ai": true,
-      "ai_tags": [
-        "Infra",
-        "LLM"
-      ],
-      "summary_zh": "简化 PyTorch 分布式预训练与微调的高性能深度学习框架。"
-    }
-  },
-  "repo:deepspeedai/DeepSpeed": {
-    "cached_at": "2026-12-24T05:14:47.957211+00:00",
-    "data": {
-      "is_ai": true,
-      "ai_tags": [
-        "Infra",
-        "Inference"
-      ],
-      "summary_zh": "极大规模深度学习模型分布式训练与推理优化加速库。"
-    }
-  },
-  "repo:beenuar/AiSOC": {
-    "cached_at": "2026-12-24T05:14:47.957213+00:00",
-    "data": {
-      "is_ai": true,
-      "ai_tags": [
-        "Agent",
-        "LLM"
-      ],
-      "summary_zh": "基于 LLM Agent 的开源 SOC 平台，支持告警分流与 MCP 协议。"
-    }
-  },
-  "repo:apache/airflow": {
-    "cached_at": "2026-12-24T05:14:47.957215+00:00",
-    "data": {
-      "is_ai": false,
-      "ai_tags": [],
-      "summary_zh": "业界主流的编程式分布式工作流编排与任务调度平台。"
-    }
-  },
-  "repo:langchain-ai/deepagents": {
-    "cached_at": "2026-12-24T05:14:47.957218+00:00",
-    "data": {
-      "is_ai": true,
-      "ai_tags": [
-        "Agent",
-        "LLM"
-      ],
-      "summary_zh": "LangChain 出品的开箱即用多 Agent 测试与运行 Harness 框架。"
-    }
-  },
-  "repo:hugohe3/ppt-master": {
-    "cached_at": "2026-12-24T05:14:47.957220+00:00",
-    "data": {
-      "is_ai": true,
-      "ai_tags": [
-        "Agent",
-        "LLM"
-      ],
-      "summary_zh": "利用 AI 将文档或主题一键转换为原生 PPTX 幻灯片与图表。"
-    }
-  },
-  "repo:nrwl/nx": {
-    "cached_at": "2026-12-24T05:14:47.957222+00:00",
-    "data": {
-      "is_ai": false,
-      "ai_tags": [],
-      "summary_zh": "面向现代 Monorepo 的高性能构建系统与 CI 优化工具。"
-    }
-  },
-  "repo:nocodb/nocodb": {
-    "cached_at": "2026-12-24T05:14:47.957224+00:00",
-    "data": {
-      "is_ai": false,
-      "ai_tags": [],
-      "summary_zh": "开源且可自托管的无代码数据库平台，Airtable 的开源替代方案。"
-    }
-  },
-  "repo:vercel-labs/zerolang": {
-    "cached_at": "2026-12-24T05:14:47.957226+00:00",
-    "data": {
-      "is_ai": true,
-      "ai_tags": [
-        "Agent",
-        "Infra"
-      ],
-      "summary_zh": "专为 Agent 自动生成底层机器代码而设计的轻量工具链。"
-    }
-  },
-  "repo:onlook-dev/onlook": {
-    "cached_at": "2026-12-24T05:14:47.957228+00:00",
-    "data": {
-      "is_ai": true,
-      "ai_tags": [
-        "Agent"
-      ],
-      "summary_zh": "面向设计师的开源 AI 优先可视化代码编辑与设计转代码工具。"
-    }
-  },
-  "repo:supabase/supabase": {
-    "cached_at": "2026-12-24T05:14:47.957230+00:00",
-    "data": {
-      "is_ai": false,
-      "ai_tags": [],
-      "summary_zh": "基于 Postgres 的开源 Firebase 替代开发平台，内置向量检索。"
-    }
-  },
-  "repo:biomejs/biome": {
-    "cached_at": "2026-12-24T05:14:47.957231+00:00",
-    "data": {
-      "is_ai": false,
-      "ai_tags": [],
-      "summary_zh": "基于 Rust 构建的高性能 Web 项目格式化与代码检查工具链。"
-    }
-  },
-  "repo:servo/servo": {
-    "cached_at": "2026-12-24T05:14:47.957233+00:00",
-    "data": {
-      "is_ai": false,
-      "ai_tags": [],
-      "summary_zh": "采用 Rust 开发的轻量、高性能可嵌入式 Web 渲染引擎。"
-    }
-  },
-  "repo:alphaXiv/OpenResearch": {
-    "cached_at": "2026-12-24T05:14:47.957235+00:00",
-    "data": {
-      "is_ai": true,
-      "ai_tags": [
-        "Agent",
-        "LLM"
-      ],
-      "summary_zh": "将编程 Agent 转化为科研学术研究助手的开源工具套件。"
-    }
-  },
-  "repo:NVIDIA/cuda-rust": {
-    "cached_at": "2026-12-24T05:14:47.957237+00:00",
-    "data": {
-      "is_ai": true,
-      "ai_tags": [
-        "Infra"
-      ],
-      "summary_zh": "NVIDIA 官方推出的 Rust 原生 CUDA 运行时与 GPU 编程模型。"
-    }
-  },
-  "repo:go-gorm/gorm": {
-    "cached_at": "2026-12-24T05:14:47.957239+00:00",
-    "data": {
-      "is_ai": false,
-      "ai_tags": [],
-      "summary_zh": "功能完备且对开发者友好的 Go 语言 ORM 数据库操作库。"
-    }
-  },
-  "repo:t3dotgg/tstack": {
-    "cached_at": "2026-12-24T05:14:47.957241+00:00",
-    "data": {
-      "is_ai": true,
-      "ai_tags": [
-        "Agent"
-      ],
-      "summary_zh": "适用于 Claude Code 和 Codex 的高效 AI Agent Skills 集合。"
-    }
-  },
-  "repo:openai/openai-agents-python": {
-    "cached_at": "2026-12-24T05:14:47.957244+00:00",
-    "data": {
-      "is_ai": true,
-      "ai_tags": [
-        "Agent",
-        "LLM"
-      ],
-      "summary_zh": "OpenAI 官方推出的轻量级多 Agent 工作流 Python 框架。"
-    }
-  },
-  "repo:saadkamal/opensky": {
-    "cached_at": "2026-12-24T05:14:54.756950+00:00",
-    "data": {
-      "is_ai": true,
-      "ai_tags": [
-        "Agent",
-        "LLM"
-      ],
-      "summary_zh": "支持语音与文本的跨平台开源桌面 Agent，集成 Gemini Live 与 Ollama。"
-    }
-  },
-  "repo:anomalyco/blood": {
-    "cached_at": "2026-12-24T05:14:54.756965+00:00",
-    "data": {
-      "is_ai": false,
-      "ai_tags": [],
-      "summary_zh": "极速且支持求精类型的系统级通用编程语言与编译器实现。"
-    }
-  },
-  "repo:erkamyaman/sleepytoken": {
-    "cached_at": "2026-12-24T05:14:54.756968+00:00",
-    "data": {
-      "is_ai": true,
-      "ai_tags": [
-        "Agent",
-        "LLM"
-      ],
-      "summary_zh": "基于 Rust 的自动化 CLI 工具，夜间消耗闲置 Token 将笔记构想落地为工程。"
-    }
-  },
-  "news:4fab33da78714cc2": {
-    "cached_at": "2026-12-24T05:15:01.365101+00:00",
-    "data": {
-      "category": "breakthrough",
-      "title_zh": "OpenAI 探索多智能体协作中的突现创意与对齐安全问题",
-      "summary_zh": "OpenAI 研究了多 AI 智能体协作中出现的突发创意与社交行为，探讨其对多智能体系统对齐、控制与安全机制的影响。",
-      "tags": [
-        "Multi-Agent",
-        "AI Alignment",
-        "OpenAI"
-      ]
-    }
-  },
-  "news:6731163a7828d80b": {
-    "cached_at": "2026-12-24T05:15:01.365116+00:00",
-    "data": {
-      "category": "breakthrough",
-      "title_zh": "Agent-Venus：推进紧凑型智能体能力与安全前沿",
-      "summary_zh": "针对小规模智能体能力与安全平衡难题，论文推出 Agent-Venus，有效减少过度拒绝与能力衰退，兼顾执行效能与安全性。",
-      "tags": [
-        "AI Agent",
-        "Safety",
-        "LLM"
-      ]
-    }
-  },
-  "news:82e972f552483fa6": {
-    "cached_at": "2026-12-24T05:15:01.365120+00:00",
-    "data": {
-      "category": "breakthrough",
-      "title_zh": "MemoraX-Text-Writer-1.0：面向长期记忆智能体的专用写入模型",
-      "summary_zh": "针对通用大模型管理交互历史时的结构与成本瓶颈，研究提出专用于提取并组织长期记忆的 MemoraX 写入模型。",
-      "tags": [
-        "Long-Term Memory",
-        "AI Agent",
-        "MemoraX"
-      ]
-    }
-  },
-  "news:522ac8fe152b55d9": {
-    "cached_at": "2026-12-24T05:15:01.365122+00:00",
-    "data": {
-      "category": "breakthrough",
-      "title_zh": "Touch-AoE：结合触觉与几何的第一人称手部操作统一建模",
-      "summary_zh": "Touch-AoE 通过统一测量几何与触觉监督信号，定义 EHI 接口，助力机器人从第一人称人类视频中学习灵巧操作技术。",
-      "tags": [
-        "Robotics",
-        "Tactile Sensing",
-        "Computer Vision"
-      ]
-    }
-  },
   "repo:google-gemini/demolab": {
     "cached_at": "2026-12-24T13:26:49.663825+00:00",
     "data": {
@@ -3757,6 +3345,93 @@
         "ChangeJEPA",
         "世界模型",
         "JEPA"
+      ]
+    }
+  },
+  "repo:mlflow/mlflow": {
+    "cached_at": "2026-12-31T05:25:04.787313+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Infra",
+        "LLM"
+      ],
+      "summary_zh": "开源 AI 工程平台，支持 Agent、LLM 与机器学习模型的评估、监控与治理。"
+    }
+  },
+  "repo:alphaXiv/OpenResearch": {
+    "cached_at": "2026-12-31T05:25:04.787335+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent"
+      ],
+      "summary_zh": "基于 Rust 实现，旨在将编程 Agent 转化为科研探索与学术分析 Agent。"
+    }
+  },
+  "repo:anomalyco/blood": {
+    "cached_at": "2026-12-31T05:25:04.787340+00:00",
+    "data": {
+      "is_ai": false,
+      "ai_tags": [],
+      "summary_zh": "具备精化类型系统的极速系统级编程语言与编译器实现。"
+    }
+  },
+  "repo:NarYuki/Droidmony": {
+    "cached_at": "2026-12-31T05:25:04.787344+00:00",
+    "data": {
+      "is_ai": false,
+      "ai_tags": [],
+      "summary_zh": "免 Root 与虚拟化，让 HarmonyOS 作为普通 App 运行于 Android。"
+    }
+  },
+  "repo:saadkamal/opensky": {
+    "cached_at": "2026-12-31T05:25:04.787348+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "Multimodal"
+      ],
+      "summary_zh": "开源桌面控制 Agent，支持语音交互及 Ollama 与 Whisper 本地离线运行。"
+    }
+  },
+  "news:be8cee4d1c9ba11e": {
+    "cached_at": "2026-12-31T05:25:15.954562+00:00",
+    "data": {
+      "category": "breakthrough",
+      "title_zh": "PreciseGen：在统一多模态模型中实现高精度图像生成与编辑",
+      "summary_zh": "针对统一多模态模型在多物体组合及空间精细控制上的不足，提出PreciseGen以连接理解与生成能力，实现精准图像生成与编辑。",
+      "tags": [
+        "多模态",
+        "图像生成",
+        "图像编辑"
+      ]
+    }
+  },
+  "news:b681b1c969f47c01": {
+    "cached_at": "2026-12-31T05:25:15.954575+00:00",
+    "data": {
+      "category": "breakthrough",
+      "title_zh": "VisualFD-27k：构建2.7万小时音视频全双工对话数据集",
+      "summary_zh": "针对全双工多模态交互缺乏连续视听对齐数据的问题，提出VisualFD框架并构建2.7万小时音视频全双工对话数据集。",
+      "tags": [
+        "全双工对话",
+        "多模态数据集",
+        "视听模型"
+      ]
+    }
+  },
+  "news:027c0c35de09e527": {
+    "cached_at": "2026-12-31T05:25:15.954579+00:00",
+    "data": {
+      "category": "breakthrough",
+      "title_zh": "Cast：面向多智能体LLM高效推理的位置感知共置框架",
+      "summary_zh": "针对多智能体系统中前缀KV缓存复用率受节点调度影响的问题，提出Cast框架，通过位置感知共置提高缓存命中率并降低预填充开销。",
+      "tags": [
+        "多智能体",
+        "LLM推理",
+        "KV缓存"
       ]
     }
   }
