@@ -1,15 +1,4 @@
 {
-  "repo:anthropics/rattle": {
-    "cached_at": "2026-12-25T22:33:36.714316+00:00",
-    "data": {
-      "is_ai": true,
-      "ai_tags": [
-        "Infra",
-        "LLM"
-      ],
-      "summary_zh": "Anthropic 出品的 Rust 基础设施工具库，赋能大模型工程与生态系统。"
-    }
-  },
   "repo:chrisryugj/kordoc": {
     "cached_at": "2026-12-26T04:57:03.406473+00:00",
     "data": {
@@ -3201,6 +3190,30 @@
         "AI Agent",
         "强化学习",
         "自改进"
+      ]
+    }
+  },
+  "repo:anthropics/rattle": {
+    "cached_at": "2027-01-01T23:21:31.031760+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Infra",
+        "LLM"
+      ],
+      "summary_zh": "Anthropic 官方基于 Rust 开发的 AI 底层支持与基础设施工具库。"
+    }
+  },
+  "news:4c6591e5b3ffc7a6": {
+    "cached_at": "2027-01-01T23:21:37.343298+00:00",
+    "data": {
+      "category": "breakthrough",
+      "title_zh": "ABForge：提升大模型实验推理与可控消融实验设计能力",
+      "summary_zh": "ABForge 将消融实验拆解为目标识别与实验设计两项任务，旨在提升大语言模型设计受控对比实验的科学推理能力。",
+      "tags": [
+        "ABForge",
+        "大模型推理",
+        "消融实验"
       ]
     }
   }
