@@ -1,283 +1,4 @@
 {
-  "repo:google/or-tools": {
-    "cached_at": "2026-12-26T12:36:32.126450+00:00",
-    "data": {
-      "is_ai": false,
-      "ai_tags": [],
-      "summary_zh": "Google开源的高性能运筹优化套件，支持线性/整数规划与组合优化。"
-    }
-  },
-  "repo:anthropics/claude-code-action": {
-    "cached_at": "2026-12-26T12:36:32.126467+00:00",
-    "data": {
-      "is_ai": true,
-      "ai_tags": [
-        "Agent",
-        "LLM"
-      ],
-      "summary_zh": "Anthropic官方提供的Claude Code GitHub Action自动化工具。"
-    }
-  },
-  "repo:RxinnotRstar/Rxinns-video-museum": {
-    "cached_at": "2026-12-26T12:36:32.126471+00:00",
-    "data": {
-      "is_ai": false,
-      "ai_tags": [],
-      "summary_zh": "个人整理收集特定趣味与奇怪视频的JavaScript项目。"
-    }
-  },
-  "repo:microsoft/graphrag": {
-    "cached_at": "2026-12-26T12:36:32.126475+00:00",
-    "data": {
-      "is_ai": true,
-      "ai_tags": [
-        "RAG",
-        "LLM"
-      ],
-      "summary_zh": "微软基于知识图谱强化的模块化GraphRAG系统，提升复杂推理问答。"
-    }
-  },
-  "repo:UKGovernmentBEIS/inspect_ai": {
-    "cached_at": "2026-12-26T12:36:32.126477+00:00",
-    "data": {
-      "is_ai": true,
-      "ai_tags": [
-        "LLM",
-        "Infra"
-      ],
-      "summary_zh": "英国AI安全研究所推出的大模型能力与安全性评测框架。"
-    }
-  },
-  "repo:rohitg00/ai-engineering-from-scratch": {
-    "cached_at": "2026-12-26T12:36:32.126479+00:00",
-    "data": {
-      "is_ai": true,
-      "ai_tags": [
-        "Agent",
-        "LLM"
-      ],
-      "summary_zh": "从零开始系统构建AI Agent与深度学习工程的实操学习项目。"
-    }
-  },
-  "repo:PrefectHQ/fastmcp": {
-    "cached_at": "2026-12-26T12:36:32.126481+00:00",
-    "data": {
-      "is_ai": true,
-      "ai_tags": [
-        "Agent",
-        "Infra"
-      ],
-      "summary_zh": "Prefect推出的Pythonic快速构建MCP服务端与客户端的高性能框架。"
-    }
-  },
-  "repo:dgunning/edgartools": {
-    "cached_at": "2026-12-26T12:36:32.126483+00:00",
-    "data": {
-      "is_ai": false,
-      "ai_tags": [],
-      "summary_zh": "用于读取与分析SEC EDGAR财报（10-K/8-K等）的Python数据工具。"
-    }
-  },
-  "repo:googlecolab/colab-mcp": {
-    "cached_at": "2026-12-26T12:36:32.126485+00:00",
-    "data": {
-      "is_ai": true,
-      "ai_tags": [
-        "Agent",
-        "Infra"
-      ],
-      "summary_zh": "连接与操作Google Colab运行时环境的MCP服务器。"
-    }
-  },
-  "repo:yushui2022/Moltskin-Browser": {
-    "cached_at": "2026-12-26T12:36:32.126487+00:00",
-    "data": {
-      "is_ai": true,
-      "ai_tags": [
-        "Agent",
-        "Infra"
-      ],
-      "summary_zh": "面向AI Agent与MCP的开源防关联指纹浏览器与隔离运行时环境。"
-    }
-  },
-  "repo:Jakeschincariol/youtube-agent-skill": {
-    "cached_at": "2026-12-26T12:36:32.126489+00:00",
-    "data": {
-      "is_ai": true,
-      "ai_tags": [
-        "Agent",
-        "LLM"
-      ],
-      "summary_zh": "专为YouTube频道运营定制的Claude技能套件，涵盖脚本与留存分析。"
-    }
-  },
-  "repo:gptme/gptme": {
-    "cached_at": "2026-12-26T12:36:32.126491+00:00",
-    "data": {
-      "is_ai": true,
-      "ai_tags": [
-        "Agent",
-        "LLM"
-      ],
-      "summary_zh": "终端里的全功能AI Agent，支持自主写代码、执行Shell与网页浏览。"
-    }
-  },
-  "repo:frappe/lms": {
-    "cached_at": "2026-12-26T12:36:32.126493+00:00",
-    "data": {
-      "is_ai": false,
-      "ai_tags": [],
-      "summary_zh": "基于Frappe框架构建的现代化开源学习管理系统（LMS）。"
-    }
-  },
-  "repo:promptfoo/promptfoo": {
-    "cached_at": "2026-12-26T12:36:32.126495+00:00",
-    "data": {
-      "is_ai": true,
-      "ai_tags": [
-        "LLM",
-        "Infra"
-      ],
-      "summary_zh": "开箱即用的大模型提示词、RAG与Agent评测及红队安全测试工具。"
-    }
-  },
-  "repo:LodyAI/Lody": {
-    "cached_at": "2026-12-26T12:36:32.126497+00:00",
-    "data": {
-      "is_ai": true,
-      "ai_tags": [
-        "Agent",
-        "Infra"
-      ],
-      "summary_zh": "支持Claude Code等Coding Agent的多端协同工作区，集成Git工作树。"
-    }
-  },
-  "repo:max-sixty/worktrunk": {
-    "cached_at": "2026-12-26T12:36:32.126499+00:00",
-    "data": {
-      "is_ai": true,
-      "ai_tags": [
-        "Agent",
-        "Infra"
-      ],
-      "summary_zh": "专为AI Agent并行开发设计的Rust编写Git Worktree管理CLI。"
-    }
-  },
-  "repo:yetone/magpie": {
-    "cached_at": "2026-12-26T12:36:32.126501+00:00",
-    "data": {
-      "is_ai": true,
-      "ai_tags": [
-        "Agent",
-        "Infra"
-      ],
-      "summary_zh": "聚合各家AI订阅额度并在Agent中自动轮询故障转移的Go网关工具。"
-    }
-  },
-  "repo:vshulcz/deja-vu": {
-    "cached_at": "2026-12-26T12:36:32.126503+00:00",
-    "data": {
-      "is_ai": true,
-      "ai_tags": [
-        "Agent",
-        "Infra"
-      ],
-      "summary_zh": "零云端依赖的编程Agent本地记忆MCP服务，提供毫秒级历史检索。"
-    }
-  },
-  "repo:google/GNM": {
-    "cached_at": "2026-12-26T12:36:44.634914+00:00",
-    "data": {
-      "is_ai": true,
-      "ai_tags": [
-        "Multimodal",
-        "Inference"
-      ],
-      "summary_zh": "谷歌开源参数化人体模型与感知系统生态，首推GNM Head头部模型。"
-    }
-  },
-  "repo:sickn33/agentic-awesome-skills": {
-    "cached_at": "2026-12-26T12:36:44.634927+00:00",
-    "data": {
-      "is_ai": true,
-      "ai_tags": [
-        "Agent",
-        "LLM"
-      ],
-      "summary_zh": "提供超3900个适用于Claude Code等工具的可复用AI Agent技能库与MCP。"
-    }
-  },
-  "repo:immich-app/immich": {
-    "cached_at": "2026-12-26T12:36:44.634930+00:00",
-    "data": {
-      "is_ai": false,
-      "ai_tags": [],
-      "summary_zh": "高性能自托管照片和视频管理方案，支持移动端自动备份与智能特征索引。"
-    }
-  },
-  "repo:ahujasid/mcp-for-blender": {
-    "cached_at": "2026-12-26T12:36:44.634932+00:00",
-    "data": {
-      "is_ai": true,
-      "ai_tags": [
-        "Agent",
-        "LLM"
-      ],
-      "summary_zh": "基于MCP协议的Blender社区插件，支持通过任意LLM交互控制3D建模。"
-    }
-  },
-  "repo:pascalorg/editor": {
-    "cached_at": "2026-12-26T12:36:44.634935+00:00",
-    "data": {
-      "is_ai": true,
-      "ai_tags": [
-        "Agent",
-        "Infra"
-      ],
-      "summary_zh": "面向AECO的开源Web端3D建筑设计软件，原生支持MCP与AI Agent。"
-    }
-  },
-  "repo:misakano7545/workbuddy2api-panel": {
-    "cached_at": "2026-12-26T12:36:44.634937+00:00",
-    "data": {
-      "is_ai": true,
-      "ai_tags": [
-        "LLM",
-        "Infra"
-      ],
-      "summary_zh": "将腾讯WorkBuddy转换为OpenAI兼容API的多账号网关与管理面板。"
-    }
-  },
-  "repo:The-Art-of-Hacking/h4cker": {
-    "cached_at": "2026-12-26T12:36:44.634940+00:00",
-    "data": {
-      "is_ai": false,
-      "ai_tags": [],
-      "summary_zh": "汇集数千项道德黑客、漏洞研究、反向工程及AI安全相关资源的精选合集。"
-    }
-  },
-  "repo:facebookresearch/segment-anything": {
-    "cached_at": "2026-12-26T12:36:44.634942+00:00",
-    "data": {
-      "is_ai": true,
-      "ai_tags": [
-        "Multimodal",
-        "Inference"
-      ],
-      "summary_zh": "Meta开源的SAM通用图像分割基础模型官方推理代码与预训练权重。"
-    }
-  },
-  "repo:ed-donner/llm_engineering": {
-    "cached_at": "2026-12-26T12:36:44.634945+00:00",
-    "data": {
-      "is_ai": true,
-      "ai_tags": [
-        "LLM",
-        "Agent"
-      ],
-      "summary_zh": "精通LLM大模型工程实战教程配套代码库，涵盖提示工程、Agent与微调。"
-    }
-  },
   "repo:anomalyco/bloodshot": {
     "cached_at": "2026-12-26T21:29:47.863186+00:00",
     "data": {
@@ -3212,6 +2933,281 @@
         "Agent"
       ],
       "summary_zh": "用于自动化辅助生成像素游戏与动画的 Agent Skill 扩展工具。"
+    }
+  },
+  "repo:anefzaoui/misterdownloadmanager": {
+    "cached_at": "2027-01-02T13:12:22.078812+00:00",
+    "data": {
+      "is_ai": false,
+      "ai_tags": [],
+      "summary_zh": "纯 Rust 构建的高性能跨平台开源下载管理器，支持多协议与加速下载。"
+    }
+  },
+  "repo:storytold/craft-anything": {
+    "cached_at": "2027-01-02T13:12:22.078832+00:00",
+    "data": {
+      "is_ai": false,
+      "ai_tags": [],
+      "summary_zh": "解构软件底层运作机制并指导从零亲手构建系统的 Rust 学习项目。"
+    }
+  },
+  "repo:monicahq/monica": {
+    "cached_at": "2027-01-02T13:12:22.078836+00:00",
+    "data": {
+      "is_ai": false,
+      "ai_tags": [],
+      "summary_zh": "开源个人 CRM 系统，可作为人际关系记录及 Agent 的后端数据源。"
+    }
+  },
+  "repo:datahub-project/datahub": {
+    "cached_at": "2027-01-02T13:12:22.078841+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Infra",
+        "Agent"
+      ],
+      "summary_zh": "面向现代数据和 AI 技术栈的统一元数据治理与上下文管理平台。"
+    }
+  },
+  "repo:CloakHQ/CloakBrowser": {
+    "cached_at": "2027-01-02T13:12:22.078845+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent"
+      ],
+      "summary_zh": "源码级指纹伪装的隐身 Chromium，可替代 Playwright 供 Agent 防检测。"
+    }
+  },
+  "repo:NVIDIA/NVFlare": {
+    "cached_at": "2027-01-02T13:12:22.078848+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Infra"
+      ],
+      "summary_zh": "NVIDIA 开源的联邦学习与隐私计算应用运行时环境及框架。"
+    }
+  },
+  "repo:hindsightai/hindsight": {
+    "cached_at": "2027-01-02T13:12:22.078851+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent"
+      ],
+      "summary_zh": "赋予 AI Agent 自主学习与持续演进能力的长期记忆框架。"
+    }
+  },
+  "repo:ShinMegamiBoson/lookatmyquant": {
+    "cached_at": "2027-01-02T13:12:22.078854+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "LLM",
+        "Inference"
+      ],
+      "summary_zh": "支持 Apple Silicon 与 CUDA 的 LLM 量化编译器与推测解码运行时。"
+    }
+  },
+  "repo:OpenDCAI/GameFactory-3A": {
+    "cached_at": "2027-01-02T13:12:22.078891+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Multimodal"
+      ],
+      "summary_zh": "开源 3A 游戏资产与多模态生成框架，涵盖 3D、动作与音效生成。"
+    }
+  },
+  "repo:paperswithbacktest/awesome-systematic-trading": {
+    "cached_at": "2027-01-02T13:12:22.078898+00:00",
+    "data": {
+      "is_ai": false,
+      "ai_tags": [],
+      "summary_zh": "系统化与量化交易相关的库、策略、回测工具与学习资源精选合集。"
+    }
+  },
+  "repo:aicodedecode/awesome-muse-skills": {
+    "cached_at": "2027-01-02T13:12:22.078902+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent"
+      ],
+      "summary_zh": "涵盖 3400+ 项 AI Agent 技能配置列表，兼容 Claude 与 ChatGPT 等。"
+    }
+  },
+  "repo:simstudioai/sim": {
+    "cached_at": "2027-01-02T13:12:22.078906+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent"
+      ],
+      "summary_zh": "将企业业务流程转化为后台 Agent 工作流，支持 280+ 集成与持久化执行。"
+    }
+  },
+  "repo:promptfoo/promptfoo": {
+    "cached_at": "2027-01-02T13:12:22.078910+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "LLM",
+        "Infra"
+      ],
+      "summary_zh": "轻量级 LLM、Agent 与 RAG 评估框架，支持自动化红队攻防与 CI/CD 测试。"
+    }
+  },
+  "repo:sansan0/TrendRadar": {
+    "cached_at": "2027-01-02T13:12:22.078914+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent"
+      ],
+      "summary_zh": "多平台热点聚合与舆情监控工具，支持 MCP 架构与 AI 智能总结推送。"
+    }
+  },
+  "repo:coleam00/Archon": {
+    "cached_at": "2027-01-02T13:12:22.078918+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "LLM"
+      ],
+      "summary_zh": "开源 AI 编程 Harness 构建器，让大模型代码生成具备确定性与可重复性。"
+    }
+  },
+  "repo:Water-Run/deepseek-harness-uncensored": {
+    "cached_at": "2027-01-02T13:12:22.078933+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "LLM"
+      ],
+      "summary_zh": "基于 DeepSeek 模型的无限制探索与评测运行环境。"
+    }
+  },
+  "repo:QwenLM/qwen-code": {
+    "cached_at": "2027-01-02T13:12:22.078937+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "LLM"
+      ],
+      "summary_zh": "开源终端与 IDE 编程 Agent，支持 MCP、子代理协作与多模型接入。"
+    }
+  },
+  "repo:Viren070/AIOStreams": {
+    "cached_at": "2027-01-02T13:12:22.078940+00:00",
+    "data": {
+      "is_ai": false,
+      "ai_tags": [],
+      "summary_zh": "聚合 Stremio 插件、Debrid 服务和 Usenet 的流媒体集成管理工具。"
+    }
+  },
+  "repo:tonhowtf/omniget": {
+    "cached_at": "2027-01-02T13:12:27.431336+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent"
+      ],
+      "summary_zh": "全能媒体下载器与 yt-dlp GUI，内置 MCP 服务供 Claude 等调用"
+    }
+  },
+  "repo:Tencent/WeKnora": {
+    "cached_at": "2027-01-02T13:12:27.431350+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "RAG",
+        "Agent"
+      ],
+      "summary_zh": "腾讯开源 LLM 知识平台，将原始文档转化为可检索 RAG 与推理 Agent"
+    }
+  },
+  "repo:GetStream/Agents": {
+    "cached_at": "2027-01-02T13:12:27.431353+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "Multimodal"
+      ],
+      "summary_zh": "基于 Go 的实时文本、语音和视频多模态 Agent 快速构建框架"
+    }
+  },
+  "repo:glincker/levelrail": {
+    "cached_at": "2027-01-02T13:12:27.431356+00:00",
+    "data": {
+      "is_ai": false,
+      "ai_tags": [],
+      "summary_zh": "轻量级开源自托管 PaaS，支持 Git 推送部署并内置 MCP 服务"
+    }
+  },
+  "repo:microsoft/TRELLIS.2": {
+    "cached_at": "2027-01-02T13:12:27.431359+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Multimodal"
+      ],
+      "summary_zh": "微软基于原生紧凑结构化潜空间的 3D 资产生成模型"
+    }
+  },
+  "repo:nab138/iloader": {
+    "cached_at": "2027-01-02T13:12:27.431362+00:00",
+    "data": {
+      "is_ai": false,
+      "ai_tags": [],
+      "summary_zh": "用户友好的 iOS 设备应用侧载管理工具"
+    }
+  },
+  "repo:anomalyco/models.dev": {
+    "cached_at": "2027-01-02T13:12:27.431365+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "LLM",
+        "Infra"
+      ],
+      "summary_zh": "开源的全面 AI 模型信息与基准数据库"
+    }
+  },
+  "repo:LodyAI/Lody": {
+    "cached_at": "2027-01-02T13:12:27.431368+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent"
+      ],
+      "summary_zh": "支持 ACP 协议的多 Agent 协同编码工作区，提供并行 Git 与会话同步"
+    }
+  },
+  "repo:zalify/offdesk": {
+    "cached_at": "2027-01-02T13:12:27.431371+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent"
+      ],
+      "summary_zh": "用 Rust 构建的本地自托管多 AI 编码 Agent 团队协同运行平台"
+    }
+  },
+  "repo:colombo-77/Trapman": {
+    "cached_at": "2027-01-02T13:12:27.431374+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "Infra"
+      ],
+      "summary_zh": "专为诱捕与防御恶意 AI 攻击 Agent 设计的网络欺骗蜜罐迷宫"
     }
   }
 }
