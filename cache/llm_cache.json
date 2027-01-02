@@ -1,60 +1,4 @@
 {
-  "repo:chrisryugj/kordoc": {
-    "cached_at": "2026-12-26T04:57:03.406473+00:00",
-    "data": {
-      "is_ai": true,
-      "ai_tags": [
-        "LLM",
-        "RAG"
-      ],
-      "summary_zh": "韩国公文双向转换工具，支持HWP与Markdown互转并提供MCP服务器支持"
-    }
-  },
-  "repo:fursonek/smooth": {
-    "cached_at": "2026-12-26T04:57:03.406488+00:00",
-    "data": {
-      "is_ai": false,
-      "ai_tags": [],
-      "summary_zh": "用Rust编写的Windows 11任务栏、主面板、开始菜单及窗口切换器"
-    }
-  },
-  "repo:cvhris144/uncensored-ai-photo-video-generators": {
-    "cached_at": "2026-12-26T04:57:03.406492+00:00",
-    "data": {
-      "is_ai": true,
-      "ai_tags": [
-        "Multimodal"
-      ],
-      "summary_zh": "成人向无审核AI图像与视频生成器集合，支持自然语音和文本交互"
-    }
-  },
-  "repo:jonathanmuller/NoModem": {
-    "cached_at": "2026-12-26T04:57:03.406495+00:00",
-    "data": {
-      "is_ai": false,
-      "ai_tags": [],
-      "summary_zh": "基于ESP32-S3的软件定义LTE系统，无需调制解调器芯片和实体SIM卡"
-    }
-  },
-  "repo:azakhary/humanoit": {
-    "cached_at": "2026-12-26T04:57:03.406498+00:00",
-    "data": {
-      "is_ai": false,
-      "ai_tags": [],
-      "summary_zh": "开源3D角色编辑器，支持面部雕刻、发丝毛发梳理、服装设计与动画制作"
-    }
-  },
-  "repo:nexu-io/opentv": {
-    "cached_at": "2026-12-26T04:57:03.406501+00:00",
-    "data": {
-      "is_ai": true,
-      "ai_tags": [
-        "Agent",
-        "Multimodal"
-      ],
-      "summary_zh": "开源AI短剧与动态漫创作平台，专为编码Agent优化并提供海量模板"
-    }
-  },
   "repo:google/or-tools": {
     "cached_at": "2026-12-26T12:36:32.126450+00:00",
     "data": {
@@ -3215,6 +3159,59 @@
         "大模型推理",
         "消融实验"
       ]
+    }
+  },
+  "repo:fursonek/smooth": {
+    "cached_at": "2027-01-02T05:12:36.125925+00:00",
+    "data": {
+      "is_ai": false,
+      "ai_tags": [],
+      "summary_zh": "用 Rust 编写的 Windows 11 任务栏、开始菜单与窗口切换器。"
+    }
+  },
+  "repo:mino-minomushi/NatuPy": {
+    "cached_at": "2027-01-02T05:12:36.125939+00:00",
+    "data": {
+      "is_ai": false,
+      "ai_tags": [],
+      "summary_zh": "基于 Python 实现的自然乳房动态物理模拟库。"
+    }
+  },
+  "repo:jonathanmuller/NoModem": {
+    "cached_at": "2027-01-02T05:12:36.125944+00:00",
+    "data": {
+      "is_ai": false,
+      "ai_tags": [],
+      "summary_zh": "在 5 美元 ESP32-S3 上以 SDR 和软 SIM 实现无需基带的 LTE 连接。"
+    }
+  },
+  "repo:azakhary/humanoit": {
+    "cached_at": "2027-01-02T05:12:36.125947+00:00",
+    "data": {
+      "is_ai": false,
+      "ai_tags": [],
+      "summary_zh": "用于形体雕刻、毛发修饰、服装设计与动画制作的开源 3D 角色编辑器。"
+    }
+  },
+  "repo:nexu-io/opentv": {
+    "cached_at": "2027-01-02T05:12:36.125953+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent",
+        "Multimodal"
+      ],
+      "summary_zh": "面向 Coding Agent 的开源短剧和动态漫画 AI 视频生成平台。"
+    }
+  },
+  "repo:xikhar/pixelcore": {
+    "cached_at": "2027-01-02T05:12:36.125958+00:00",
+    "data": {
+      "is_ai": true,
+      "ai_tags": [
+        "Agent"
+      ],
+      "summary_zh": "用于自动化辅助生成像素游戏与动画的 Agent Skill 扩展工具。"
     }
   }
 }
